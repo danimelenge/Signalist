@@ -80,6 +80,12 @@
             "state" : "translated",
             "value" : "\"Hola\" → \"SG9sYQ==\"\nВ отличие от других кодов, Base64 преобразует не буква за буквой, а весь текст целиком."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Hola\" → \"SG9sYQ==\"\nDiğer kodlardan farklı olarak Base64, harf harf değil, metnin tamamını dönüştürür."
+          }
         }
       }
     },
@@ -161,6 +167,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "\"Hola\" → \"Ubyn\"\nЭто шифр Цезаря с фиксированным сдвигом 13; применённый дважды, он возвращает исходный текст."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Hola\" → \"Ubyn\"\n13 sabit kaydırmalı bir Sezar şifresidir; iki kez uygulandığında özgün metin geri gelir."
           }
         }
       }
@@ -244,6 +256,12 @@
             "state" : "translated",
             "value" : "\"Hola123!\" → \"w@=2`abP\"\nВ отличие от ROT13, он вращает также цифры и символы, а не только буквы. Он тоже симметричен."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Hola123!\" → \"w@=2`abP\"\nROT13’ten farklı olarak yalnızca harfleri değil, rakamları ve sembolleri de döndürür. O da simetriktir."
+          }
         }
       }
     },
@@ -322,6 +340,12 @@
           }
         },
         "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "tr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld"
@@ -408,6 +432,12 @@
             "state" : "translated",
             "value" : "Символов: %lld"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld karakter"
+          }
         }
       }
     },
@@ -486,6 +516,12 @@
           }
         },
         "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: •−   B: −•••   C: −•−•   D: −••   E: •\nS: •••   O: −−−   (SOS = ••• −−− •••)"
+          }
+        },
+        "tr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "A: •−   B: −•••   C: −•−•   D: −••   E: •\nS: •••   O: −−−   (SOS = ••• −−− •••)"
@@ -572,6 +608,12 @@
             "state" : "translated",
             "value" : "A: →↘↓   B: →↓\nКаждая буква — это две стрелки: сначала правая рука, затем левая. \"/\" разделяет слова."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: →↘↓   B: →↓\nHer harf iki oktan oluşur: önce sağ kol, sonra sol kol. \"/\" sözcükleri ayırır."
+          }
         }
       }
     },
@@ -653,6 +695,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "A: ⠁   B: ⠃   C: ⠉   D: ⠙   E: ⠑\n⠠ перед буквой = заглавная буква\n⠼ перед числом = числовой режим (напр. ⠼⠁ = \"1\")"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: ⠁   B: ⠃   C: ⠉   D: ⠙   E: ⠑\n⠠ harften önce = büyük harf\n⠼ sayıdan önce = sayı modu (örn. ⠼⠁ = \"1\")"
           }
         }
       }
@@ -736,6 +784,12 @@
             "state" : "translated",
             "value" : "A: 65   B: 66   a: 97   0: 48   Пробел: 32\nКаждый символ представлен десятичным числом; числа разделяются пробелами."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: 65   B: 66   a: 97   0: 48   Boşluk: 32\nHer karakter bir ondalık sayıyla gösterilir, boşlukla ayrılır."
+          }
         }
       }
     },
@@ -817,6 +871,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "A: 01000001   B: 01000010   a: 01100001\nКаждый символ занимает 8 бит (1 байт); байты разделяются пробелами."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: 01000001   B: 01000010   a: 01100001\nHer karakter 8 bit (1 bayt) yer kaplar, boşlukla ayrılır."
           }
         }
       }
@@ -900,6 +960,12 @@
             "state" : "translated",
             "value" : "A: Alfa   B: Bravo   C: Charlie   D: Delta   E: Echo\nУ цифр тоже есть свои слова (напр. \"1\" = \"One\")."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: Alfa   B: Bravo   C: Charlie   D: Delta   E: Echo\nRakamların da kendi sözcükleri vardır (örn. \"1\" = \"One\")."
+          }
         }
       }
     },
@@ -981,6 +1047,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "A: U+0041   a: U+0061   Пробел: U+0020\nПоддерживает также эмодзи и символы за пределами диапазона ASCII (напр. 🎉 = U+1F389)."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: U+0041   a: U+0061   Boşluk: U+0020\nEmoji ve ASCII aralığı dışındaki sembolleri de destekler (örn. 🎉 = U+1F389)."
           }
         }
       }
@@ -1064,6 +1136,12 @@
             "state" : "translated",
             "value" : "A: ᚐ   B: ᚁ   C: ᚉ   S: ᚄ\nПишется без пробелов между буквами. K, V, W, J/Y, X/Z заменяются ближайшей по звучанию буквой, так как в исходном огаме всего 20 букв."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: ᚐ   B: ᚁ   C: ᚉ   S: ᚄ\nHarfler arasında boşluk bırakılmadan yazılır. K, V, W, J/Y, X/Z, sesçe en yakın harfle karşılanır; çünkü özgün Ogham alfabesinde yalnızca 20 harf vardır."
+          }
         }
       }
     },
@@ -1145,6 +1223,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "A: ᚨ   B: ᛒ   F: ᚠ   R: ᚱ\nПишется без пробелов между буквами. C, Q, V, X, Y заменяются ближайшей по звучанию руной, так как в исходном старшем футарке всего 24 руны."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: ᚨ   B: ᛒ   F: ᚠ   R: ᚱ\nHarfler arasında boşluk bırakılmadan yazılır. C, Q, V, X, Y, sesçe en yakın runla karşılanır; çünkü özgün Futhark alfabesinde yalnızca 24 run vardır."
           }
         }
       }
@@ -1228,6 +1312,12 @@
             "state" : "translated",
             "value" : "Открыть Signalist"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Signalist’i Aç"
+          }
         }
       }
     },
@@ -1309,6 +1399,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "О программе"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hakkında"
           }
         }
       }
@@ -1392,6 +1488,12 @@
             "state" : "translated",
             "value" : "Включить звук"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sesi Aç"
+          }
         }
       }
     },
@@ -1473,6 +1575,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Настройки…"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ayarlar…"
           }
         }
       }
@@ -1556,6 +1664,12 @@
             "state" : "translated",
             "value" : "Оформление"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Görünüm"
+          }
         }
       }
     },
@@ -1634,6 +1748,12 @@
           }
         },
         "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ASCII"
+          }
+        },
+        "tr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "ASCII"
@@ -1720,6 +1840,12 @@
             "state" : "translated",
             "value" : "Ввод ASCII"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ASCII girişi"
+          }
         }
       }
     },
@@ -1802,6 +1928,12 @@
             "state" : "translated",
             "value" : "Справка Signalist"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Signalist Yardım"
+          }
         }
       }
     },
@@ -1880,6 +2012,12 @@
           }
         },
         "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Base64"
+          }
+        },
+        "tr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Base64"
@@ -1966,6 +2104,12 @@
             "state" : "translated",
             "value" : "Ввод Base64"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Base64 girişi"
+          }
         }
       }
     },
@@ -2047,6 +2191,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Двоичный"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "İkili"
           }
         }
       }
@@ -2130,6 +2280,12 @@
             "state" : "translated",
             "value" : "Двоичный ввод"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "İkili giriş"
+          }
         }
       }
     },
@@ -2208,6 +2364,12 @@
           }
         },
         "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Braille"
+          }
+        },
+        "tr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Braille"
@@ -2294,6 +2456,12 @@
             "state" : "translated",
             "value" : "Ввод Брайля"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Braille girişi"
+          }
         }
       }
     },
@@ -2375,6 +2543,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Каждая буква заменяется настоящим символом из блока клинописи Unicode; символы разделяются пробелами.\nЭто творческий шифр Signalist, а не формальная транслитерация древнешумерского или аккадского языка."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Her harf, Unicode çivi yazısı bloğundan gerçek bir karakterle değiştirilir, boşlukla ayrılır.\nBu, Signalist’in yaratıcı bir şifrelemesidir; eski Sümerce veya Akadca’nın resmî bir transliterasyonu değildir."
           }
         }
       }
@@ -2458,6 +2632,12 @@
             "state" : "translated",
             "value" : "Каждая буква заменяется настоящим символом из блока египетских иероглифов Unicode; символы разделяются пробелами.\nЭто творческий шифр Signalist, а не формальная транслитерация древнеегипетского языка."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Her harf, Unicode Mısır hiyeroglifleri bloğundan gerçek bir sembolle değiştirilir, boşlukla ayrılır.\nBu, Signalist’in yaratıcı bir şifrelemesidir; eski Mısır dilinin resmî bir transliterasyonu değildir."
+          }
         }
       }
     },
@@ -2539,6 +2719,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Переключитесь в режим \"ASCII → Текст\" на вкладке \"ASCII\" и введите десятичные коды через пробел (напр. \"72 111 108 97\"), чтобы получить соответствующий текст."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"ASCII → Metin\" moduna ASCII sekmesinde geçin ve ondalık kodları boşlukla ayırarak yazın (örn. \"72 111 108 97\"); karşılık gelen metni alırsınız."
           }
         }
       }
@@ -2622,6 +2808,12 @@
             "state" : "translated",
             "value" : "Переключитесь в режим \"Base64 → Текст\" на вкладке \"Base64\" и вставьте допустимую строку Base64, чтобы получить исходный текст."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Base64 → Metin\" moduna Base64 sekmesinde geçin ve geçerli bir Base64 dizesi yapıştırın; özgün metni alırsınız."
+          }
         }
       }
     },
@@ -2703,6 +2895,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Переключитесь в режим \"Двоичный → Текст\" на вкладке \"Двоичный\" и введите байты через пробел (напр. \"01001000 01101111 01101100 01100001\"), чтобы получить соответствующий текст."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"İkili → Metin\" moduna \"İkili\" sekmesinde geçin ve baytları boşlukla ayırarak yazın (örn. \"01001000 01101111 01101100 01100001\"); karşılık gelen metni alırsınız."
           }
         }
       }
@@ -2786,6 +2984,12 @@
             "state" : "translated",
             "value" : "Переключитесь в режим \"Брайль → Текст\" на вкладке \"Брайль\" и введите или вставьте символы Брайля, чтобы получить соответствующий текст."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Braille → Metin\" moduna Braille sekmesinde geçin ve Braille sembollerini yazın veya yapıştırın; karşılık gelen metni alırsınız."
+          }
         }
       }
     },
@@ -2867,6 +3071,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Переключитесь в режим \"Цезарь → Текст\", используйте тот же сдвиг, которым шифровалось сообщение, и введите зашифрованный текст, чтобы восстановить оригинал."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Sezar → Metin\" moduna geçin, iletinin şifrelenmesinde kullanılan kaydırmayı kullanın ve özgün metni geri almak için şifreli metni yazın."
           }
         }
       }
@@ -2950,6 +3160,12 @@
             "state" : "translated",
             "value" : "Переключитесь в режим \"Клинопись → Текст\" и введите или вставьте символы через пробел, чтобы восстановить исходный текст."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Çivi yazısı → Metin\" moduna geçin ve karakterleri boşlukla ayırarak yazın veya yapıştırın; özgün metni geri alırsınız."
+          }
         }
       }
     },
@@ -3031,6 +3247,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Переключитесь в режим \"Иероглифы → Текст\" и введите или вставьте символы через пробел, чтобы восстановить исходный текст."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Hiyeroglifler → Metin\" moduna geçin ve sembolleri boşlukla ayırarak yazın veya yapıştırın; özgün metni geri alırsınız."
           }
         }
       }
@@ -3114,6 +3336,12 @@
             "state" : "translated",
             "value" : "Переключитесь в режим \"Майя → Число\" и вставьте цифры майя, разделяя числа знаком \"/\", чтобы восстановить десятичное значение."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Maya → Sayı\" moduna geçin ve her sayısı \"/\" ile ayrılmış Maya rakamlarını yapıştırın; ondalık değeri geri alırsınız."
+          }
         }
       }
     },
@@ -3195,6 +3423,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Переключитесь в режим \"Морзе → Текст\". Введите код, разделяя буквы пробелом, а слова — \" / \" (пробел, косая черта, пробел)."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Mors → Metin\" moduna geçin. Kodu yazın; her harf bir boşlukla, her sözcük \" / \" (boşluk, eğik çizgi, boşluk) ile ayrılır."
           }
         }
       }
@@ -3278,6 +3512,12 @@
             "state" : "translated",
             "value" : "Переключитесь в режим \"НАТО → Текст\" на вкладке \"НАТО\" и введите слова фонетического алфавита через пробел (напр. \"Hotel Oscar Lima Alfa\"), чтобы получить соответствующий текст."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"NATO → Metin\" moduna NATO sekmesinde geçin ve heceleme sözcüklerini boşlukla ayırarak yazın (örn. \"Hotel Oscar Lima Alfa\"); karşılık gelen metni alırsınız."
+          }
         }
       }
     },
@@ -3359,6 +3599,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Переключитесь в режим \"Огам → Текст\" и введите или вставьте черты, чтобы получить соответствующий текст."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Ogham → Metin\" moduna geçin ve çizgileri yazın veya yapıştırın; karşılık gelen metni alırsınız."
           }
         }
       }
@@ -3442,6 +3688,12 @@
             "state" : "translated",
             "value" : "Переключитесь в режим \"ROT13 → Текст\" и введите зашифрованный текст. Поскольку ROT13 симметричен, повторное применение всегда возвращает исходное сообщение."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"ROT13 → Metin\" moduna geçin ve şifreli metni yazın. ROT13 simetrik olduğundan ikinci kez uygulamak her zaman özgün iletiyi verir."
+          }
         }
       }
     },
@@ -3523,6 +3775,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Переключитесь в режим \"ROT47 → Текст\" и введите зашифрованный текст. Поскольку ROT47 тоже симметричен, повторное применение возвращает исходное сообщение."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"ROT47 → Metin\" moduna geçin ve şifreli metni yazın. ROT47 de simetrik olduğundan ikinci kez uygulamak özgün iletiyi verir."
           }
         }
       }
@@ -3606,6 +3864,12 @@
             "state" : "translated",
             "value" : "Переключитесь в режим \"Руны → Текст\" и введите или вставьте руны, чтобы получить соответствующий текст."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Runler → Metin\" moduna geçin ve runları yazın veya yapıştırın; karşılık gelen metni alırsınız."
+          }
         }
       }
     },
@@ -3687,6 +3951,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Переключитесь в режим \"Семафор → Текст\" и введите пары стрелок через пробел (напр. \"→↘ ↑↗\"), чтобы получить соответствующий текст."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Semafor → Metin\" moduna geçin ve ok çiftlerini boşlukla ayırarak yazın (örn. \"→↘ ↑↗\"); karşılık gelen metni alırsınız."
           }
         }
       }
@@ -3770,6 +4040,12 @@
             "state" : "translated",
             "value" : "Переключитесь в режим \"Unicode → Текст\" на вкладке \"Unicode\" и введите кодовые позиции через пробел (напр. \"U+0048 U+006F U+006C U+0061\"), чтобы получить соответствующий текст."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Unicode → Metin\" moduna Unicode sekmesinde geçin ve kod noktalarını boşlukla ayırarak yazın (örn. \"U+0048 U+006F U+006C U+0061\"); karşılık gelen metni alırsınız."
+          }
         }
       }
     },
@@ -3851,6 +4127,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Изменить оформление"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Görünümü değiştir"
           }
         }
       }
@@ -3934,6 +4216,12 @@
             "state" : "translated",
             "value" : "Цезарь"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sezar"
+          }
         }
       }
     },
@@ -4015,6 +4303,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ввод шифра Цезаря"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sezar girişi"
           }
         }
       }
@@ -4098,6 +4392,12 @@
             "state" : "translated",
             "value" : "Шифрует буквы, цифры и символы с поворотом 47"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Harfleri, rakamları ve sembolleri 47 döndürmeyle şifreler"
+          }
         }
       }
     },
@@ -4179,6 +4479,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Шифрует текст шумерскими клинописными знаками"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni Sümer çivi yazısı karakterleriyle şifreler"
           }
         }
       }
@@ -4262,6 +4568,12 @@
             "state" : "translated",
             "value" : "Шифруйте текст настоящими шумерскими клинописными знаками и расшифровывайте обратно на вкладке \"Клинопись\"."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni gerçek Sümer çivi yazısı karakterleriyle şifreleyin ve tekrar çözün; \"Çivi yazısı\" sekmesinde."
+          }
         }
       }
     },
@@ -4343,6 +4655,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Шифрует текст египетскими иероглифами"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni Mısır hiyeroglifleriyle şifreler"
           }
         }
       }
@@ -4426,6 +4744,12 @@
             "state" : "translated",
             "value" : "Шифруйте текст настоящими египетскими иероглифами и расшифровывайте обратно на вкладке \"Иероглифы\"."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni gerçek Mısır hiyeroglifleriyle şifreleyin ve tekrar çözün; \"Hiyeroglifler\" sekmesinde."
+          }
         }
       }
     },
@@ -4507,6 +4831,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Шифрует текст с фиксированным сдвигом 13"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni 13 sabit kaydırmayla şifreler"
           }
         }
       }
@@ -4590,6 +4920,12 @@
             "state" : "translated",
             "value" : "Шифрует текст, сдвигая буквы алфавита"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alfabenin harflerini kaydırarak metni şifreler"
+          }
         }
       }
     },
@@ -4671,6 +5007,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Шифруйте и расшифровывайте текст шифром Цезаря с регулируемым сдвигом от 1 до 25 на вкладке \"Цезарь\"."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni 1 ile 25 arasında ayarlanabilir kaydırmayla Sezar şifresiyle şifreleyin ve çözün; \"Sezar\" sekmesinde."
           }
         }
       }
@@ -4754,6 +5096,12 @@
             "state" : "translated",
             "value" : "Шифруйте и расшифровывайте текст с помощью ROT13 — классического фиксированного сдвига на 13 позиций — на вкладке \"ROT13\"."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni klasik 13 konumluk sabit kaydırma olan ROT13 ile şifreleyin ve çözün; \"ROT13\" sekmesinde."
+          }
         }
       }
     },
@@ -4835,6 +5183,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Шифруйте и расшифровывайте текст с помощью ROT47, который помимо букв преобразует также цифры и символы, на вкладке \"ROT47\"."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni, harflere ek olarak rakamları ve sembolleri de dönüştüren ROT47 ile şifreleyin ve çözün; \"ROT47\" sekmesinde."
           }
         }
       }
@@ -4918,6 +5272,12 @@
             "state" : "translated",
             "value" : "Зашифровать текст шифром Цезаря"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni Sezar ile şifrele"
+          }
         }
       }
     },
@@ -4999,6 +5359,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Зашифровать текст клинописью"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni çivi yazısıyla şifrele"
           }
         }
       }
@@ -5082,6 +5448,12 @@
             "state" : "translated",
             "value" : "Зашифровать текст иероглифами"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni hiyeroglifle şifrele"
+          }
         }
       }
     },
@@ -5163,6 +5535,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ввод азбуки Морзе"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mors kodu girişi"
           }
         }
       }
@@ -5246,6 +5624,12 @@
             "state" : "translated",
             "value" : "Со сдвигом 3: \"Hola\" → \"Krod\"\nИспользуйте одно и то же число для шифрования и расшифровки; цифры и знаки препинания не меняются."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3 kaydırmayla: \"Hola\" → \"Krod\"\nŞifrelemek ve çözmek için aynı sayıyı kullanın; rakamlar ve noktalama işaretleri değişmez."
+          }
         }
       }
     },
@@ -5327,6 +5711,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Раковина = 0   Точка (•) = 1   Черта (▬) = 5\n6 = ▬ + •   19 = 3 черты + 4 точки\nПозиционная система с основанием 20: 2026 = 5·400 + 1·20 + 6, то есть три цифры (5, 1, 6), расположенные сверху вниз. Преобразует только числа, не буквы."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deniz kabuğu = 0   Nokta (•) = 1   Çizgi (▬) = 5\n6 = ▬ + •   19 = 3 çizgi + 4 nokta\n20 tabanlı sayı sistemi: 2026 = 5·400 + 1·20 + 6, yani yukarıdan aşağıya dizilmiş üç rakam (5, 1, 6). Yalnızca sayıları dönüştürür, harfleri değil."
           }
         }
       }
@@ -5410,6 +5800,12 @@
             "state" : "translated",
             "value" : "Продолжить"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Devam"
+          }
         }
       }
     },
@@ -5491,6 +5887,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Мгновенное преобразование"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anında dönüştürme"
           }
         }
       }
@@ -5574,6 +5976,12 @@
             "state" : "translated",
             "value" : "Конвертер текста с 16 кодами и алфавитами.\nРаботает без подключения к интернету."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni 16 kod ve alfabeye dönüştüren çevirici.\nÇevrimdışı çalışır."
+          }
         }
       }
     },
@@ -5655,6 +6063,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Преобразовать ASCII в текст"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dönüştür: ASCII → metin"
           }
         }
       }
@@ -5738,6 +6152,12 @@
             "state" : "translated",
             "value" : "Преобразовать Base64 в текст"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dönüştür: Base64 → metin"
+          }
         }
       }
     },
@@ -5819,6 +6239,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Преобразовать двоичный код в текст"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dönüştür: ikili → metin"
           }
         }
       }
@@ -5902,6 +6328,12 @@
             "state" : "translated",
             "value" : "Преобразовать шрифт Брайля в текст"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dönüştür: Braille → metin"
+          }
         }
       }
     },
@@ -5983,6 +6415,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Преобразовать майя в число"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dönüştür: Maya → sayı"
           }
         }
       }
@@ -6066,6 +6504,12 @@
             "state" : "translated",
             "value" : "Преобразовать азбуку Морзе в текст"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dönüştür: Mors → metin"
+          }
         }
       }
     },
@@ -6147,6 +6591,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Преобразовать НАТО в текст"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dönüştür: NATO → metin"
           }
         }
       }
@@ -6230,6 +6680,12 @@
             "state" : "translated",
             "value" : "Преобразовать число в майя"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dönüştür: sayı → Maya"
+          }
         }
       }
     },
@@ -6311,6 +6767,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Преобразовать огам в текст"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dönüştür: Ogham → metin"
           }
         }
       }
@@ -6394,6 +6856,12 @@
             "state" : "translated",
             "value" : "Преобразовать ROT13 в текст"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dönüştür: ROT13 → metin"
+          }
         }
       }
     },
@@ -6475,6 +6943,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Преобразовать ROT47 в текст"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dönüştür: ROT47 → metin"
           }
         }
       }
@@ -6558,6 +7032,12 @@
             "state" : "translated",
             "value" : "Преобразовать руны в текст"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dönüştür: run → metin"
+          }
         }
       }
     },
@@ -6639,6 +7119,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Преобразовать семафор в текст"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dönüştür: semafor → metin"
           }
         }
       }
@@ -6722,6 +7208,12 @@
             "state" : "translated",
             "value" : "Преобразовать текст в ASCII"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dönüştür: metin → ASCII"
+          }
         }
       }
     },
@@ -6803,6 +7295,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Преобразовать текст в Base64"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dönüştür: metin → Base64"
           }
         }
       }
@@ -6886,6 +7384,12 @@
             "state" : "translated",
             "value" : "Преобразовать текст в двоичный код"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dönüştür: metin → ikili"
+          }
         }
       }
     },
@@ -6967,6 +7471,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Преобразовать текст в шрифт Брайля"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dönüştür: metin → Braille"
           }
         }
       }
@@ -7050,6 +7560,12 @@
             "state" : "translated",
             "value" : "Преобразовать текст в азбуку Морзе"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dönüştür: metin → Mors"
+          }
         }
       }
     },
@@ -7131,6 +7647,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Преобразовать текст в НАТО"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dönüştür: metin → NATO"
           }
         }
       }
@@ -7214,6 +7736,12 @@
             "state" : "translated",
             "value" : "Преобразовать текст в огам"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dönüştür: metin → Ogham"
+          }
         }
       }
     },
@@ -7295,6 +7823,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Преобразовать текст в ROT13"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dönüştür: metin → ROT13"
           }
         }
       }
@@ -7378,6 +7912,12 @@
             "state" : "translated",
             "value" : "Преобразовать текст в ROT47"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dönüştür: metin → ROT47"
+          }
         }
       }
     },
@@ -7459,6 +7999,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Преобразовать текст в руны"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dönüştür: metin → run"
           }
         }
       }
@@ -7542,6 +8088,12 @@
             "state" : "translated",
             "value" : "Преобразовать текст в семафор"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dönüştür: metin → semafor"
+          }
         }
       }
     },
@@ -7623,6 +8175,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Преобразовать текст в Unicode"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dönüştür: metin → Unicode"
           }
         }
       }
@@ -7706,6 +8264,12 @@
             "state" : "translated",
             "value" : "Преобразовать Unicode в текст"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dönüştür: Unicode → metin"
+          }
         }
       }
     },
@@ -7787,6 +8351,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Преобразует текст в азбуку Морзе и азбуку Морзе в текст одним касанием."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni tek dokunuşla Mors koduna veya Mors kodunu metne dönüştürür."
           }
         }
       }
@@ -7870,6 +8440,12 @@
             "state" : "translated",
             "value" : "Преобразует числа в цифры майя (основание 20)"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sayıları Maya rakamlarına dönüştürür (20 tabanlı)"
+          }
         }
       }
     },
@@ -7951,6 +8527,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Преобразует числа в цифры майя с основанием 20, нарисованные точками, чертами и раковинами, и наоборот, на вкладке \"Майя\"."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sayıları nokta, çizgi ve deniz kabuklarıyla çizilen 20 tabanlı Maya rakamlarına ve tersine dönüştürür; \"Maya\" sekmesinde."
           }
         }
       }
@@ -8034,6 +8616,12 @@
             "state" : "translated",
             "value" : "Преобразует текст во флаги морского семафора"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni deniz semaforu bayraklarına dönüştürür"
+          }
         }
       }
     },
@@ -8115,6 +8703,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Преобразует текст во флаги морского семафора и наоборот, показывая стрелками положение обеих рук, на вкладке \"Семафор\"."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni deniz semaforu bayraklarına ve tersine dönüştürür, iki kolun konumunu oklarla gösterir; \"Semafor\" sekmesinde."
           }
         }
       }
@@ -8198,6 +8792,12 @@
             "state" : "translated",
             "value" : "Мгновенно преобразует текст в Base64"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni anında Base64’e dönüştürür"
+          }
         }
       }
     },
@@ -8279,6 +8879,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Преобразует текст в Base64 и наоборот — удобно для электронной почты, URL или JSON — на вкладке \"Base64\"."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni Base64’e ve tersine dönüştürür; e-postalar, URL’ler veya JSON için idealdir; \"Base64\" sekmesinde."
           }
         }
       }
@@ -8362,6 +8968,12 @@
             "state" : "translated",
             "value" : "Мгновенно преобразует текст в шрифт Брайля Unicode"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni anında Unicode Braille’e dönüştürür"
+          }
         }
       }
     },
@@ -8443,6 +9055,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Преобразует текст в шрифт Брайля Unicode и наоборот, включая заглавные буквы и числа, на вкладке \"Брайль\"."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni Unicode Braille’e ve tersine dönüştürür; büyük harfler ve sayılar dahil; \"Braille\" sekmesinde."
           }
         }
       }
@@ -8526,6 +9144,12 @@
             "state" : "translated",
             "value" : "Мгновенно преобразует текст в двоичный код"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni anında ikili koda dönüştürür"
+          }
         }
       }
     },
@@ -8607,6 +9231,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Преобразует текст в 8-битный двоичный код и наоборот на вкладке \"Двоичный\"."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni 8 bitlik ikili koda ve tersine dönüştürür; \"İkili\" sekmesinde."
           }
         }
       }
@@ -8690,6 +9320,12 @@
             "state" : "translated",
             "value" : "Мгновенно преобразует текст в азбуку Морзе"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni anında Mors koduna dönüştürür"
+          }
         }
       }
     },
@@ -8771,6 +9407,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Мгновенно преобразует текст в коды ASCII"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni anında ASCII kodlarına dönüştürür"
           }
         }
       }
@@ -8854,6 +9496,12 @@
             "state" : "translated",
             "value" : "Преобразует текст в десятичные коды ASCII и наоборот на вкладке \"ASCII\"."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni ondalık ASCII kodlarına ve tersine dönüştürür; \"ASCII\" sekmesinde."
+          }
         }
       }
     },
@@ -8935,6 +9583,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Преобразует текст в кодовые позиции Unicode (включая эмодзи) и наоборот на вкладке \"Unicode\"."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni Unicode kod noktalarına (emoji dahil) ve tersine dönüştürür; \"Unicode\" sekmesinde."
           }
         }
       }
@@ -9018,6 +9672,12 @@
             "state" : "translated",
             "value" : "Мгновенно преобразует текст в кодовые позиции Unicode"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni anında Unicode kod noktalarına dönüştürür"
+          }
         }
       }
     },
@@ -9099,6 +9759,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Преобразует текст в фонетический алфавит НАТО"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni NATO heceleme alfabesine dönüştürür"
           }
         }
       }
@@ -9182,6 +9848,12 @@
             "state" : "translated",
             "value" : "Преобразует текст в фонетический алфавит НАТО (Alfa, Bravo, Charlie...) и наоборот на вкладке \"НАТО\"."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni NATO heceleme alfabesine (Alfa, Bravo, Charlie...) ve tersine dönüştürür; \"NATO\" sekmesinde."
+          }
         }
       }
     },
@@ -9263,6 +9935,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Преобразует текст в рунический алфавит старший футарк"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni Elder Futhark run alfabesine dönüştürür"
           }
         }
       }
@@ -9346,6 +10024,12 @@
             "state" : "translated",
             "value" : "Преобразует текст в рунический алфавит старший футарк — настоящий древнегерманский алфавит — на вкладке \"Руны\"."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni Elder Futhark run alfabesine, yani gerçek eski Germen alfabesine dönüştürür; \"Runler\" sekmesinde."
+          }
         }
       }
     },
@@ -9427,6 +10111,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Преобразует текст в древний ирландский алфавит огам"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni eski İrlanda Ogham alfabesine dönüştürür"
           }
         }
       }
@@ -9510,6 +10200,12 @@
             "state" : "translated",
             "value" : "Преобразует текст в древний ирландский алфавит огам на вкладке \"Огам\"."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni eski İrlanda Ogham alfabesine dönüştürür; \"Ogham\" sekmesinde."
+          }
         }
       }
     },
@@ -9591,6 +10287,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Скопируйте результат в буфер обмена и вставьте его куда нужно."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sonucu panoya kopyalayın ve ihtiyacınız olan yere yapıştırın."
           }
         }
       }
@@ -9674,6 +10376,12 @@
             "state" : "translated",
             "value" : "Копирование в один клик"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tek tıkla kopyala"
+          }
         }
       }
     },
@@ -9755,6 +10463,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Копировать результат"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sonucu kopyala"
           }
         }
       }
@@ -9838,6 +10552,12 @@
             "state" : "translated",
             "value" : "Копировать результат"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sonucu kopyala"
+          }
         }
       }
     },
@@ -9919,6 +10639,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Клинопись"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Çivi yazısı"
           }
         }
       }
@@ -10002,6 +10728,12 @@
             "state" : "translated",
             "value" : "Ввод клинописи"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Çivi yazısı girişi"
+          }
         }
       }
     },
@@ -10083,6 +10815,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Расшифровать шифр Цезаря в текст"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sezar’ı metne çöz"
           }
         }
       }
@@ -10166,6 +10904,12 @@
             "state" : "translated",
             "value" : "Расшифровать клинопись в текст"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Çivi yazısını metne çöz"
+          }
         }
       }
     },
@@ -10247,6 +10991,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Расшифровать иероглифы в текст"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiyeroglifleri metne çöz"
           }
         }
       }
@@ -10330,6 +11080,12 @@
             "state" : "translated",
             "value" : "С помощью значка солнца/луны на панели инструментов можно выбрать системное, светлое или тёмное оформление."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Araç çubuğundaki güneş/ay simgesiyle Sistem, Açık veya Koyu görünümü seçebilirsiniz."
+          }
         }
       }
     },
@@ -10411,6 +11167,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Сдвиг"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaydırma"
           }
         }
       }
@@ -10494,6 +11256,12 @@
             "state" : "translated",
             "value" : "В обоих направлениях"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Her iki yön"
+          }
         }
       }
     },
@@ -10575,6 +11343,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Значок искры (✨) на панели инструментов в любой момент показывает полный список возможностей Signalist."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Araç çubuğundaki kıvılcım simgesi (✨) Signalist’in tüm özelliklerinin listesini her an gösterir."
           }
         }
       }
@@ -10658,6 +11432,12 @@
             "state" : "translated",
             "value" : "Выберите режим \"Текст → Морзе\", введите любой текст в поле ввода, и код Морзе автоматически появится в разделе \"Результат\". Пробелы между словами отображаются как \"/\"."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Metin → Mors\" modunu seçin, giriş alanına istediğiniz metni yazın; Mors kodu \"Sonuç\" altında otomatik olarak görünür. Sözcükler arasındaki boşluklar \"/\" olarak gösterilir."
+          }
         }
       }
     },
@@ -10739,6 +11519,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Выберите предпочитаемое оформление или позвольте Signalist следовать системному."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tercih ettiğiniz görünümü seçin veya Signalist’in sistemi izlemesine izin verin."
           }
         }
       }
@@ -10822,6 +11608,12 @@
             "state" : "translated",
             "value" : "Введите текст и мгновенно получите код Морзе без дополнительных кнопок."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni yazın ve ek düğmeler olmadan anında Mors kodunu alın."
+          }
         }
       }
     },
@@ -10903,6 +11695,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Слушайте код Морзе по мере его создания — с настоящими тонами радиотелеграфа. Отключить звук можно в любой момент на панели инструментов."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mors kodunu üretilirken, gerçek radyotelgraf tonlarıyla dinleyin. Sesi istediğiniz zaman araç çubuğundan kapatabilirsiniz."
           }
         }
       }
@@ -10986,6 +11784,12 @@
             "state" : "translated",
             "value" : "Основные"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Genel"
+          }
         }
       }
     },
@@ -11067,6 +11871,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Иероглифы"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiyeroglifler"
           }
         }
       }
@@ -11150,6 +11960,12 @@
             "state" : "translated",
             "value" : "Ввод иероглифов"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiyeroglif girişi"
+          }
         }
       }
     },
@@ -11231,6 +12047,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Очистить"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Temizle"
           }
         }
       }
@@ -11314,6 +12136,12 @@
             "state" : "translated",
             "value" : "Готово"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bitti"
+          }
         }
       }
     },
@@ -11395,6 +12223,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Майя"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maya"
           }
         }
       }
@@ -11478,6 +12312,12 @@
             "state" : "translated",
             "value" : "Режим"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mod"
+          }
         }
       }
     },
@@ -11560,6 +12400,12 @@
             "state" : "translated",
             "value" : "Светлый и тёмный режим"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Açık ve koyu mod"
+          }
         }
       }
     },
@@ -11638,6 +12484,12 @@
           }
         },
         "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Morse"
+          }
+        },
+        "tr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Morse"
@@ -11724,6 +12576,12 @@
             "state" : "translated",
             "value" : "Показать новые функции снова"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yenilikleri tekrar göster"
+          }
         }
       }
     },
@@ -11802,6 +12660,12 @@
           }
         },
         "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NATO"
+          }
+        },
+        "tr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "NATO"
@@ -11888,6 +12752,12 @@
             "state" : "translated",
             "value" : "Ввод НАТО"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NATO girişi"
+          }
         }
       }
     },
@@ -11969,6 +12839,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Что нового в Signalist"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Signalist’te Yenilikler"
           }
         }
       }
@@ -12052,6 +12928,12 @@
             "state" : "translated",
             "value" : "Новая вкладка: ASCII"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeni sekme: ASCII"
+          }
         }
       }
     },
@@ -12133,6 +13015,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Новая вкладка: Base64"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeni sekme: Base64"
           }
         }
       }
@@ -12216,6 +13104,12 @@
             "state" : "translated",
             "value" : "Новая вкладка: Двоичный"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeni sekme: İkili"
+          }
         }
       }
     },
@@ -12297,6 +13191,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Новая вкладка: Брайль"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeni sekme: Braille"
           }
         }
       }
@@ -12380,6 +13280,12 @@
             "state" : "translated",
             "value" : "Новая вкладка: Цезарь"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeni sekme: Sezar"
+          }
         }
       }
     },
@@ -12461,6 +13367,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Новая вкладка: Клинопись"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeni sekme: Çivi yazısı"
           }
         }
       }
@@ -12544,6 +13456,12 @@
             "state" : "translated",
             "value" : "Новая вкладка: Иероглифы"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeni sekme: Hiyeroglifler"
+          }
         }
       }
     },
@@ -12625,6 +13543,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Новая вкладка: Майя"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeni sekme: Maya"
           }
         }
       }
@@ -12708,6 +13632,12 @@
             "state" : "translated",
             "value" : "Новая вкладка: НАТО"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeni sekme: NATO"
+          }
         }
       }
     },
@@ -12789,6 +13719,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Новая вкладка: Огам"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeni sekme: Ogham"
           }
         }
       }
@@ -12872,6 +13808,12 @@
             "state" : "translated",
             "value" : "Новая вкладка: ROT13"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeni sekme: ROT13"
+          }
         }
       }
     },
@@ -12953,6 +13895,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Новая вкладка: ROT47"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeni sekme: ROT47"
           }
         }
       }
@@ -13036,6 +13984,12 @@
             "state" : "translated",
             "value" : "Новая вкладка: Руны"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeni sekme: Runler"
+          }
         }
       }
     },
@@ -13117,6 +14071,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Новая вкладка: Семафор"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeni sekme: Semafor"
           }
         }
       }
@@ -13200,6 +14160,12 @@
             "state" : "translated",
             "value" : "Новая вкладка: Unicode"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeni sekme: Unicode"
+          }
         }
       }
     },
@@ -13281,6 +14247,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ввод цифр майя"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maya rakamı girişi"
           }
         }
       }
@@ -13364,6 +14336,12 @@
             "state" : "translated",
             "value" : "Ввод чисел"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sayı girişi"
+          }
         }
       }
     },
@@ -13442,6 +14420,12 @@
           }
         },
         "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ogham"
+          }
+        },
+        "tr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ogham"
@@ -13528,6 +14512,12 @@
             "state" : "translated",
             "value" : "Ввод огама"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ogham girişi"
+          }
         }
       }
     },
@@ -13609,6 +14599,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Краткий справочник — ASCII"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hızlı başvuru — ASCII"
           }
         }
       }
@@ -13692,6 +14688,12 @@
             "state" : "translated",
             "value" : "Краткий справочник — Base64"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hızlı başvuru — Base64"
+          }
         }
       }
     },
@@ -13773,6 +14775,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Краткий справочник — Двоичный"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hızlı başvuru — İkili"
           }
         }
       }
@@ -13856,6 +14864,12 @@
             "state" : "translated",
             "value" : "Краткий справочник — Брайль"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hızlı başvuru — Braille"
+          }
         }
       }
     },
@@ -13937,6 +14951,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Краткий справочник — Цезарь"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hızlı başvuru — Sezar"
           }
         }
       }
@@ -14020,6 +15040,12 @@
             "state" : "translated",
             "value" : "Краткий справочник — Клинопись"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hızlı başvuru — Çivi yazısı"
+          }
         }
       }
     },
@@ -14101,6 +15127,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Краткий справочник — Иероглифы"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hızlı başvuru — Hiyeroglifler"
           }
         }
       }
@@ -14184,6 +15216,12 @@
             "state" : "translated",
             "value" : "Краткий справочник — Майя"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hızlı başvuru — Maya"
+          }
         }
       }
     },
@@ -14265,6 +15303,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Краткий справочник — Морзе"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hızlı başvuru — Mors"
           }
         }
       }
@@ -14348,6 +15392,12 @@
             "state" : "translated",
             "value" : "Краткий справочник — НАТО"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hızlı başvuru — NATO"
+          }
         }
       }
     },
@@ -14429,6 +15479,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Краткий справочник — Огам"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hızlı başvuru — Ogham"
           }
         }
       }
@@ -14512,6 +15568,12 @@
             "state" : "translated",
             "value" : "Краткий справочник — ROT13"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hızlı başvuru — ROT13"
+          }
         }
       }
     },
@@ -14593,6 +15655,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Краткий справочник — ROT47"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hızlı başvuru — ROT47"
           }
         }
       }
@@ -14676,6 +15744,12 @@
             "state" : "translated",
             "value" : "Краткий справочник — Руны"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hızlı başvuru — Runler"
+          }
         }
       }
     },
@@ -14757,6 +15831,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Краткий справочник — Семафор"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hızlı başvuru — Semafor"
           }
         }
       }
@@ -14840,6 +15920,12 @@
             "state" : "translated",
             "value" : "Краткий справочник — Unicode"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hızlı başvuru — Unicode"
+          }
         }
       }
     },
@@ -14921,6 +16007,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Воспроизвести звук"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sesi çal"
           }
         }
       }
@@ -15004,6 +16096,12 @@
             "state" : "translated",
             "value" : "Результат"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sonuç"
+          }
         }
       }
     },
@@ -15082,6 +16180,12 @@
           }
         },
         "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ROT13"
+          }
+        },
+        "tr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "ROT13"
@@ -15168,6 +16272,12 @@
             "state" : "translated",
             "value" : "Ввод ROT13"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ROT13 girişi"
+          }
         }
       }
     },
@@ -15246,6 +16356,12 @@
           }
         },
         "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ROT47"
+          }
+        },
+        "tr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "ROT47"
@@ -15332,6 +16448,12 @@
             "state" : "translated",
             "value" : "Ввод ROT47"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ROT47 girişi"
+          }
         }
       }
     },
@@ -15413,6 +16535,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Руны"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Runler"
           }
         }
       }
@@ -15496,6 +16624,12 @@
             "state" : "translated",
             "value" : "Ввод рун"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Run girişi"
+          }
         }
       }
     },
@@ -15577,6 +16711,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Завершить Signalist"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Signalist’ten Çık"
           }
         }
       }
@@ -15660,6 +16800,12 @@
             "state" : "translated",
             "value" : "Семафор"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Semafor"
+          }
         }
       }
     },
@@ -15742,6 +16888,12 @@
             "state" : "translated",
             "value" : "Ввод семафора"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Semafor girişi"
+          }
         }
       }
     },
@@ -15820,6 +16972,12 @@
           }
         },
         "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Signalist"
+          }
+        },
+        "tr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Signalist"
@@ -15906,6 +17064,12 @@
             "state" : "translated",
             "value" : "Справка Signalist"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Signalist Yardım"
+          }
         }
       }
     },
@@ -15987,6 +17151,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Отключить звук"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sesi kapat"
           }
         }
       }
@@ -16070,6 +17240,12 @@
             "state" : "translated",
             "value" : "Звук азбуки Морзе"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mors sesi"
+          }
         }
       }
     },
@@ -16151,6 +17327,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ввод текста"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metin girişi"
           }
         }
       }
@@ -16234,6 +17416,12 @@
             "state" : "translated",
             "value" : "Всё, что нужно знать для работы с приложением"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uygulamayı kullanmak için bilmeniz gereken her şey"
+          }
         }
       }
     },
@@ -16316,6 +17504,12 @@
             "state" : "translated",
             "value" : "Всё, что можно делать в новой версии"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeni sürümle yapabileceğiniz her şey"
+          }
         }
       }
     },
@@ -16394,6 +17588,12 @@
           }
         },
         "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unicode"
+          }
+        },
+        "tr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Unicode"
@@ -16480,6 +17680,12 @@
             "state" : "translated",
             "value" : "Ввод Unicode"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unicode girişi"
+          }
         }
       }
     },
@@ -16561,6 +17767,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Используйте кнопку \"Копировать результат\", чтобы скопировать преобразованный текст в буфер обмена и вставить его куда нужно."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Sonucu kopyala\" düğmesini kullanarak dönüştürülen metni panoya alın ve ihtiyacınız olan yere yapıştırın."
           }
         }
       }
@@ -16644,6 +17856,12 @@
             "state" : "translated",
             "value" : "Перейдите на вкладку \"ASCII\", выберите режим \"Текст → ASCII\" и введите любой текст. Каждый символ переводится в свой десятичный код (напр. \"A\" = \"65\"); коды разделяются пробелами."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"ASCII\" sekmesine gidin, \"Metin → ASCII\" modunu seçin ve istediğiniz metni yazın. Her karakter ondalık koduna çevrilir (örn. \"A\" = \"65\"), boşlukla ayrılır."
+          }
         }
       }
     },
@@ -16725,6 +17943,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Перейдите на вкладку \"Base64\", выберите режим \"Текст → Base64\" и введите любой текст. Результат — строка Base64, готовая для электронной почты, URL или JSON."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Base64\" sekmesine gidin, \"Metin → Base64\" modunu seçin ve istediğiniz metni yazın. Sonuç, e-postalar, URL’ler veya JSON için hazır bir Base64 dizesidir."
           }
         }
       }
@@ -16808,6 +18032,12 @@
             "state" : "translated",
             "value" : "Перейдите на вкладку \"Двоичный\", выберите режим \"Текст → Двоичный\" и введите любой текст. Каждый символ переводится в 8-битный байт (напр. \"A\" = \"01000001\"); байты разделяются пробелами."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"İkili\" sekmesine gidin, \"Metin → İkili\" modunu seçin ve istediğiniz metni yazın. Her karakter 8 bitlik bir bayta çevrilir (örn. \"A\" = \"01000001\"), boşlukla ayrılır."
+          }
         }
       }
     },
@@ -16889,6 +18119,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Перейдите на вкладку \"Брайль\", выберите режим \"Текст → Брайль\" и введите любой текст. Результат показывается ячейками шрифта Брайля Unicode, включая заглавные буквы и числа."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Braille\" sekmesine gidin, \"Metin → Braille\" modunu seçin ve istediğiniz metni yazın. Sonuç, büyük harfler ve sayılar dahil Unicode Braille hücreleriyle gösterilir."
           }
         }
       }
@@ -16972,6 +18208,12 @@
             "state" : "translated",
             "value" : "Перейдите на вкладку \"Цезарь\", выберите режим \"Текст → Цезарь\", настройте сдвиг ползунком (1–25) и введите любой текст. Каждая буква сдвигается на это число позиций в алфавите."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Sezar\" sekmesine gidin, \"Metin → Sezar\" modunu seçin, kaydırmayı kaydırıcıyla (1–25) ayarlayın ve istediğiniz metni yazın. Her harf alfabede bu kadar konum kaydırılır."
+          }
         }
       }
     },
@@ -17053,6 +18295,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Перейдите на вкладку \"Клинопись\", выберите режим \"Текст → Клинопись\" и введите любой текст. Каждая буква заменяется настоящим шумерским клинописным знаком; знаки разделяются пробелами."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Çivi yazısı\" sekmesine gidin, \"Metin → Çivi yazısı\" modunu seçin ve istediğiniz metni yazın. Her harf gerçek bir Sümer çivi yazısı karakteriyle değiştirilir, boşlukla ayrılır."
           }
         }
       }
@@ -17136,6 +18384,12 @@
             "state" : "translated",
             "value" : "Перейдите на вкладку \"Иероглифы\", выберите режим \"Текст → Иероглифы\" и введите любой текст. Каждая буква заменяется настоящим египетским иероглифом; знаки разделяются пробелами."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Hiyeroglifler\" sekmesine gidin, \"Metin → Hiyeroglifler\" modunu seçin ve istediğiniz metni yazın. Her harf gerçek bir Mısır hiyeroglif sembolüyle değiştirilir, boşlukla ayrılır."
+          }
         }
       }
     },
@@ -17217,6 +18471,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Перейдите на вкладку \"Майя\", выберите режим \"Число → Майя\" и введите одно или несколько чисел (напр. \"2026\"). Они рисуются как вертикально сложенные цифры майя. Эта вкладка преобразует только числа, не буквы."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Maya\" sekmesine gidin, \"Sayı → Maya\" modunu seçin ve bir veya daha fazla sayı yazın (örn. \"2026\"). Dikey olarak istiflenmiş Maya rakamları olarak çizilirler. Bu sekme yalnızca sayıları dönüştürür, harfleri değil."
           }
         }
       }
@@ -17300,6 +18560,12 @@
             "state" : "translated",
             "value" : "Перейдите на вкладку \"НАТО\", выберите режим \"Текст → НАТО\" и введите любой текст. Каждая буква и цифра переводится в своё слово фонетического алфавита (напр. \"A\" = \"Alfa\"). Пробелы между словами отображаются как \"/\"."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"NATO\" sekmesine gidin, \"Metin → NATO\" modunu seçin ve istediğiniz metni yazın. Her harf ve rakam heceleme sözcüğüne çevrilir (örn. \"A\" = \"Alfa\"). Sözcükler arasındaki boşluklar \"/\" olarak gösterilir."
+          }
         }
       }
     },
@@ -17381,6 +18647,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Перейдите на вкладку \"Огам\", выберите режим \"Текст → Огам\" и введите любой текст. Каждая буква переводится в свой знак древнего ирландского алфавита, без пробелов между буквами."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Ogham\" sekmesine gidin, \"Metin → Ogham\" modunu seçin ve istediğiniz metni yazın. Her harf eski İrlanda alfabesindeki işaretine çevrilir, harfler arasında boşluk olmaz."
           }
         }
       }
@@ -17464,6 +18736,12 @@
             "state" : "translated",
             "value" : "Перейдите на вкладку \"ROT13\", выберите режим \"Текст → ROT13\" и введите любой текст. Каждая буква всегда сдвигается на 13 позиций, ничего настраивать не нужно."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"ROT13\" sekmesine gidin, \"Metin → ROT13\" modunu seçin ve istediğiniz metni yazın. Her harf her zaman 13 konum kaydırılır, yapılandırılacak bir şey yoktur."
+          }
         }
       }
     },
@@ -17545,6 +18823,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Перейдите на вкладку \"ROT47\", выберите режим \"Текст → ROT47\" и введите любой текст. В отличие от ROT13, он преобразует также цифры и знаки препинания, а не только буквы."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"ROT47\" sekmesine gidin, \"Metin → ROT47\" modunu seçin ve istediğiniz metni yazın. ROT13’ün aksine yalnızca harfleri değil, rakamları ve noktalama işaretlerini de dönüştürür."
           }
         }
       }
@@ -17628,6 +18912,12 @@
             "state" : "translated",
             "value" : "Перейдите на вкладку \"Руны\", выберите режим \"Текст → Руны\" и введите любой текст. Каждая буква переводится в свою руну алфавита старший футарк, без пробелов между буквами."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Runler\" sekmesine gidin, \"Metin → Runler\" modunu seçin ve istediğiniz metni yazın. Her harf, Elder Futhark alfabesindeki karşılığı olan runa çevrilir, harfler arasında boşluk olmaz."
+          }
         }
       }
     },
@@ -17709,6 +18999,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Перейдите на вкладку \"Семафор\", выберите режим \"Текст → Семафор\" и введите любой текст. Каждая буква отображается парой стрелок, показывающих положение правой и левой руки."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Semafor\" sekmesine gidin, \"Metin → Semafor\" modunu seçin ve istediğiniz metni yazın. Her harf, sağ ve sol kolun konumunu gösteren bir ok çifti olarak görüntülenir."
           }
         }
       }
@@ -17792,6 +19088,12 @@
             "state" : "translated",
             "value" : "Перейдите на вкладку \"Unicode\", выберите режим \"Текст → Unicode\" и введите любой текст, в том числе эмодзи. Каждый символ переводится в свою кодовую позицию (напр. \"A\" = \"U+0041\"); позиции разделяются пробелами."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Unicode\" sekmesine gidin, \"Metin → Unicode\" modunu seçin ve istediğiniz metni, emoji dahil yazın. Her karakter kod noktasına çevrilir (örn. \"A\" = \"U+0041\"), boşlukla ayrılır."
+          }
         }
       }
     },
@@ -17873,6 +19175,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Показать новые функции"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yenilikleri göster"
           }
         }
       }
@@ -17956,6 +19264,12 @@
             "state" : "translated",
             "value" : "Снова показывает окно новых функций при следующем открытии Signalist."
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Signalist’i bir sonraki açışınızda yenilikler penceresini tekrar gösterir."
+          }
         }
       }
     },
@@ -18037,6 +19351,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Режим преобразования"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dönüştürme modu"
           }
         }
       }
@@ -18120,6 +19440,12 @@
             "state" : "translated",
             "value" : "Выберите: преобразовать текст в код или код в текст"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metni koda mı yoksa kodu metne mi dönüştüreceğinizi seçin"
+          }
         }
       }
     },
@@ -18201,6 +19527,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Введите или вставьте сюда содержимое для преобразования. Результат обновляется мгновенно."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dönüştürülecek içeriği buraya yazın veya yapıştırın. Sonuç anında güncellenir."
           }
         }
       }
@@ -18284,6 +19616,12 @@
             "state" : "translated",
             "value" : "Копирует результат в буфер обмена"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sonucu panoya kopyalar"
+          }
         }
       }
     },
@@ -18365,6 +19703,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Очищает введённый текст и результат"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Girilen metni ve sonucu temizler"
           }
         }
       }
@@ -18448,6 +19792,12 @@
             "state" : "translated",
             "value" : "Позиций: %lld"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konum: %lld"
+          }
         }
       }
     },
@@ -18529,6 +19879,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Цифра майя: %lld"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maya rakamı: %lld"
           }
         }
       }
@@ -18612,6 +19968,12 @@
             "state" : "translated",
             "value" : "Системное"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sistem"
+          }
         }
       }
     },
@@ -18694,6 +20056,12 @@
             "state" : "translated",
             "value" : "Светлое"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Açık"
+          }
         }
       }
     },
@@ -18775,6 +20143,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Тёмное"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Koyu"
           }
         }
       }
@@ -18859,6 +20233,12 @@
             "state" : "translated",
             "value" : "Текст → ASCII"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metin → ASCII"
+          }
         }
       }
     },
@@ -18941,6 +20321,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ASCII → Текст"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ASCII → Metin"
           }
         }
       }
@@ -19025,6 +20411,12 @@
             "state" : "translated",
             "value" : "Текст → Base64"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metin → Base64"
+          }
         }
       }
     },
@@ -19107,6 +20499,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Base64 → Текст"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Base64 → Metin"
           }
         }
       }
@@ -19191,6 +20589,12 @@
             "state" : "translated",
             "value" : "Текст → Двоичный"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metin → İkili"
+          }
         }
       }
     },
@@ -19273,6 +20677,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Двоичный → Текст"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "İkili → Metin"
           }
         }
       }
@@ -19357,6 +20767,12 @@
             "state" : "translated",
             "value" : "Текст → Брайль"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metin → Braille"
+          }
         }
       }
     },
@@ -19439,6 +20855,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Брайль → Текст"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Braille → Metin"
           }
         }
       }
@@ -19523,6 +20945,12 @@
             "state" : "translated",
             "value" : "Текст → Цезарь"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metin → Sezar"
+          }
         }
       }
     },
@@ -19605,6 +21033,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Цезарь → Текст"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sezar → Metin"
           }
         }
       }
@@ -19689,6 +21123,12 @@
             "state" : "translated",
             "value" : "Текст → Клинопись"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metin → Çivi yazısı"
+          }
         }
       }
     },
@@ -19771,6 +21211,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Клинопись → Текст"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Çivi yazısı → Metin"
           }
         }
       }
@@ -19855,6 +21301,12 @@
             "state" : "translated",
             "value" : "Текст → Иероглифы"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metin → Hiyeroglifler"
+          }
         }
       }
     },
@@ -19937,6 +21389,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Иероглифы → Текст"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiyeroglifler → Metin"
           }
         }
       }
@@ -20021,6 +21479,12 @@
             "state" : "translated",
             "value" : "Число → Майя"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sayı → Maya"
+          }
         }
       }
     },
@@ -20103,6 +21567,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Майя → Число"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maya → Sayı"
           }
         }
       }
@@ -20187,6 +21657,12 @@
             "state" : "translated",
             "value" : "Текст → Морзе"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metin → Mors"
+          }
         }
       }
     },
@@ -20269,6 +21745,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Морзе → Текст"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mors → Metin"
           }
         }
       }
@@ -20353,6 +21835,12 @@
             "state" : "translated",
             "value" : "Текст → НАТО"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metin → NATO"
+          }
         }
       }
     },
@@ -20435,6 +21923,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "НАТО → Текст"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NATO → Metin"
           }
         }
       }
@@ -20519,6 +22013,12 @@
             "state" : "translated",
             "value" : "Текст → Огам"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metin → Ogham"
+          }
         }
       }
     },
@@ -20601,6 +22101,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Огам → Текст"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ogham → Metin"
           }
         }
       }
@@ -20685,6 +22191,12 @@
             "state" : "translated",
             "value" : "Текст → ROT13"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metin → ROT13"
+          }
         }
       }
     },
@@ -20767,6 +22279,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ROT13 → Текст"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ROT13 → Metin"
           }
         }
       }
@@ -20851,6 +22369,12 @@
             "state" : "translated",
             "value" : "Текст → ROT47"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metin → ROT47"
+          }
         }
       }
     },
@@ -20933,6 +22457,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ROT47 → Текст"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ROT47 → Metin"
           }
         }
       }
@@ -21017,6 +22547,12 @@
             "state" : "translated",
             "value" : "Текст → Руны"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metin → Runler"
+          }
         }
       }
     },
@@ -21099,6 +22635,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Руны → Текст"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Runler → Metin"
           }
         }
       }
@@ -21183,6 +22725,12 @@
             "state" : "translated",
             "value" : "Текст → Семафор"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metin → Semafor"
+          }
         }
       }
     },
@@ -21265,6 +22813,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Семафор → Текст"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Semafor → Metin"
           }
         }
       }
@@ -21349,6 +22903,12 @@
             "state" : "translated",
             "value" : "Текст → Unicode"
           }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Metin → Unicode"
+          }
         }
       }
     },
@@ -21431,6 +22991,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Unicode → Текст"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unicode → Metin"
           }
         }
       }
