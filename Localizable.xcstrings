@@ -86,6 +86,12 @@
             "state" : "translated",
             "value" : "\"Hola\" → \"SG9sYQ==\"\nDiğer kodlardan farklı olarak Base64, harf harf değil, metnin tamamını dönüştürür."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Hola\" → \"SG9sYQ==\"\nZa razliku od drugih kodova, Base64 ne pretvara slovo po slovo, nego cijeli tekst."
+          }
         }
       }
     },
@@ -173,6 +179,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "\"Hola\" → \"Ubyn\"\n13 sabit kaydırmalı bir Sezar şifresidir; iki kez uygulandığında özgün metin geri gelir."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Hola\" → \"Ubyn\"\nTo je Cezarova šifra s fiksnim pomakom od 13; primijenjena dvaput vraća izvorni tekst."
           }
         }
       }
@@ -262,6 +274,12 @@
             "state" : "translated",
             "value" : "\"Hola123!\" → \"w@=2`abP\"\nROT13’ten farklı olarak yalnızca harfleri değil, rakamları ve sembolleri de döndürür. O da simetriktir."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Hola123!\" → \"w@=2`abP\"\nZa razliku od ROT13, rotira i znamenke i simbole, a ne samo slova. Također je simetričan."
+          }
         }
       }
     },
@@ -346,6 +364,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "hr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld"
@@ -438,6 +462,12 @@
             "state" : "translated",
             "value" : "%lld karakter"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Znakova: %lld"
+          }
         }
       }
     },
@@ -522,6 +552,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: •−   B: −•••   C: −•−•   D: −••   E: •\nS: •••   O: −−−   (SOS = ••• −−− •••)"
+          }
+        },
+        "hr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "A: •−   B: −•••   C: −•−•   D: −••   E: •\nS: •••   O: −−−   (SOS = ••• −−− •••)"
@@ -614,6 +650,12 @@
             "state" : "translated",
             "value" : "A: →↘↓   B: →↓\nHer harf iki oktan oluşur: önce sağ kol, sonra sol kol. \"/\" sözcükleri ayırır."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: →↘↓   B: →↓\nSvako slovo čine dvije strelice: prvo desna ruka, zatim lijeva. \"/\" odvaja riječi."
+          }
         }
       }
     },
@@ -701,6 +743,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "A: ⠁   B: ⠃   C: ⠉   D: ⠙   E: ⠑\n⠠ harften önce = büyük harf\n⠼ sayıdan önce = sayı modu (örn. ⠼⠁ = \"1\")"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: ⠁   B: ⠃   C: ⠉   D: ⠙   E: ⠑\n⠠ ispred slova = veliko slovo\n⠼ ispred broja = brojčani način (npr. ⠼⠁ = \"1\")"
           }
         }
       }
@@ -790,6 +838,12 @@
             "state" : "translated",
             "value" : "A: 65   B: 66   a: 97   0: 48   Boşluk: 32\nHer karakter bir ondalık sayıyla gösterilir, boşlukla ayrılır."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: 65   B: 66   a: 97   0: 48   Razmak: 32\nSvaki je znak prikazan decimalnim brojem, odvojenim razmacima."
+          }
         }
       }
     },
@@ -877,6 +931,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "A: 01000001   B: 01000010   a: 01100001\nHer karakter 8 bit (1 bayt) yer kaplar, boşlukla ayrılır."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: 01000001   B: 01000010   a: 01100001\nSvaki znak zauzima 8 bitova (1 bajt), odvojeno razmacima."
           }
         }
       }
@@ -966,6 +1026,12 @@
             "state" : "translated",
             "value" : "A: Alfa   B: Bravo   C: Charlie   D: Delta   E: Echo\nRakamların da kendi sözcükleri vardır (örn. \"1\" = \"One\")."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: Alfa   B: Bravo   C: Charlie   D: Delta   E: Echo\nZnamenke također imaju vlastite riječi (npr. \"1\" = \"One\")."
+          }
         }
       }
     },
@@ -1053,6 +1119,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "A: U+0041   a: U+0061   Boşluk: U+0020\nEmoji ve ASCII aralığı dışındaki sembolleri de destekler (örn. 🎉 = U+1F389)."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: U+0041   a: U+0061   Razmak: U+0020\nPodržava i emotikone te simbole izvan ASCII raspona (npr. 🎉 = U+1F389)."
           }
         }
       }
@@ -1142,6 +1214,12 @@
             "state" : "translated",
             "value" : "A: ᚐ   B: ᚁ   C: ᚉ   S: ᚄ\nHarfler arasında boşluk bırakılmadan yazılır. K, V, W, J/Y, X/Z, sesçe en yakın harfle karşılanır; çünkü özgün Ogham alfabesinde yalnızca 20 harf vardır."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: ᚐ   B: ᚁ   C: ᚉ   S: ᚄ\nPiše se bez razmaka između slova. K, V, W, J/Y, X/Z aproksimiraju se glasovno najbližim slovom jer izvorni Ogham ima samo 20 slova."
+          }
         }
       }
     },
@@ -1229,6 +1307,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "A: ᚨ   B: ᛒ   F: ᚠ   R: ᚱ\nHarfler arasında boşluk bırakılmadan yazılır. C, Q, V, X, Y, sesçe en yakın runla karşılanır; çünkü özgün Futhark alfabesinde yalnızca 24 run vardır."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: ᚨ   B: ᛒ   F: ᚠ   R: ᚱ\nPiše se bez razmaka između slova. C, Q, V, X, Y aproksimiraju se glasovno najbližom runom jer izvorni futhark ima samo 24 rune."
           }
         }
       }
@@ -1318,6 +1402,12 @@
             "state" : "translated",
             "value" : "Signalist’i Aç"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otvori Signalist"
+          }
         }
       }
     },
@@ -1405,6 +1495,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hakkında"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O aplikaciji"
           }
         }
       }
@@ -1494,6 +1590,12 @@
             "state" : "translated",
             "value" : "Sesi Aç"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uključi zvuk"
+          }
         }
       }
     },
@@ -1581,6 +1683,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ayarlar…"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Postavke…"
           }
         }
       }
@@ -1670,6 +1778,12 @@
             "state" : "translated",
             "value" : "Görünüm"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Izgled"
+          }
         }
       }
     },
@@ -1754,6 +1868,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ASCII"
+          }
+        },
+        "hr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "ASCII"
@@ -1846,6 +1966,12 @@
             "state" : "translated",
             "value" : "ASCII girişi"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ASCII unos"
+          }
         }
       }
     },
@@ -1934,6 +2060,12 @@
             "state" : "translated",
             "value" : "Signalist Yardım"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Signalist pomoć"
+          }
         }
       }
     },
@@ -2018,6 +2150,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Base64"
+          }
+        },
+        "hr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Base64"
@@ -2110,6 +2248,12 @@
             "state" : "translated",
             "value" : "Base64 girişi"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Base64 unos"
+          }
         }
       }
     },
@@ -2197,6 +2341,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "İkili"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Binarni"
           }
         }
       }
@@ -2286,6 +2436,12 @@
             "state" : "translated",
             "value" : "İkili giriş"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Binarni unos"
+          }
         }
       }
     },
@@ -2370,6 +2526,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Braille"
+          }
+        },
+        "hr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Braille"
@@ -2462,6 +2624,12 @@
             "state" : "translated",
             "value" : "Braille girişi"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Braille unos"
+          }
         }
       }
     },
@@ -2549,6 +2717,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Her harf, Unicode çivi yazısı bloğundan gerçek bir karakterle değiştirilir, boşlukla ayrılır.\nBu, Signalist’in yaratıcı bir şifrelemesidir; eski Sümerce veya Akadca’nın resmî bir transliterasyonu değildir."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Svako slovo zamjenjuje se pravim znakom iz Unicode bloka klinopisa, odvojenim razmacima.\nOvo je Signalistova kreativna šifra, a ne formalna transliteracija staroga sumerskog ili akadskog jezika."
           }
         }
       }
@@ -2638,6 +2812,12 @@
             "state" : "translated",
             "value" : "Her harf, Unicode Mısır hiyeroglifleri bloğundan gerçek bir sembolle değiştirilir, boşlukla ayrılır.\nBu, Signalist’in yaratıcı bir şifrelemesidir; eski Mısır dilinin resmî bir transliterasyonu değildir."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Svako slovo zamjenjuje se pravim simbolom iz Unicode bloka egipatskih hijeroglifa, odvojenim razmacima.\nOvo je Signalistova kreativna šifra, a ne formalna transliteracija staroegipatskog jezika."
+          }
         }
       }
     },
@@ -2725,6 +2905,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "\"ASCII → Metin\" moduna ASCII sekmesinde geçin ve ondalık kodları boşlukla ayırarak yazın (örn. \"72 111 108 97\"); karşılık gelen metni alırsınız."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prebacite se na način \"ASCII → Tekst\" na kartici \"ASCII\" i upišite decimalne kodove odvojene razmacima (npr. \"72 111 108 97\") da biste dobili odgovarajući tekst."
           }
         }
       }
@@ -2814,6 +3000,12 @@
             "state" : "translated",
             "value" : "\"Base64 → Metin\" moduna Base64 sekmesinde geçin ve geçerli bir Base64 dizesi yapıştırın; özgün metni alırsınız."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prebacite se na način \"Base64 → Tekst\" na kartici \"Base64\" i zalijepite valjani Base64 niz da biste dobili izvorni tekst."
+          }
         }
       }
     },
@@ -2901,6 +3093,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "\"İkili → Metin\" moduna \"İkili\" sekmesinde geçin ve baytları boşlukla ayırarak yazın (örn. \"01001000 01101111 01101100 01100001\"); karşılık gelen metni alırsınız."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prebacite se na način \"Binarni → Tekst\" na kartici \"Binarni\" i upišite bajtove odvojene razmacima (npr. \"01001000 01101111 01101100 01100001\") da biste dobili odgovarajući tekst."
           }
         }
       }
@@ -2990,6 +3188,12 @@
             "state" : "translated",
             "value" : "\"Braille → Metin\" moduna Braille sekmesinde geçin ve Braille sembollerini yazın veya yapıştırın; karşılık gelen metni alırsınız."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prebacite se na način \"Braille → Tekst\" na kartici \"Braille\" i upišite ili zalijepite Braille simbole da biste dobili odgovarajući tekst."
+          }
         }
       }
     },
@@ -3077,6 +3281,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "\"Sezar → Metin\" moduna geçin, iletinin şifrelenmesinde kullanılan kaydırmayı kullanın ve özgün metni geri almak için şifreli metni yazın."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prebacite se na način \"Cezar → Tekst\", upotrijebite isti pomak kojim je poruka šifrirana i upišite šifrirani tekst da biste vratili izvornik."
           }
         }
       }
@@ -3166,6 +3376,12 @@
             "state" : "translated",
             "value" : "\"Çivi yazısı → Metin\" moduna geçin ve karakterleri boşlukla ayırarak yazın veya yapıştırın; özgün metni geri alırsınız."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prebacite se na način \"Klinopis → Tekst\" i upišite ili zalijepite znakove odvojene razmacima da biste vratili izvorni tekst."
+          }
         }
       }
     },
@@ -3253,6 +3469,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "\"Hiyeroglifler → Metin\" moduna geçin ve sembolleri boşlukla ayırarak yazın veya yapıştırın; özgün metni geri alırsınız."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prebacite se na način \"Hijeroglifi → Tekst\" i upišite ili zalijepite simbole odvojene razmacima da biste vratili izvorni tekst."
           }
         }
       }
@@ -3342,6 +3564,12 @@
             "state" : "translated",
             "value" : "\"Maya → Sayı\" moduna geçin ve her sayısı \"/\" ile ayrılmış Maya rakamlarını yapıştırın; ondalık değeri geri alırsınız."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prebacite se na način \"Maya → Broj\" i zalijepite maya znamenke, pri čemu je svaki broj odvojen znakom \"/\", da biste vratili decimalnu vrijednost."
+          }
         }
       }
     },
@@ -3429,6 +3657,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "\"Mors → Metin\" moduna geçin. Kodu yazın; her harf bir boşlukla, her sözcük \" / \" (boşluk, eğik çizgi, boşluk) ile ayrılır."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prebacite se na način \"Morse → Tekst\". Upišite kod tako da je svako slovo odvojeno razmakom, a svaka riječ s \" / \" (razmak, kosa crta, razmak)."
           }
         }
       }
@@ -3518,6 +3752,12 @@
             "state" : "translated",
             "value" : "\"NATO → Metin\" moduna NATO sekmesinde geçin ve heceleme sözcüklerini boşlukla ayırarak yazın (örn. \"Hotel Oscar Lima Alfa\"); karşılık gelen metni alırsınız."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prebacite se na način \"NATO → Tekst\" na kartici \"NATO\" i upišite riječi za slovkanje odvojene razmacima (npr. \"Hotel Oscar Lima Alfa\") da biste dobili odgovarajući tekst."
+          }
         }
       }
     },
@@ -3605,6 +3845,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "\"Ogham → Metin\" moduna geçin ve çizgileri yazın veya yapıştırın; karşılık gelen metni alırsınız."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prebacite se na način \"Ogham → Tekst\" i upišite ili zalijepite crtice da biste dobili odgovarajući tekst."
           }
         }
       }
@@ -3694,6 +3940,12 @@
             "state" : "translated",
             "value" : "\"ROT13 → Metin\" moduna geçin ve şifreli metni yazın. ROT13 simetrik olduğundan ikinci kez uygulamak her zaman özgün iletiyi verir."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prebacite se na način \"ROT13 → Tekst\" i upišite šifrirani tekst. Budući da je ROT13 simetričan, ponovna primjena uvijek daje izvornu poruku."
+          }
         }
       }
     },
@@ -3781,6 +4033,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "\"ROT47 → Metin\" moduna geçin ve şifreli metni yazın. ROT47 de simetrik olduğundan ikinci kez uygulamak özgün iletiyi verir."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prebacite se na način \"ROT47 → Tekst\" i upišite šifrirani tekst. Budući da je i ROT47 simetričan, ponovna primjena daje izvornu poruku."
           }
         }
       }
@@ -3870,6 +4128,12 @@
             "state" : "translated",
             "value" : "\"Runler → Metin\" moduna geçin ve runları yazın veya yapıştırın; karşılık gelen metni alırsınız."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prebacite se na način \"Rune → Tekst\" i upišite ili zalijepite rune da biste dobili odgovarajući tekst."
+          }
         }
       }
     },
@@ -3957,6 +4221,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "\"Semafor → Metin\" moduna geçin ve ok çiftlerini boşlukla ayırarak yazın (örn. \"→↘ ↑↗\"); karşılık gelen metni alırsınız."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prebacite se na način \"Semafor → Tekst\" i upišite parove strelica odvojene razmacima (npr. \"→↘ ↑↗\") da biste dobili odgovarajući tekst."
           }
         }
       }
@@ -4046,6 +4316,12 @@
             "state" : "translated",
             "value" : "\"Unicode → Metin\" moduna Unicode sekmesinde geçin ve kod noktalarını boşlukla ayırarak yazın (örn. \"U+0048 U+006F U+006C U+0061\"); karşılık gelen metni alırsınız."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prebacite se na način \"Unicode → Tekst\" na kartici \"Unicode\" i upišite kodne točke odvojene razmacima (npr. \"U+0048 U+006F U+006C U+0061\") da biste dobili odgovarajući tekst."
+          }
         }
       }
     },
@@ -4133,6 +4409,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Görünümü değiştir"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Promijeni izgled"
           }
         }
       }
@@ -4222,6 +4504,12 @@
             "state" : "translated",
             "value" : "Sezar"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cezar"
+          }
         }
       }
     },
@@ -4309,6 +4597,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sezar girişi"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cezar unos"
           }
         }
       }
@@ -4398,6 +4692,12 @@
             "state" : "translated",
             "value" : "Harfleri, rakamları ve sembolleri 47 döndürmeyle şifreler"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šifrira slova, znamenke i simbole rotacijom od 47"
+          }
         }
       }
     },
@@ -4485,6 +4785,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Metni Sümer çivi yazısı karakterleriyle şifreler"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šifrira tekst sumerskim klinopisnim znakovima"
           }
         }
       }
@@ -4574,6 +4880,12 @@
             "state" : "translated",
             "value" : "Metni gerçek Sümer çivi yazısı karakterleriyle şifreleyin ve tekrar çözün; \"Çivi yazısı\" sekmesinde."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šifrirajte tekst pravim sumerskim klinopisnim znakovima i dešifrirajte ga natrag, na kartici \"Klinopis\"."
+          }
         }
       }
     },
@@ -4661,6 +4973,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Metni Mısır hiyeroglifleriyle şifreler"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šifrira tekst egipatskim hijeroglifima"
           }
         }
       }
@@ -4750,6 +5068,12 @@
             "state" : "translated",
             "value" : "Metni gerçek Mısır hiyeroglifleriyle şifreleyin ve tekrar çözün; \"Hiyeroglifler\" sekmesinde."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šifrirajte tekst pravim egipatskim hijeroglifima i dešifrirajte ga natrag, na kartici \"Hijeroglifi\"."
+          }
         }
       }
     },
@@ -4837,6 +5161,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Metni 13 sabit kaydırmayla şifreler"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šifrira tekst fiksnim pomakom od 13"
           }
         }
       }
@@ -4926,6 +5256,12 @@
             "state" : "translated",
             "value" : "Alfabenin harflerini kaydırarak metni şifreler"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šifrira tekst pomicanjem slova abecede"
+          }
         }
       }
     },
@@ -5013,6 +5349,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Metni 1 ile 25 arasında ayarlanabilir kaydırmayla Sezar şifresiyle şifreleyin ve çözün; \"Sezar\" sekmesinde."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šifrirajte i dešifrirajte tekst Cezarovom šifrom s podesivim pomakom od 1 do 25, na kartici \"Cezar\"."
           }
         }
       }
@@ -5102,6 +5444,12 @@
             "state" : "translated",
             "value" : "Metni klasik 13 konumluk sabit kaydırma olan ROT13 ile şifreleyin ve çözün; \"ROT13\" sekmesinde."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šifrirajte i dešifrirajte tekst pomoću ROT13, klasičnog fiksnog pomaka od 13 mjesta, na kartici \"ROT13\"."
+          }
         }
       }
     },
@@ -5189,6 +5537,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Metni, harflere ek olarak rakamları ve sembolleri de dönüştüren ROT47 ile şifreleyin ve çözün; \"ROT47\" sekmesinde."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šifrirajte i dešifrirajte tekst pomoću ROT47, koji osim slova pretvara i znamenke i simbole, na kartici \"ROT47\"."
           }
         }
       }
@@ -5278,6 +5632,12 @@
             "state" : "translated",
             "value" : "Metni Sezar ile şifrele"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šifriraj tekst Cezarom"
+          }
         }
       }
     },
@@ -5365,6 +5725,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Metni çivi yazısıyla şifrele"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šifriraj tekst klinopisom"
           }
         }
       }
@@ -5454,6 +5820,12 @@
             "state" : "translated",
             "value" : "Metni hiyeroglifle şifrele"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šifriraj tekst hijeroglifima"
+          }
         }
       }
     },
@@ -5541,6 +5913,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mors kodu girişi"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unos Morseova koda"
           }
         }
       }
@@ -5630,6 +6008,12 @@
             "state" : "translated",
             "value" : "3 kaydırmayla: \"Hola\" → \"Krod\"\nŞifrelemek ve çözmek için aynı sayıyı kullanın; rakamlar ve noktalama işaretleri değişmez."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "S pomakom 3: \"Hola\" → \"Krod\"\nKoristite isti broj za šifriranje i dešifriranje; znamenke i interpunkcija ne mijenjaju se."
+          }
         }
       }
     },
@@ -5717,6 +6101,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Deniz kabuğu = 0   Nokta (•) = 1   Çizgi (▬) = 5\n6 = ▬ + •   19 = 3 çizgi + 4 nokta\n20 tabanlı sayı sistemi: 2026 = 5·400 + 1·20 + 6, yani yukarıdan aşağıya dizilmiş üç rakam (5, 1, 6). Yalnızca sayıları dönüştürür, harfleri değil."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Školjka = 0   Točka (•) = 1   Crta (▬) = 5\n6 = ▬ + •   19 = 3 crte + 4 točke\nPozicijski sustav s bazom 20: 2026 = 5·400 + 1·20 + 6, dakle tri znamenke (5, 1, 6) složene odozgo prema dolje. Pretvara samo brojeve, ne slova."
           }
         }
       }
@@ -5806,6 +6196,12 @@
             "state" : "translated",
             "value" : "Devam"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nastavi"
+          }
         }
       }
     },
@@ -5893,6 +6289,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Anında dönüştürme"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trenutačna pretvorba"
           }
         }
       }
@@ -5982,6 +6384,12 @@
             "state" : "translated",
             "value" : "Metni 16 kod ve alfabeye dönüştüren çevirici.\nÇevrimdışı çalışır."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvarač teksta s 16 kodova i pisama.\nRadi bez internetske veze."
+          }
         }
       }
     },
@@ -6069,6 +6477,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dönüştür: ASCII → metin"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvori: ASCII → tekst"
           }
         }
       }
@@ -6158,6 +6572,12 @@
             "state" : "translated",
             "value" : "Dönüştür: Base64 → metin"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvori: Base64 → tekst"
+          }
         }
       }
     },
@@ -6245,6 +6665,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dönüştür: ikili → metin"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvori: binarni → tekst"
           }
         }
       }
@@ -6334,6 +6760,12 @@
             "state" : "translated",
             "value" : "Dönüştür: Braille → metin"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvori: Braille → tekst"
+          }
         }
       }
     },
@@ -6421,6 +6853,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dönüştür: Maya → sayı"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvori: Maya → broj"
           }
         }
       }
@@ -6510,6 +6948,12 @@
             "state" : "translated",
             "value" : "Dönüştür: Mors → metin"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvori: Morse → tekst"
+          }
         }
       }
     },
@@ -6597,6 +7041,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dönüştür: NATO → metin"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvori: NATO → tekst"
           }
         }
       }
@@ -6686,6 +7136,12 @@
             "state" : "translated",
             "value" : "Dönüştür: sayı → Maya"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvori: broj → Maya"
+          }
         }
       }
     },
@@ -6773,6 +7229,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dönüştür: Ogham → metin"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvori: Ogham → tekst"
           }
         }
       }
@@ -6862,6 +7324,12 @@
             "state" : "translated",
             "value" : "Dönüştür: ROT13 → metin"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvori: ROT13 → tekst"
+          }
         }
       }
     },
@@ -6949,6 +7417,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dönüştür: ROT47 → metin"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvori: ROT47 → tekst"
           }
         }
       }
@@ -7038,6 +7512,12 @@
             "state" : "translated",
             "value" : "Dönüştür: run → metin"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvori: rune → tekst"
+          }
         }
       }
     },
@@ -7125,6 +7605,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dönüştür: semafor → metin"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvori: semafor → tekst"
           }
         }
       }
@@ -7214,6 +7700,12 @@
             "state" : "translated",
             "value" : "Dönüştür: metin → ASCII"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvori: tekst → ASCII"
+          }
         }
       }
     },
@@ -7301,6 +7793,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dönüştür: metin → Base64"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvori: tekst → Base64"
           }
         }
       }
@@ -7390,6 +7888,12 @@
             "state" : "translated",
             "value" : "Dönüştür: metin → ikili"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvori: tekst → binarni"
+          }
         }
       }
     },
@@ -7477,6 +7981,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dönüştür: metin → Braille"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvori: tekst → Braille"
           }
         }
       }
@@ -7566,6 +8076,12 @@
             "state" : "translated",
             "value" : "Dönüştür: metin → Mors"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvori: tekst → Morse"
+          }
         }
       }
     },
@@ -7653,6 +8169,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dönüştür: metin → NATO"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvori: tekst → NATO"
           }
         }
       }
@@ -7742,6 +8264,12 @@
             "state" : "translated",
             "value" : "Dönüştür: metin → Ogham"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvori: tekst → Ogham"
+          }
         }
       }
     },
@@ -7829,6 +8357,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dönüştür: metin → ROT13"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvori: tekst → ROT13"
           }
         }
       }
@@ -7918,6 +8452,12 @@
             "state" : "translated",
             "value" : "Dönüştür: metin → ROT47"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvori: tekst → ROT47"
+          }
         }
       }
     },
@@ -8005,6 +8545,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dönüştür: metin → run"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvori: tekst → rune"
           }
         }
       }
@@ -8094,6 +8640,12 @@
             "state" : "translated",
             "value" : "Dönüştür: metin → semafor"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvori: tekst → semafor"
+          }
         }
       }
     },
@@ -8181,6 +8733,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dönüştür: metin → Unicode"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvori: tekst → Unicode"
           }
         }
       }
@@ -8270,6 +8828,12 @@
             "state" : "translated",
             "value" : "Dönüştür: Unicode → metin"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvori: Unicode → tekst"
+          }
         }
       }
     },
@@ -8357,6 +8921,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Metni tek dokunuşla Mors koduna veya Mors kodunu metne dönüştürür."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvara tekst u Morseov kod ili Morseov kod u tekst jednim dodirom."
           }
         }
       }
@@ -8446,6 +9016,12 @@
             "state" : "translated",
             "value" : "Sayıları Maya rakamlarına dönüştürür (20 tabanlı)"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvara brojeve u maya znamenke (baza 20)"
+          }
         }
       }
     },
@@ -8533,6 +9109,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sayıları nokta, çizgi ve deniz kabuklarıyla çizilen 20 tabanlı Maya rakamlarına ve tersine dönüştürür; \"Maya\" sekmesinde."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvara brojeve u maya znamenke s bazom 20, nacrtane točkama, crtama i školjkama, i obrnuto, na kartici \"Maya\"."
           }
         }
       }
@@ -8622,6 +9204,12 @@
             "state" : "translated",
             "value" : "Metni deniz semaforu bayraklarına dönüştürür"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvara tekst u zastavice pomorskog semafora"
+          }
         }
       }
     },
@@ -8709,6 +9297,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Metni deniz semaforu bayraklarına ve tersine dönüştürür, iki kolun konumunu oklarla gösterir; \"Semafor\" sekmesinde."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvara tekst u zastavice pomorskog semafora i obrnuto, strelicama prikazujući položaj obiju ruku, na kartici \"Semafor\"."
           }
         }
       }
@@ -8798,6 +9392,12 @@
             "state" : "translated",
             "value" : "Metni anında Base64’e dönüştürür"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trenutačno pretvara tekst u Base64"
+          }
         }
       }
     },
@@ -8885,6 +9485,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Metni Base64’e ve tersine dönüştürür; e-postalar, URL’ler veya JSON için idealdir; \"Base64\" sekmesinde."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvara tekst u Base64 i obrnuto, idealno za e-poštu, URL-ove ili JSON, na kartici \"Base64\"."
           }
         }
       }
@@ -8974,6 +9580,12 @@
             "state" : "translated",
             "value" : "Metni anında Unicode Braille’e dönüştürür"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trenutačno pretvara tekst u Unicode Braille"
+          }
         }
       }
     },
@@ -9061,6 +9673,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Metni Unicode Braille’e ve tersine dönüştürür; büyük harfler ve sayılar dahil; \"Braille\" sekmesinde."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvara tekst u Unicode Braille i obrnuto, uključujući velika slova i brojeve, na kartici \"Braille\"."
           }
         }
       }
@@ -9150,6 +9768,12 @@
             "state" : "translated",
             "value" : "Metni anında ikili koda dönüştürür"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trenutačno pretvara tekst u binarni kod"
+          }
         }
       }
     },
@@ -9237,6 +9861,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Metni 8 bitlik ikili koda ve tersine dönüştürür; \"İkili\" sekmesinde."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvara tekst u 8-bitni binarni kod i obrnuto, na kartici \"Binarni\"."
           }
         }
       }
@@ -9326,6 +9956,12 @@
             "state" : "translated",
             "value" : "Metni anında Mors koduna dönüştürür"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trenutačno pretvara tekst u Morseov kod"
+          }
         }
       }
     },
@@ -9413,6 +10049,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Metni anında ASCII kodlarına dönüştürür"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trenutačno pretvara tekst u ASCII kodove"
           }
         }
       }
@@ -9502,6 +10144,12 @@
             "state" : "translated",
             "value" : "Metni ondalık ASCII kodlarına ve tersine dönüştürür; \"ASCII\" sekmesinde."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvara tekst u decimalne ASCII kodove i obrnuto, na kartici \"ASCII\"."
+          }
         }
       }
     },
@@ -9589,6 +10237,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Metni Unicode kod noktalarına (emoji dahil) ve tersine dönüştürür; \"Unicode\" sekmesinde."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvara tekst u Unicode kodne točke (uključujući emotikone) i obrnuto, na kartici \"Unicode\"."
           }
         }
       }
@@ -9678,6 +10332,12 @@
             "state" : "translated",
             "value" : "Metni anında Unicode kod noktalarına dönüştürür"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trenutačno pretvara tekst u Unicode kodne točke"
+          }
         }
       }
     },
@@ -9765,6 +10425,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Metni NATO heceleme alfabesine dönüştürür"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvara tekst u NATO fonetsku abecedu"
           }
         }
       }
@@ -9854,6 +10520,12 @@
             "state" : "translated",
             "value" : "Metni NATO heceleme alfabesine (Alfa, Bravo, Charlie...) ve tersine dönüştürür; \"NATO\" sekmesinde."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvara tekst u NATO fonetsku abecedu (Alfa, Bravo, Charlie...) i obrnuto, na kartici \"NATO\"."
+          }
         }
       }
     },
@@ -9941,6 +10613,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Metni Elder Futhark run alfabesine dönüştürür"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvara tekst u runsku abecedu Elder Futhark"
           }
         }
       }
@@ -10030,6 +10708,12 @@
             "state" : "translated",
             "value" : "Metni Elder Futhark run alfabesine, yani gerçek eski Germen alfabesine dönüştürür; \"Runler\" sekmesinde."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvara tekst u runsku abecedu Elder Futhark, pravu staru germansku abecedu, na kartici \"Rune\"."
+          }
         }
       }
     },
@@ -10117,6 +10801,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Metni eski İrlanda Ogham alfabesine dönüştürür"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvara tekst u staru irsku abecedu Ogham"
           }
         }
       }
@@ -10206,6 +10896,12 @@
             "state" : "translated",
             "value" : "Metni eski İrlanda Ogham alfabesine dönüştürür; \"Ogham\" sekmesinde."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pretvara tekst u staru irsku abecedu Ogham, na kartici \"Ogham\"."
+          }
         }
       }
     },
@@ -10293,6 +10989,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sonucu panoya kopyalayın ve ihtiyacınız olan yere yapıştırın."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopirajte rezultat u međuspremnik i zalijepite ga gdje god ga trebate."
           }
         }
       }
@@ -10382,6 +11084,12 @@
             "state" : "translated",
             "value" : "Tek tıkla kopyala"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopiraj jednim klikom"
+          }
         }
       }
     },
@@ -10469,6 +11177,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sonucu kopyala"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopiraj rezultat"
           }
         }
       }
@@ -10558,6 +11272,12 @@
             "state" : "translated",
             "value" : "Sonucu kopyala"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopiraj rezultat"
+          }
         }
       }
     },
@@ -10645,6 +11365,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Çivi yazısı"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klinopis"
           }
         }
       }
@@ -10734,6 +11460,12 @@
             "state" : "translated",
             "value" : "Çivi yazısı girişi"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unos klinopisa"
+          }
         }
       }
     },
@@ -10821,6 +11553,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sezar’ı metne çöz"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dešifriraj Cezara u tekst"
           }
         }
       }
@@ -10910,6 +11648,12 @@
             "state" : "translated",
             "value" : "Çivi yazısını metne çöz"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dešifriraj klinopis u tekst"
+          }
         }
       }
     },
@@ -10997,6 +11741,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hiyeroglifleri metne çöz"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dešifriraj hijeroglife u tekst"
           }
         }
       }
@@ -11086,6 +11836,12 @@
             "state" : "translated",
             "value" : "Araç çubuğundaki güneş/ay simgesiyle Sistem, Açık veya Koyu görünümü seçebilirsiniz."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ikonom sunca/mjeseca na alatnoj traci možete odabrati sustavski, svijetli ili tamni izgled."
+          }
         }
       }
     },
@@ -11173,6 +11929,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kaydırma"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pomak"
           }
         }
       }
@@ -11262,6 +12024,12 @@
             "state" : "translated",
             "value" : "Her iki yön"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oba smjera"
+          }
         }
       }
     },
@@ -11349,6 +12117,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Araç çubuğundaki kıvılcım simgesi (✨) Signalist’in tüm özelliklerinin listesini her an gösterir."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ikona iskre (✨) na alatnoj traci u svakom trenutku prikazuje cjelovit popis Signalistovih značajki."
           }
         }
       }
@@ -11438,6 +12212,12 @@
             "state" : "translated",
             "value" : "\"Metin → Mors\" modunu seçin, giriş alanına istediğiniz metni yazın; Mors kodu \"Sonuç\" altında otomatik olarak görünür. Sözcükler arasındaki boşluklar \"/\" olarak gösterilir."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odaberite način \"Tekst → Morse\", upišite bilo koji tekst u polje za unos i Morseov kod pojavit će se automatski pod \"Rezultat\". Razmaci između riječi prikazuju se kao \"/\"."
+          }
         }
       }
     },
@@ -11525,6 +12305,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Tercih ettiğiniz görünümü seçin veya Signalist’in sistemi izlemesine izin verin."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odaberite željeni izgled ili neka Signalist prati sustav."
           }
         }
       }
@@ -11614,6 +12400,12 @@
             "state" : "translated",
             "value" : "Metni yazın ve ek düğmeler olmadan anında Mors kodunu alın."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Upišite tekst i odmah dobijte Morseov kod, bez dodatnih gumba."
+          }
         }
       }
     },
@@ -11701,6 +12493,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mors kodunu üretilirken, gerçek radyotelgraf tonlarıyla dinleyin. Sesi istediğiniz zaman araç çubuğundan kapatabilirsiniz."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slušajte Morseov kod dok se stvara, s pravim radiotelegrafskim tonovima. Zvuk možete utišati bilo kada na alatnoj traci."
           }
         }
       }
@@ -11790,6 +12588,12 @@
             "state" : "translated",
             "value" : "Genel"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Općenito"
+          }
         }
       }
     },
@@ -11877,6 +12681,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hiyeroglifler"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hijeroglifi"
           }
         }
       }
@@ -11966,6 +12776,12 @@
             "state" : "translated",
             "value" : "Hiyeroglif girişi"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unos hijeroglifa"
+          }
         }
       }
     },
@@ -12053,6 +12869,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Temizle"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Očisti"
           }
         }
       }
@@ -12142,6 +12964,12 @@
             "state" : "translated",
             "value" : "Bitti"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gotovo"
+          }
         }
       }
     },
@@ -12226,6 +13054,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maya"
+          }
+        },
+        "hr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Maya"
@@ -12318,6 +13152,12 @@
             "state" : "translated",
             "value" : "Mod"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Način"
+          }
         }
       }
     },
@@ -12406,6 +13246,12 @@
             "state" : "translated",
             "value" : "Açık ve koyu mod"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Svijetli i tamni način"
+          }
         }
       }
     },
@@ -12490,6 +13336,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Morse"
+          }
+        },
+        "hr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Morse"
@@ -12582,6 +13434,12 @@
             "state" : "translated",
             "value" : "Yenilikleri tekrar göster"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ponovno prikaži novosti"
+          }
         }
       }
     },
@@ -12666,6 +13524,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NATO"
+          }
+        },
+        "hr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "NATO"
@@ -12758,6 +13622,12 @@
             "state" : "translated",
             "value" : "NATO girişi"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NATO unos"
+          }
         }
       }
     },
@@ -12845,6 +13715,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Signalist’te Yenilikler"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Novosti u Signalistu"
           }
         }
       }
@@ -12934,6 +13810,12 @@
             "state" : "translated",
             "value" : "Yeni sekme: ASCII"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nova kartica: ASCII"
+          }
         }
       }
     },
@@ -13021,6 +13903,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Yeni sekme: Base64"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nova kartica: Base64"
           }
         }
       }
@@ -13110,6 +13998,12 @@
             "state" : "translated",
             "value" : "Yeni sekme: İkili"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nova kartica: Binarni"
+          }
         }
       }
     },
@@ -13197,6 +14091,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Yeni sekme: Braille"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nova kartica: Braille"
           }
         }
       }
@@ -13286,6 +14186,12 @@
             "state" : "translated",
             "value" : "Yeni sekme: Sezar"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nova kartica: Cezar"
+          }
         }
       }
     },
@@ -13373,6 +14279,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Yeni sekme: Çivi yazısı"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nova kartica: Klinopis"
           }
         }
       }
@@ -13462,6 +14374,12 @@
             "state" : "translated",
             "value" : "Yeni sekme: Hiyeroglifler"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nova kartica: Hijeroglifi"
+          }
         }
       }
     },
@@ -13549,6 +14467,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Yeni sekme: Maya"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nova kartica: Maya"
           }
         }
       }
@@ -13638,6 +14562,12 @@
             "state" : "translated",
             "value" : "Yeni sekme: NATO"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nova kartica: NATO"
+          }
         }
       }
     },
@@ -13725,6 +14655,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Yeni sekme: Ogham"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nova kartica: Ogham"
           }
         }
       }
@@ -13814,6 +14750,12 @@
             "state" : "translated",
             "value" : "Yeni sekme: ROT13"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nova kartica: ROT13"
+          }
         }
       }
     },
@@ -13901,6 +14843,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Yeni sekme: ROT47"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nova kartica: ROT47"
           }
         }
       }
@@ -13990,6 +14938,12 @@
             "state" : "translated",
             "value" : "Yeni sekme: Runler"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nova kartica: Rune"
+          }
         }
       }
     },
@@ -14077,6 +15031,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Yeni sekme: Semafor"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nova kartica: Semafor"
           }
         }
       }
@@ -14166,6 +15126,12 @@
             "state" : "translated",
             "value" : "Yeni sekme: Unicode"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nova kartica: Unicode"
+          }
         }
       }
     },
@@ -14253,6 +15219,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Maya rakamı girişi"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unos maya znamenki"
           }
         }
       }
@@ -14342,6 +15314,12 @@
             "state" : "translated",
             "value" : "Sayı girişi"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unos brojeva"
+          }
         }
       }
     },
@@ -14426,6 +15404,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ogham"
+          }
+        },
+        "hr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ogham"
@@ -14518,6 +15502,12 @@
             "state" : "translated",
             "value" : "Ogham girişi"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ogham unos"
+          }
         }
       }
     },
@@ -14605,6 +15595,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hızlı başvuru — ASCII"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brza referenca — ASCII"
           }
         }
       }
@@ -14694,6 +15690,12 @@
             "state" : "translated",
             "value" : "Hızlı başvuru — Base64"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brza referenca — Base64"
+          }
         }
       }
     },
@@ -14781,6 +15783,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hızlı başvuru — İkili"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brza referenca — Binarni"
           }
         }
       }
@@ -14870,6 +15878,12 @@
             "state" : "translated",
             "value" : "Hızlı başvuru — Braille"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brza referenca — Braille"
+          }
         }
       }
     },
@@ -14957,6 +15971,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hızlı başvuru — Sezar"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brza referenca — Cezar"
           }
         }
       }
@@ -15046,6 +16066,12 @@
             "state" : "translated",
             "value" : "Hızlı başvuru — Çivi yazısı"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brza referenca — Klinopis"
+          }
         }
       }
     },
@@ -15133,6 +16159,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hızlı başvuru — Hiyeroglifler"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brza referenca — Hijeroglifi"
           }
         }
       }
@@ -15222,6 +16254,12 @@
             "state" : "translated",
             "value" : "Hızlı başvuru — Maya"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brza referenca — Maya"
+          }
         }
       }
     },
@@ -15309,6 +16347,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hızlı başvuru — Mors"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brza referenca — Morse"
           }
         }
       }
@@ -15398,6 +16442,12 @@
             "state" : "translated",
             "value" : "Hızlı başvuru — NATO"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brza referenca — NATO"
+          }
         }
       }
     },
@@ -15485,6 +16535,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hızlı başvuru — Ogham"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brza referenca — Ogham"
           }
         }
       }
@@ -15574,6 +16630,12 @@
             "state" : "translated",
             "value" : "Hızlı başvuru — ROT13"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brza referenca — ROT13"
+          }
         }
       }
     },
@@ -15661,6 +16723,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hızlı başvuru — ROT47"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brza referenca — ROT47"
           }
         }
       }
@@ -15750,6 +16818,12 @@
             "state" : "translated",
             "value" : "Hızlı başvuru — Runler"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brza referenca — Rune"
+          }
         }
       }
     },
@@ -15837,6 +16911,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hızlı başvuru — Semafor"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brza referenca — Semafor"
           }
         }
       }
@@ -15926,6 +17006,12 @@
             "state" : "translated",
             "value" : "Hızlı başvuru — Unicode"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brza referenca — Unicode"
+          }
         }
       }
     },
@@ -16013,6 +17099,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sesi çal"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reproduciraj zvuk"
           }
         }
       }
@@ -16102,6 +17194,12 @@
             "state" : "translated",
             "value" : "Sonuç"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rezultat"
+          }
         }
       }
     },
@@ -16186,6 +17284,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ROT13"
+          }
+        },
+        "hr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "ROT13"
@@ -16278,6 +17382,12 @@
             "state" : "translated",
             "value" : "ROT13 girişi"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ROT13 unos"
+          }
         }
       }
     },
@@ -16362,6 +17472,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ROT47"
+          }
+        },
+        "hr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "ROT47"
@@ -16454,6 +17570,12 @@
             "state" : "translated",
             "value" : "ROT47 girişi"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ROT47 unos"
+          }
         }
       }
     },
@@ -16541,6 +17663,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Runler"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rune"
           }
         }
       }
@@ -16630,6 +17758,12 @@
             "state" : "translated",
             "value" : "Run girişi"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unos runa"
+          }
         }
       }
     },
@@ -16718,6 +17852,12 @@
             "state" : "translated",
             "value" : "Signalist’ten Çık"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zatvori Signalist"
+          }
         }
       }
     },
@@ -16802,6 +17942,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Semafor"
+          }
+        },
+        "hr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Semafor"
@@ -16894,6 +18040,12 @@
             "state" : "translated",
             "value" : "Semafor girişi"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unos semafora"
+          }
         }
       }
     },
@@ -16978,6 +18130,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Signalist"
+          }
+        },
+        "hr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Signalist"
@@ -17070,6 +18228,12 @@
             "state" : "translated",
             "value" : "Signalist Yardım"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Signalist pomoć"
+          }
         }
       }
     },
@@ -17157,6 +18321,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sesi kapat"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utišaj zvuk"
           }
         }
       }
@@ -17246,6 +18416,12 @@
             "state" : "translated",
             "value" : "Mors sesi"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Morseov zvuk"
+          }
         }
       }
     },
@@ -17333,6 +18509,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Metin girişi"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unos teksta"
           }
         }
       }
@@ -17422,6 +18604,12 @@
             "state" : "translated",
             "value" : "Uygulamayı kullanmak için bilmeniz gereken her şey"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sve što trebate znati za korištenje aplikacije"
+          }
         }
       }
     },
@@ -17510,6 +18698,12 @@
             "state" : "translated",
             "value" : "Yeni sürümle yapabileceğiniz her şey"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sve što možete raditi s novom verzijom"
+          }
         }
       }
     },
@@ -17594,6 +18788,12 @@
           }
         },
         "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unicode"
+          }
+        },
+        "hr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Unicode"
@@ -17686,6 +18886,12 @@
             "state" : "translated",
             "value" : "Unicode girişi"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unicode unos"
+          }
         }
       }
     },
@@ -17773,6 +18979,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "\"Sonucu kopyala\" düğmesini kullanarak dönüştürülen metni panoya alın ve ihtiyacınız olan yere yapıştırın."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Upotrijebite gumb \"Kopiraj rezultat\" da biste pretvoreni tekst stavili u međuspremnik i zalijepili ga gdje ga trebate."
           }
         }
       }
@@ -17862,6 +19074,12 @@
             "state" : "translated",
             "value" : "\"ASCII\" sekmesine gidin, \"Metin → ASCII\" modunu seçin ve istediğiniz metni yazın. Her karakter ondalık koduna çevrilir (örn. \"A\" = \"65\"), boşlukla ayrılır."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Idite na karticu \"ASCII\", odaberite način \"Tekst → ASCII\" i upišite bilo koji tekst. Svaki se znak prevodi u svoj decimalni kod (npr. \"A\" = \"65\"), odvojeno razmacima."
+          }
         }
       }
     },
@@ -17949,6 +19167,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "\"Base64\" sekmesine gidin, \"Metin → Base64\" modunu seçin ve istediğiniz metni yazın. Sonuç, e-postalar, URL’ler veya JSON için hazır bir Base64 dizesidir."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Idite na karticu \"Base64\", odaberite način \"Tekst → Base64\" i upišite bilo koji tekst. Rezultat je Base64 niz spreman za e-poštu, URL-ove ili JSON."
           }
         }
       }
@@ -18038,6 +19262,12 @@
             "state" : "translated",
             "value" : "\"İkili\" sekmesine gidin, \"Metin → İkili\" modunu seçin ve istediğiniz metni yazın. Her karakter 8 bitlik bir bayta çevrilir (örn. \"A\" = \"01000001\"), boşlukla ayrılır."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Idite na karticu \"Binarni\", odaberite način \"Tekst → Binarni\" i upišite bilo koji tekst. Svaki se znak prevodi u 8-bitni bajt (npr. \"A\" = \"01000001\"), odvojeno razmacima."
+          }
         }
       }
     },
@@ -18125,6 +19355,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "\"Braille\" sekmesine gidin, \"Metin → Braille\" modunu seçin ve istediğiniz metni yazın. Sonuç, büyük harfler ve sayılar dahil Unicode Braille hücreleriyle gösterilir."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Idite na karticu \"Braille\", odaberite način \"Tekst → Braille\" i upišite bilo koji tekst. Rezultat se prikazuje Unicode Braille ćelijama, uključujući velika slova i brojeve."
           }
         }
       }
@@ -18214,6 +19450,12 @@
             "state" : "translated",
             "value" : "\"Sezar\" sekmesine gidin, \"Metin → Sezar\" modunu seçin, kaydırmayı kaydırıcıyla (1–25) ayarlayın ve istediğiniz metni yazın. Her harf alfabede bu kadar konum kaydırılır."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Idite na karticu \"Cezar\", odaberite način \"Tekst → Cezar\", podesite pomak klizačem (1–25) i upišite bilo koji tekst. Svako se slovo pomiče za toliko mjesta u abecedi."
+          }
         }
       }
     },
@@ -18301,6 +19543,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "\"Çivi yazısı\" sekmesine gidin, \"Metin → Çivi yazısı\" modunu seçin ve istediğiniz metni yazın. Her harf gerçek bir Sümer çivi yazısı karakteriyle değiştirilir, boşlukla ayrılır."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Idite na karticu \"Klinopis\", odaberite način \"Tekst → Klinopis\" i upišite bilo koji tekst. Svako se slovo zamjenjuje pravim sumerskim klinopisnim znakom, odvojeno razmacima."
           }
         }
       }
@@ -18390,6 +19638,12 @@
             "state" : "translated",
             "value" : "\"Hiyeroglifler\" sekmesine gidin, \"Metin → Hiyeroglifler\" modunu seçin ve istediğiniz metni yazın. Her harf gerçek bir Mısır hiyeroglif sembolüyle değiştirilir, boşlukla ayrılır."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Idite na karticu \"Hijeroglifi\", odaberite način \"Tekst → Hijeroglifi\" i upišite bilo koji tekst. Svako se slovo zamjenjuje pravim egipatskim hijeroglifom, odvojeno razmacima."
+          }
         }
       }
     },
@@ -18477,6 +19731,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "\"Maya\" sekmesine gidin, \"Sayı → Maya\" modunu seçin ve bir veya daha fazla sayı yazın (örn. \"2026\"). Dikey olarak istiflenmiş Maya rakamları olarak çizilirler. Bu sekme yalnızca sayıları dönüştürür, harfleri değil."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Idite na karticu \"Maya\", odaberite način \"Broj → Maya\" i upišite jedan ili više brojeva (npr. \"2026\"). Crtaju se kao okomito složene maya znamenke. Ova kartica pretvara samo brojeve, ne slova."
           }
         }
       }
@@ -18566,6 +19826,12 @@
             "state" : "translated",
             "value" : "\"NATO\" sekmesine gidin, \"Metin → NATO\" modunu seçin ve istediğiniz metni yazın. Her harf ve rakam heceleme sözcüğüne çevrilir (örn. \"A\" = \"Alfa\"). Sözcükler arasındaki boşluklar \"/\" olarak gösterilir."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Idite na karticu \"NATO\", odaberite način \"Tekst → NATO\" i upišite bilo koji tekst. Svako se slovo i znamenka prevodi u svoju riječ za slovkanje (npr. \"A\" = \"Alfa\"). Razmaci između riječi prikazuju se kao \"/\"."
+          }
         }
       }
     },
@@ -18653,6 +19919,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "\"Ogham\" sekmesine gidin, \"Metin → Ogham\" modunu seçin ve istediğiniz metni yazın. Her harf eski İrlanda alfabesindeki işaretine çevrilir, harfler arasında boşluk olmaz."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Idite na karticu \"Ogham\", odaberite način \"Tekst → Ogham\" i upišite bilo koji tekst. Svako se slovo prevodi u svoj znak stare irske abecede, bez razmaka između slova."
           }
         }
       }
@@ -18742,6 +20014,12 @@
             "state" : "translated",
             "value" : "\"ROT13\" sekmesine gidin, \"Metin → ROT13\" modunu seçin ve istediğiniz metni yazın. Her harf her zaman 13 konum kaydırılır, yapılandırılacak bir şey yoktur."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Idite na karticu \"ROT13\", odaberite način \"Tekst → ROT13\" i upišite bilo koji tekst. Svako se slovo uvijek pomiče za 13 mjesta, bez ikakvog podešavanja."
+          }
         }
       }
     },
@@ -18829,6 +20107,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "\"ROT47\" sekmesine gidin, \"Metin → ROT47\" modunu seçin ve istediğiniz metni yazın. ROT13’ün aksine yalnızca harfleri değil, rakamları ve noktalama işaretlerini de dönüştürür."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Idite na karticu \"ROT47\", odaberite način \"Tekst → ROT47\" i upišite bilo koji tekst. Za razliku od ROT13, pretvara i znamenke i interpunkciju, a ne samo slova."
           }
         }
       }
@@ -18918,6 +20202,12 @@
             "state" : "translated",
             "value" : "\"Runler\" sekmesine gidin, \"Metin → Runler\" modunu seçin ve istediğiniz metni yazın. Her harf, Elder Futhark alfabesindeki karşılığı olan runa çevrilir, harfler arasında boşluk olmaz."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Idite na karticu \"Rune\", odaberite način \"Tekst → Rune\" i upišite bilo koji tekst. Svako se slovo prevodi u svoju runu iz abecede Elder Futhark, bez razmaka između slova."
+          }
         }
       }
     },
@@ -19005,6 +20295,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "\"Semafor\" sekmesine gidin, \"Metin → Semafor\" modunu seçin ve istediğiniz metni yazın. Her harf, sağ ve sol kolun konumunu gösteren bir ok çifti olarak görüntülenir."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Idite na karticu \"Semafor\", odaberite način \"Tekst → Semafor\" i upišite bilo koji tekst. Svako se slovo prikazuje kao par strelica koji predstavlja položaj desne i lijeve ruke."
           }
         }
       }
@@ -19094,6 +20390,12 @@
             "state" : "translated",
             "value" : "\"Unicode\" sekmesine gidin, \"Metin → Unicode\" modunu seçin ve istediğiniz metni, emoji dahil yazın. Her karakter kod noktasına çevrilir (örn. \"A\" = \"U+0041\"), boşlukla ayrılır."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Idite na karticu \"Unicode\", odaberite način \"Tekst → Unicode\" i upišite bilo koji tekst, čak i emotikone. Svaki se znak prevodi u svoju kodnu točku (npr. \"A\" = \"U+0041\"), odvojeno razmacima."
+          }
         }
       }
     },
@@ -19181,6 +20483,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Yenilikleri göster"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prikaži novosti"
           }
         }
       }
@@ -19270,6 +20578,12 @@
             "state" : "translated",
             "value" : "Signalist’i bir sonraki açışınızda yenilikler penceresini tekrar gösterir."
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ponovno prikazuje prozor s novostima pri sljedećem otvaranju Signalista."
+          }
         }
       }
     },
@@ -19357,6 +20671,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dönüştürme modu"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Način pretvorbe"
           }
         }
       }
@@ -19446,6 +20766,12 @@
             "state" : "translated",
             "value" : "Metni koda mı yoksa kodu metne mi dönüştüreceğinizi seçin"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odaberite pretvarate li tekst u kod ili kod u tekst"
+          }
         }
       }
     },
@@ -19533,6 +20859,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dönüştürülecek içeriği buraya yazın veya yapıştırın. Sonuç anında güncellenir."
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ovdje upišite ili zalijepite sadržaj za pretvorbu. Rezultat se odmah ažurira."
           }
         }
       }
@@ -19622,6 +20954,12 @@
             "state" : "translated",
             "value" : "Sonucu panoya kopyalar"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopira rezultat u međuspremnik"
+          }
         }
       }
     },
@@ -19709,6 +21047,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Girilen metni ve sonucu temizler"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Briše uneseni tekst i rezultat"
           }
         }
       }
@@ -19798,6 +21142,12 @@
             "state" : "translated",
             "value" : "Konum: %lld"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Položaja: %lld"
+          }
         }
       }
     },
@@ -19885,6 +21235,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Maya rakamı: %lld"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maya znamenka: %lld"
           }
         }
       }
@@ -19974,6 +21330,12 @@
             "state" : "translated",
             "value" : "Sistem"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sustav"
+          }
         }
       }
     },
@@ -20062,6 +21424,12 @@
             "state" : "translated",
             "value" : "Açık"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Svijetli"
+          }
         }
       }
     },
@@ -20149,6 +21517,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Koyu"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tamni"
           }
         }
       }
@@ -20239,6 +21613,12 @@
             "state" : "translated",
             "value" : "Metin → ASCII"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tekst → ASCII"
+          }
         }
       }
     },
@@ -20327,6 +21707,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ASCII → Metin"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ASCII → Tekst"
           }
         }
       }
@@ -20417,6 +21803,12 @@
             "state" : "translated",
             "value" : "Metin → Base64"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tekst → Base64"
+          }
         }
       }
     },
@@ -20505,6 +21897,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Base64 → Metin"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Base64 → Tekst"
           }
         }
       }
@@ -20595,6 +21993,12 @@
             "state" : "translated",
             "value" : "Metin → İkili"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tekst → Binarni"
+          }
         }
       }
     },
@@ -20683,6 +22087,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "İkili → Metin"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Binarni → Tekst"
           }
         }
       }
@@ -20773,6 +22183,12 @@
             "state" : "translated",
             "value" : "Metin → Braille"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tekst → Braille"
+          }
         }
       }
     },
@@ -20861,6 +22277,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Braille → Metin"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Braille → Tekst"
           }
         }
       }
@@ -20951,6 +22373,12 @@
             "state" : "translated",
             "value" : "Metin → Sezar"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tekst → Cezar"
+          }
         }
       }
     },
@@ -21039,6 +22467,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sezar → Metin"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cezar → Tekst"
           }
         }
       }
@@ -21129,6 +22563,12 @@
             "state" : "translated",
             "value" : "Metin → Çivi yazısı"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tekst → Klinopis"
+          }
         }
       }
     },
@@ -21217,6 +22657,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Çivi yazısı → Metin"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klinopis → Tekst"
           }
         }
       }
@@ -21307,6 +22753,12 @@
             "state" : "translated",
             "value" : "Metin → Hiyeroglifler"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tekst → Hijeroglifi"
+          }
         }
       }
     },
@@ -21395,6 +22847,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hiyeroglifler → Metin"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hijeroglifi → Tekst"
           }
         }
       }
@@ -21485,6 +22943,12 @@
             "state" : "translated",
             "value" : "Sayı → Maya"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Broj → Maya"
+          }
         }
       }
     },
@@ -21573,6 +23037,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Maya → Sayı"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maya → Broj"
           }
         }
       }
@@ -21663,6 +23133,12 @@
             "state" : "translated",
             "value" : "Metin → Mors"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tekst → Morse"
+          }
         }
       }
     },
@@ -21751,6 +23227,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mors → Metin"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Morse → Tekst"
           }
         }
       }
@@ -21841,6 +23323,12 @@
             "state" : "translated",
             "value" : "Metin → NATO"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tekst → NATO"
+          }
         }
       }
     },
@@ -21929,6 +23417,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "NATO → Metin"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NATO → Tekst"
           }
         }
       }
@@ -22019,6 +23513,12 @@
             "state" : "translated",
             "value" : "Metin → Ogham"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tekst → Ogham"
+          }
         }
       }
     },
@@ -22107,6 +23607,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ogham → Metin"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ogham → Tekst"
           }
         }
       }
@@ -22197,6 +23703,12 @@
             "state" : "translated",
             "value" : "Metin → ROT13"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tekst → ROT13"
+          }
         }
       }
     },
@@ -22285,6 +23797,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ROT13 → Metin"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ROT13 → Tekst"
           }
         }
       }
@@ -22375,6 +23893,12 @@
             "state" : "translated",
             "value" : "Metin → ROT47"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tekst → ROT47"
+          }
         }
       }
     },
@@ -22463,6 +23987,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ROT47 → Metin"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ROT47 → Tekst"
           }
         }
       }
@@ -22553,6 +24083,12 @@
             "state" : "translated",
             "value" : "Metin → Runler"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tekst → Rune"
+          }
         }
       }
     },
@@ -22641,6 +24177,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Runler → Metin"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rune → Tekst"
           }
         }
       }
@@ -22731,6 +24273,12 @@
             "state" : "translated",
             "value" : "Metin → Semafor"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tekst → Semafor"
+          }
         }
       }
     },
@@ -22819,6 +24367,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Semafor → Metin"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Semafor → Tekst"
           }
         }
       }
@@ -22909,6 +24463,12 @@
             "state" : "translated",
             "value" : "Metin → Unicode"
           }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tekst → Unicode"
+          }
         }
       }
     },
@@ -22997,6 +24557,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Unicode → Metin"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unicode → Tekst"
           }
         }
       }
