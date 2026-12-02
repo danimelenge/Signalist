@@ -92,6 +92,12 @@
             "state" : "translated",
             "value" : "\"Hola\" → \"SG9sYQ==\"\nZa razliku od drugih kodova, Base64 ne pretvara slovo po slovo, nego cijeli tekst."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Hola\" → \"SG9sYQ==\"\nNa rozdíl od jiných kódů Base64 nepřevádí písmeno po písmenu, ale celý text."
+          }
         }
       }
     },
@@ -185,6 +191,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "\"Hola\" → \"Ubyn\"\nTo je Cezarova šifra s fiksnim pomakom od 13; primijenjena dvaput vraća izvorni tekst."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Hola\" → \"Ubyn\"\nJe to Caesarova šifra s pevným posunem 13; použitá dvakrát vrátí původní text."
           }
         }
       }
@@ -280,6 +292,12 @@
             "state" : "translated",
             "value" : "\"Hola123!\" → \"w@=2`abP\"\nZa razliku od ROT13, rotira i znamenke i simbole, a ne samo slova. Također je simetričan."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Hola123!\" → \"w@=2`abP\"\nNa rozdíl od ROT13 otáčí i číslice a symboly, nejen písmena. Je také symetrický."
+          }
         }
       }
     },
@@ -370,6 +388,12 @@
           }
         },
         "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "cs" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld"
@@ -468,6 +492,12 @@
             "state" : "translated",
             "value" : "Znakova: %lld"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Znaků: %lld"
+          }
         }
       }
     },
@@ -558,6 +588,12 @@
           }
         },
         "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: •−   B: −•••   C: −•−•   D: −••   E: •\nS: •••   O: −−−   (SOS = ••• −−− •••)"
+          }
+        },
+        "cs" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "A: •−   B: −•••   C: −•−•   D: −••   E: •\nS: •••   O: −−−   (SOS = ••• −−− •••)"
@@ -656,6 +692,12 @@
             "state" : "translated",
             "value" : "A: →↘↓   B: →↓\nSvako slovo čine dvije strelice: prvo desna ruka, zatim lijeva. \"/\" odvaja riječi."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: →↘↓   B: →↓\nKaždé písmeno tvoří dvě šipky: nejdřív pravá paže, potom levá. \"/\" odděluje slova."
+          }
         }
       }
     },
@@ -749,6 +791,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "A: ⠁   B: ⠃   C: ⠉   D: ⠙   E: ⠑\n⠠ ispred slova = veliko slovo\n⠼ ispred broja = brojčani način (npr. ⠼⠁ = \"1\")"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: ⠁   B: ⠃   C: ⠉   D: ⠙   E: ⠑\n⠠ před písmenem = velké písmeno\n⠼ před číslem = číselný režim (např. ⠼⠁ = \"1\")"
           }
         }
       }
@@ -844,6 +892,12 @@
             "state" : "translated",
             "value" : "A: 65   B: 66   a: 97   0: 48   Razmak: 32\nSvaki je znak prikazan decimalnim brojem, odvojenim razmacima."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: 65   B: 66   a: 97   0: 48   Mezera: 32\nKaždý znak je vyjádřen desetinným číslem; čísla jsou oddělena mezerami."
+          }
         }
       }
     },
@@ -937,6 +991,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "A: 01000001   B: 01000010   a: 01100001\nSvaki znak zauzima 8 bitova (1 bajt), odvojeno razmacima."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: 01000001   B: 01000010   a: 01100001\nKaždý znak zabírá 8 bitů (1 bajt); bajty jsou oddělené mezerami."
           }
         }
       }
@@ -1032,6 +1092,12 @@
             "state" : "translated",
             "value" : "A: Alfa   B: Bravo   C: Charlie   D: Delta   E: Echo\nZnamenke također imaju vlastite riječi (npr. \"1\" = \"One\")."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: Alfa   B: Bravo   C: Charlie   D: Delta   E: Echo\nČíslice mají také vlastní slova (např. \"1\" = \"One\")."
+          }
         }
       }
     },
@@ -1125,6 +1191,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "A: U+0041   a: U+0061   Razmak: U+0020\nPodržava i emotikone te simbole izvan ASCII raspona (npr. 🎉 = U+1F389)."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: U+0041   a: U+0061   Mezera: U+0020\nPodporuje také emoji a symboly mimo rozsah ASCII (např. 🎉 = U+1F389)."
           }
         }
       }
@@ -1220,6 +1292,12 @@
             "state" : "translated",
             "value" : "A: ᚐ   B: ᚁ   C: ᚉ   S: ᚄ\nPiše se bez razmaka između slova. K, V, W, J/Y, X/Z aproksimiraju se glasovno najbližim slovom jer izvorni Ogham ima samo 20 slova."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: ᚐ   B: ᚁ   C: ᚉ   S: ᚄ\nPíše se bez mezer mezi písmeny. K, V, W, J/Y, X/Z se nahrazují nejbližším zvukově podobným písmenem, protože původní Ogham má jen 20 písmen."
+          }
         }
       }
     },
@@ -1313,6 +1391,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "A: ᚨ   B: ᛒ   F: ᚠ   R: ᚱ\nPiše se bez razmaka između slova. C, Q, V, X, Y aproksimiraju se glasovno najbližom runom jer izvorni futhark ima samo 24 rune."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: ᚨ   B: ᛒ   F: ᚠ   R: ᚱ\nPíše se bez mezer mezi písmeny. C, Q, V, X, Y se nahrazují nejbližší zvukově podobnou runou, protože původní futhark má jen 24 run."
           }
         }
       }
@@ -1408,6 +1492,12 @@
             "state" : "translated",
             "value" : "Otvori Signalist"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otevřít Signalist"
+          }
         }
       }
     },
@@ -1501,6 +1591,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "O aplikaciji"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O aplikaci"
           }
         }
       }
@@ -1596,6 +1692,12 @@
             "state" : "translated",
             "value" : "Uključi zvuk"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zapnout zvuk"
+          }
         }
       }
     },
@@ -1689,6 +1791,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Postavke…"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nastavení…"
           }
         }
       }
@@ -1784,6 +1892,12 @@
             "state" : "translated",
             "value" : "Izgled"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vzhled"
+          }
         }
       }
     },
@@ -1874,6 +1988,12 @@
           }
         },
         "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ASCII"
+          }
+        },
+        "cs" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "ASCII"
@@ -1972,6 +2092,12 @@
             "state" : "translated",
             "value" : "ASCII unos"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vstup ASCII"
+          }
         }
       }
     },
@@ -2066,6 +2192,12 @@
             "state" : "translated",
             "value" : "Signalist pomoć"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nápověda Signalist"
+          }
         }
       }
     },
@@ -2156,6 +2288,12 @@
           }
         },
         "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Base64"
+          }
+        },
+        "cs" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Base64"
@@ -2254,6 +2392,12 @@
             "state" : "translated",
             "value" : "Base64 unos"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vstup Base64"
+          }
         }
       }
     },
@@ -2347,6 +2491,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Binarni"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Binární"
           }
         }
       }
@@ -2442,6 +2592,12 @@
             "state" : "translated",
             "value" : "Binarni unos"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Binární vstup"
+          }
         }
       }
     },
@@ -2532,6 +2688,12 @@
           }
         },
         "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Braille"
+          }
+        },
+        "cs" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Braille"
@@ -2630,6 +2792,12 @@
             "state" : "translated",
             "value" : "Braille unos"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vstup Braille"
+          }
         }
       }
     },
@@ -2723,6 +2891,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Svako slovo zamjenjuje se pravim znakom iz Unicode bloka klinopisa, odvojenim razmacima.\nOvo je Signalistova kreativna šifra, a ne formalna transliteracija staroga sumerskog ili akadskog jezika."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Každé písmeno je nahrazeno skutečným znakem z bloku klínového písma v Unicode; znaky jsou oddělené mezerami.\nJde o kreativní šifru aplikace Signalist, nikoli o formální transliteraci staré sumerštiny nebo akkadštiny."
           }
         }
       }
@@ -2818,6 +2992,12 @@
             "state" : "translated",
             "value" : "Svako slovo zamjenjuje se pravim simbolom iz Unicode bloka egipatskih hijeroglifa, odvojenim razmacima.\nOvo je Signalistova kreativna šifra, a ne formalna transliteracija staroegipatskog jezika."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Každé písmeno je nahrazeno skutečným symbolem z bloku egyptských hieroglyfů v Unicode; symboly jsou oddělené mezerami.\nJde o kreativní šifru aplikace Signalist, nikoli o formální transliteraci staré egyptštiny."
+          }
         }
       }
     },
@@ -2911,6 +3091,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prebacite se na način \"ASCII → Tekst\" na kartici \"ASCII\" i upišite decimalne kodove odvojene razmacima (npr. \"72 111 108 97\") da biste dobili odgovarajući tekst."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přepněte do režimu \"ASCII → Text\" na kartě \"ASCII\" a zadejte desítkové kódy oddělené mezerami (např. \"72 111 108 97\"), abyste získali odpovídající text."
           }
         }
       }
@@ -3006,6 +3192,12 @@
             "state" : "translated",
             "value" : "Prebacite se na način \"Base64 → Tekst\" na kartici \"Base64\" i zalijepite valjani Base64 niz da biste dobili izvorni tekst."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přepněte do režimu \"Base64 → Text\" na kartě \"Base64\" a vložte platný řetězec Base64, abyste získali původní text."
+          }
         }
       }
     },
@@ -3099,6 +3291,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prebacite se na način \"Binarni → Tekst\" na kartici \"Binarni\" i upišite bajtove odvojene razmacima (npr. \"01001000 01101111 01101100 01100001\") da biste dobili odgovarajući tekst."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přepněte do režimu \"Binární → Text\" na kartě \"Binární\" a zadejte bajty oddělené mezerami (např. \"01001000 01101111 01101100 01100001\"), abyste získali odpovídající text."
           }
         }
       }
@@ -3194,6 +3392,12 @@
             "state" : "translated",
             "value" : "Prebacite se na način \"Braille → Tekst\" na kartici \"Braille\" i upišite ili zalijepite Braille simbole da biste dobili odgovarajući tekst."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přepněte do režimu \"Braille → Text\" na kartě \"Braille\" a zadejte nebo vložte symboly Braille, abyste získali odpovídající text."
+          }
         }
       }
     },
@@ -3287,6 +3491,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prebacite se na način \"Cezar → Tekst\", upotrijebite isti pomak kojim je poruka šifrirana i upišite šifrirani tekst da biste vratili izvornik."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přepněte do režimu \"Caesar → Text\", použijte stejný posun, jakým byla zpráva zašifrována, a zadejte zašifrovaný text, abyste získali originál."
           }
         }
       }
@@ -3382,6 +3592,12 @@
             "state" : "translated",
             "value" : "Prebacite se na način \"Klinopis → Tekst\" i upišite ili zalijepite znakove odvojene razmacima da biste vratili izvorni tekst."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přepněte do režimu \"Klínové písmo → Text\" a zadejte nebo vložte znaky oddělené mezerami, abyste získali původní text."
+          }
         }
       }
     },
@@ -3475,6 +3691,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prebacite se na način \"Hijeroglifi → Tekst\" i upišite ili zalijepite simbole odvojene razmacima da biste vratili izvorni tekst."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přepněte do režimu \"Hieroglyfy → Text\" a zadejte nebo vložte symboly oddělené mezerami, abyste získali původní text."
           }
         }
       }
@@ -3570,6 +3792,12 @@
             "state" : "translated",
             "value" : "Prebacite se na način \"Maya → Broj\" i zalijepite maya znamenke, pri čemu je svaki broj odvojen znakom \"/\", da biste vratili decimalnu vrijednost."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přepněte do režimu \"Maya → Číslo\" a vložte číslice Mayů, přičemž každé číslo je odděleno znakem \"/\", abyste získali desítkovou hodnotu."
+          }
         }
       }
     },
@@ -3663,6 +3891,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prebacite se na način \"Morse → Tekst\". Upišite kod tako da je svako slovo odvojeno razmakom, a svaka riječ s \" / \" (razmak, kosa crta, razmak)."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přepněte do režimu \"Morse → Text\". Zadejte kód tak, aby každé písmeno bylo odděleno mezerou a každé slovo znakem \" / \" (mezera, lomítko, mezera)."
           }
         }
       }
@@ -3758,6 +3992,12 @@
             "state" : "translated",
             "value" : "Prebacite se na način \"NATO → Tekst\" na kartici \"NATO\" i upišite riječi za slovkanje odvojene razmacima (npr. \"Hotel Oscar Lima Alfa\") da biste dobili odgovarajući tekst."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přepněte do režimu \"NATO → Text\" na kartě \"NATO\" a zadejte hláskovací slova oddělená mezerami (např. \"Hotel Oscar Lima Alfa\"), abyste získali odpovídající text."
+          }
         }
       }
     },
@@ -3851,6 +4091,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prebacite se na način \"Ogham → Tekst\" i upišite ili zalijepite crtice da biste dobili odgovarajući tekst."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přepněte do režimu \"Ogham → Text\" a zadejte nebo vložte čáry, abyste získali odpovídající text."
           }
         }
       }
@@ -3946,6 +4192,12 @@
             "state" : "translated",
             "value" : "Prebacite se na način \"ROT13 → Tekst\" i upišite šifrirani tekst. Budući da je ROT13 simetričan, ponovna primjena uvijek daje izvornu poruku."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přepněte do režimu \"ROT13 → Text\" a zadejte zašifrovaný text. Protože je ROT13 symetrický, opětovné použití vždy vrátí původní zprávu."
+          }
         }
       }
     },
@@ -4039,6 +4291,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prebacite se na način \"ROT47 → Tekst\" i upišite šifrirani tekst. Budući da je i ROT47 simetričan, ponovna primjena daje izvornu poruku."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přepněte do režimu \"ROT47 → Text\" a zadejte zašifrovaný text. Protože je ROT47 také symetrický, opětovné použití vrátí původní zprávu."
           }
         }
       }
@@ -4134,6 +4392,12 @@
             "state" : "translated",
             "value" : "Prebacite se na način \"Rune → Tekst\" i upišite ili zalijepite rune da biste dobili odgovarajući tekst."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přepněte do režimu \"Runy → Text\" a zadejte nebo vložte runy, abyste získali odpovídající text."
+          }
         }
       }
     },
@@ -4227,6 +4491,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prebacite se na način \"Semafor → Tekst\" i upišite parove strelica odvojene razmacima (npr. \"→↘ ↑↗\") da biste dobili odgovarajući tekst."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přepněte do režimu \"Semafor → Text\" a zadejte dvojice šipek oddělené mezerami (např. \"→↘ ↑↗\"), abyste získali odpovídající text."
           }
         }
       }
@@ -4322,6 +4592,12 @@
             "state" : "translated",
             "value" : "Prebacite se na način \"Unicode → Tekst\" na kartici \"Unicode\" i upišite kodne točke odvojene razmacima (npr. \"U+0048 U+006F U+006C U+0061\") da biste dobili odgovarajući tekst."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přepněte do režimu \"Unicode → Text\" na kartě \"Unicode\" a zadejte kódové body oddělené mezerami (např. \"U+0048 U+006F U+006C U+0061\"), abyste získali odpovídající text."
+          }
         }
       }
     },
@@ -4415,6 +4691,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Promijeni izgled"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Změnit vzhled"
           }
         }
       }
@@ -4510,6 +4792,12 @@
             "state" : "translated",
             "value" : "Cezar"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Caesar"
+          }
         }
       }
     },
@@ -4603,6 +4891,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Cezar unos"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vstup Caesar"
           }
         }
       }
@@ -4698,6 +4992,12 @@
             "state" : "translated",
             "value" : "Šifrira slova, znamenke i simbole rotacijom od 47"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šifruje písmena, číslice a symboly s rotací 47"
+          }
         }
       }
     },
@@ -4791,6 +5091,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Šifrira tekst sumerskim klinopisnim znakovima"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šifruje text sumerskými klínopisnými znaky"
           }
         }
       }
@@ -4886,6 +5192,12 @@
             "state" : "translated",
             "value" : "Šifrirajte tekst pravim sumerskim klinopisnim znakovima i dešifrirajte ga natrag, na kartici \"Klinopis\"."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šifrujte text skutečnými sumerskými klínopisnými znaky a dešifrujte jej zpět na kartě \"Klínové písmo\"."
+          }
         }
       }
     },
@@ -4979,6 +5291,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Šifrira tekst egipatskim hijeroglifima"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šifruje text egyptskými hieroglyfy"
           }
         }
       }
@@ -5074,6 +5392,12 @@
             "state" : "translated",
             "value" : "Šifrirajte tekst pravim egipatskim hijeroglifima i dešifrirajte ga natrag, na kartici \"Hijeroglifi\"."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šifrujte text skutečnými egyptskými hieroglyfy a dešifrujte jej zpět na kartě \"Hieroglyfy\"."
+          }
         }
       }
     },
@@ -5167,6 +5491,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Šifrira tekst fiksnim pomakom od 13"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šifruje text s pevným posunem 13"
           }
         }
       }
@@ -5262,6 +5592,12 @@
             "state" : "translated",
             "value" : "Šifrira tekst pomicanjem slova abecede"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šifruje text posouváním písmen abecedy"
+          }
         }
       }
     },
@@ -5355,6 +5691,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Šifrirajte i dešifrirajte tekst Cezarovom šifrom s podesivim pomakom od 1 do 25, na kartici \"Cezar\"."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šifrujte a dešifrujte text Caesarovou šifrou s nastavitelným posunem od 1 do 25 na kartě \"Caesar\"."
           }
         }
       }
@@ -5450,6 +5792,12 @@
             "state" : "translated",
             "value" : "Šifrirajte i dešifrirajte tekst pomoću ROT13, klasičnog fiksnog pomaka od 13 mjesta, na kartici \"ROT13\"."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šifrujte a dešifrujte text pomocí ROT13, klasického pevného posunu o 13 pozic, na kartě \"ROT13\"."
+          }
         }
       }
     },
@@ -5543,6 +5891,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Šifrirajte i dešifrirajte tekst pomoću ROT47, koji osim slova pretvara i znamenke i simbole, na kartici \"ROT47\"."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Šifrujte a dešifrujte text pomocí ROT47, který kromě písmen převádí i číslice a symboly, na kartě \"ROT47\"."
           }
         }
       }
@@ -5638,6 +5992,12 @@
             "state" : "translated",
             "value" : "Šifriraj tekst Cezarom"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zašifrovat text pomocí Caesara"
+          }
         }
       }
     },
@@ -5731,6 +6091,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Šifriraj tekst klinopisom"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zašifrovat text klínovým písmem"
           }
         }
       }
@@ -5826,6 +6192,12 @@
             "state" : "translated",
             "value" : "Šifriraj tekst hijeroglifima"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zašifrovat text hieroglyfy"
+          }
         }
       }
     },
@@ -5919,6 +6291,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Unos Morseova koda"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vstup Morseovy abecedy"
           }
         }
       }
@@ -6014,6 +6392,12 @@
             "state" : "translated",
             "value" : "S pomakom 3: \"Hola\" → \"Krod\"\nKoristite isti broj za šifriranje i dešifriranje; znamenke i interpunkcija ne mijenjaju se."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "S posunem 3: \"Hola\" → \"Krod\"\nPro šifrování i dešifrování použijte stejné číslo; číslice a interpunkce se nemění."
+          }
         }
       }
     },
@@ -6107,6 +6491,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Školjka = 0   Točka (•) = 1   Crta (▬) = 5\n6 = ▬ + •   19 = 3 crte + 4 točke\nPozicijski sustav s bazom 20: 2026 = 5·400 + 1·20 + 6, dakle tri znamenke (5, 1, 6) složene odozgo prema dolje. Pretvara samo brojeve, ne slova."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mušle = 0   Tečka (•) = 1   Čára (▬) = 5\n6 = ▬ + •   19 = 3 čáry + 4 tečky\nPoziční soustava o základu 20: 2026 = 5·400 + 1·20 + 6, tedy tři číslice (5, 1, 6) naskládané shora dolů. Převádí pouze čísla, ne písmena."
           }
         }
       }
@@ -6202,6 +6592,12 @@
             "state" : "translated",
             "value" : "Nastavi"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pokračovat"
+          }
         }
       }
     },
@@ -6295,6 +6691,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Trenutačna pretvorba"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Okamžitý převod"
           }
         }
       }
@@ -6390,6 +6792,12 @@
             "state" : "translated",
             "value" : "Pretvarač teksta s 16 kodova i pisama.\nRadi bez internetske veze."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převodník textu se 16 kódy a abecedami.\nFunguje offline."
+          }
         }
       }
     },
@@ -6483,6 +6891,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pretvori: ASCII → tekst"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převést: ASCII → text"
           }
         }
       }
@@ -6578,6 +6992,12 @@
             "state" : "translated",
             "value" : "Pretvori: Base64 → tekst"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převést: Base64 → text"
+          }
         }
       }
     },
@@ -6671,6 +7091,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pretvori: binarni → tekst"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převést: binární → text"
           }
         }
       }
@@ -6766,6 +7192,12 @@
             "state" : "translated",
             "value" : "Pretvori: Braille → tekst"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převést: Braille → text"
+          }
         }
       }
     },
@@ -6859,6 +7291,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pretvori: Maya → broj"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převést: Maya → číslo"
           }
         }
       }
@@ -6954,6 +7392,12 @@
             "state" : "translated",
             "value" : "Pretvori: Morse → tekst"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převést: Morse → text"
+          }
         }
       }
     },
@@ -7047,6 +7491,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pretvori: NATO → tekst"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převést: NATO → text"
           }
         }
       }
@@ -7142,6 +7592,12 @@
             "state" : "translated",
             "value" : "Pretvori: broj → Maya"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převést: číslo → Maya"
+          }
         }
       }
     },
@@ -7235,6 +7691,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pretvori: Ogham → tekst"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převést: Ogham → text"
           }
         }
       }
@@ -7330,6 +7792,12 @@
             "state" : "translated",
             "value" : "Pretvori: ROT13 → tekst"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převést: ROT13 → text"
+          }
         }
       }
     },
@@ -7423,6 +7891,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pretvori: ROT47 → tekst"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převést: ROT47 → text"
           }
         }
       }
@@ -7518,6 +7992,12 @@
             "state" : "translated",
             "value" : "Pretvori: rune → tekst"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převést: runy → text"
+          }
         }
       }
     },
@@ -7611,6 +8091,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pretvori: semafor → tekst"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převést: semafor → text"
           }
         }
       }
@@ -7706,6 +8192,12 @@
             "state" : "translated",
             "value" : "Pretvori: tekst → ASCII"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převést: text → ASCII"
+          }
         }
       }
     },
@@ -7799,6 +8291,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pretvori: tekst → Base64"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převést: text → Base64"
           }
         }
       }
@@ -7894,6 +8392,12 @@
             "state" : "translated",
             "value" : "Pretvori: tekst → binarni"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převést: text → binární"
+          }
         }
       }
     },
@@ -7987,6 +8491,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pretvori: tekst → Braille"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převést: text → Braille"
           }
         }
       }
@@ -8082,6 +8592,12 @@
             "state" : "translated",
             "value" : "Pretvori: tekst → Morse"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převést: text → Morse"
+          }
         }
       }
     },
@@ -8175,6 +8691,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pretvori: tekst → NATO"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převést: text → NATO"
           }
         }
       }
@@ -8270,6 +8792,12 @@
             "state" : "translated",
             "value" : "Pretvori: tekst → Ogham"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převést: text → Ogham"
+          }
         }
       }
     },
@@ -8363,6 +8891,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pretvori: tekst → ROT13"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převést: text → ROT13"
           }
         }
       }
@@ -8458,6 +8992,12 @@
             "state" : "translated",
             "value" : "Pretvori: tekst → ROT47"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převést: text → ROT47"
+          }
         }
       }
     },
@@ -8551,6 +9091,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pretvori: tekst → rune"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převést: text → runy"
           }
         }
       }
@@ -8646,6 +9192,12 @@
             "state" : "translated",
             "value" : "Pretvori: tekst → semafor"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převést: text → semafor"
+          }
         }
       }
     },
@@ -8739,6 +9291,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pretvori: tekst → Unicode"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převést: text → Unicode"
           }
         }
       }
@@ -8834,6 +9392,12 @@
             "state" : "translated",
             "value" : "Pretvori: Unicode → tekst"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převést: Unicode → text"
+          }
         }
       }
     },
@@ -8927,6 +9491,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pretvara tekst u Morseov kod ili Morseov kod u tekst jednim dodirom."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převádí text na Morseovu abecedu nebo Morseovu abecedu na text jedním klepnutím."
           }
         }
       }
@@ -9022,6 +9592,12 @@
             "state" : "translated",
             "value" : "Pretvara brojeve u maya znamenke (baza 20)"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převádí čísla na číslice Mayů (základ 20)"
+          }
         }
       }
     },
@@ -9115,6 +9691,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pretvara brojeve u maya znamenke s bazom 20, nacrtane točkama, crtama i školjkama, i obrnuto, na kartici \"Maya\"."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převádí čísla na číslice Mayů se základem 20, kreslené tečkami, čárami a mušlemi, a naopak, na kartě \"Maya\"."
           }
         }
       }
@@ -9210,6 +9792,12 @@
             "state" : "translated",
             "value" : "Pretvara tekst u zastavice pomorskog semafora"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převádí text na vlajky námořního semaforu"
+          }
         }
       }
     },
@@ -9303,6 +9891,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pretvara tekst u zastavice pomorskog semafora i obrnuto, strelicama prikazujući položaj obiju ruku, na kartici \"Semafor\"."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převádí text na vlajky námořního semaforu a naopak, šipkami ukazuje polohu obou paží, na kartě \"Semafor\"."
           }
         }
       }
@@ -9398,6 +9992,12 @@
             "state" : "translated",
             "value" : "Trenutačno pretvara tekst u Base64"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Okamžitě převádí text na Base64"
+          }
         }
       }
     },
@@ -9491,6 +10091,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pretvara tekst u Base64 i obrnuto, idealno za e-poštu, URL-ove ili JSON, na kartici \"Base64\"."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převádí text na Base64 a naopak, ideální pro e-maily, adresy URL nebo JSON, na kartě \"Base64\"."
           }
         }
       }
@@ -9586,6 +10192,12 @@
             "state" : "translated",
             "value" : "Trenutačno pretvara tekst u Unicode Braille"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Okamžitě převádí text na Unicode Braille"
+          }
         }
       }
     },
@@ -9679,6 +10291,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pretvara tekst u Unicode Braille i obrnuto, uključujući velika slova i brojeve, na kartici \"Braille\"."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převádí text na Unicode Braille a naopak, včetně velkých písmen a čísel, na kartě \"Braille\"."
           }
         }
       }
@@ -9774,6 +10392,12 @@
             "state" : "translated",
             "value" : "Trenutačno pretvara tekst u binarni kod"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Okamžitě převádí text na binární kód"
+          }
         }
       }
     },
@@ -9867,6 +10491,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pretvara tekst u 8-bitni binarni kod i obrnuto, na kartici \"Binarni\"."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převádí text na 8bitový binární kód a naopak na kartě \"Binární\"."
           }
         }
       }
@@ -9962,6 +10592,12 @@
             "state" : "translated",
             "value" : "Trenutačno pretvara tekst u Morseov kod"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Okamžitě převádí text na Morseovu abecedu"
+          }
         }
       }
     },
@@ -10055,6 +10691,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Trenutačno pretvara tekst u ASCII kodove"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Okamžitě převádí text na kódy ASCII"
           }
         }
       }
@@ -10150,6 +10792,12 @@
             "state" : "translated",
             "value" : "Pretvara tekst u decimalne ASCII kodove i obrnuto, na kartici \"ASCII\"."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převádí text na desítkové kódy ASCII a naopak na kartě \"ASCII\"."
+          }
         }
       }
     },
@@ -10243,6 +10891,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pretvara tekst u Unicode kodne točke (uključujući emotikone) i obrnuto, na kartici \"Unicode\"."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převádí text na kódové body Unicode (včetně emoji) a naopak na kartě \"Unicode\"."
           }
         }
       }
@@ -10338,6 +10992,12 @@
             "state" : "translated",
             "value" : "Trenutačno pretvara tekst u Unicode kodne točke"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Okamžitě převádí text na kódové body Unicode"
+          }
         }
       }
     },
@@ -10431,6 +11091,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pretvara tekst u NATO fonetsku abecedu"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převádí text na hláskovací abecedu NATO"
           }
         }
       }
@@ -10526,6 +11192,12 @@
             "state" : "translated",
             "value" : "Pretvara tekst u NATO fonetsku abecedu (Alfa, Bravo, Charlie...) i obrnuto, na kartici \"NATO\"."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převádí text na hláskovací abecedu NATO (Alfa, Bravo, Charlie...) a naopak na kartě \"NATO\"."
+          }
         }
       }
     },
@@ -10619,6 +11291,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pretvara tekst u runsku abecedu Elder Futhark"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převádí text na runovou abecedu Elder Futhark"
           }
         }
       }
@@ -10714,6 +11392,12 @@
             "state" : "translated",
             "value" : "Pretvara tekst u runsku abecedu Elder Futhark, pravu staru germansku abecedu, na kartici \"Rune\"."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převádí text na runovou abecedu Elder Futhark, skutečnou starou germánskou abecedu, na kartě \"Runy\"."
+          }
         }
       }
     },
@@ -10807,6 +11491,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pretvara tekst u staru irsku abecedu Ogham"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převádí text na starou irskou abecedu Ogham"
           }
         }
       }
@@ -10902,6 +11592,12 @@
             "state" : "translated",
             "value" : "Pretvara tekst u staru irsku abecedu Ogham, na kartici \"Ogham\"."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Převádí text na starou irskou abecedu Ogham na kartě \"Ogham\"."
+          }
         }
       }
     },
@@ -10995,6 +11691,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kopirajte rezultat u međuspremnik i zalijepite ga gdje god ga trebate."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zkopírujte výsledek do schránky a vložte jej, kam potřebujete."
           }
         }
       }
@@ -11090,6 +11792,12 @@
             "state" : "translated",
             "value" : "Kopiraj jednim klikom"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopírovat jedním kliknutím"
+          }
         }
       }
     },
@@ -11183,6 +11891,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kopiraj rezultat"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopírovat výsledek"
           }
         }
       }
@@ -11278,6 +11992,12 @@
             "state" : "translated",
             "value" : "Kopiraj rezultat"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopírovat výsledek"
+          }
         }
       }
     },
@@ -11371,6 +12091,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Klinopis"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klínové písmo"
           }
         }
       }
@@ -11466,6 +12192,12 @@
             "state" : "translated",
             "value" : "Unos klinopisa"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vstup klínového písma"
+          }
         }
       }
     },
@@ -11559,6 +12291,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dešifriraj Cezara u tekst"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dešifrovat Caesara na text"
           }
         }
       }
@@ -11654,6 +12392,12 @@
             "state" : "translated",
             "value" : "Dešifriraj klinopis u tekst"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dešifrovat klínové písmo na text"
+          }
         }
       }
     },
@@ -11747,6 +12491,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dešifriraj hijeroglife u tekst"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dešifrovat hieroglyfy na text"
           }
         }
       }
@@ -11842,6 +12592,12 @@
             "state" : "translated",
             "value" : "Ikonom sunca/mjeseca na alatnoj traci možete odabrati sustavski, svijetli ili tamni izgled."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ikonou slunce/měsíce na panelu nástrojů můžete zvolit systémový, světlý nebo tmavý vzhled."
+          }
         }
       }
     },
@@ -11935,6 +12691,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pomak"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Posun"
           }
         }
       }
@@ -12030,6 +12792,12 @@
             "state" : "translated",
             "value" : "Oba smjera"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oba směry"
+          }
         }
       }
     },
@@ -12123,6 +12891,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ikona iskre (✨) na alatnoj traci u svakom trenutku prikazuje cjelovit popis Signalistovih značajki."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ikona jiskry (✨) na panelu nástrojů kdykoli zobrazí úplný seznam funkcí Signalistu."
           }
         }
       }
@@ -12218,6 +12992,12 @@
             "state" : "translated",
             "value" : "Odaberite način \"Tekst → Morse\", upišite bilo koji tekst u polje za unos i Morseov kod pojavit će se automatski pod \"Rezultat\". Razmaci između riječi prikazuju se kao \"/\"."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vyberte režim \"Text → Morse\", zadejte libovolný text do vstupního pole a Morseův kód se automaticky zobrazí pod \"Výsledek\". Mezery mezi slovy se zobrazují jako \"/\"."
+          }
         }
       }
     },
@@ -12311,6 +13091,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Odaberite željeni izgled ili neka Signalist prati sustav."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vyberte preferovaný vzhled nebo nechte Signalist následovat systém."
           }
         }
       }
@@ -12406,6 +13192,12 @@
             "state" : "translated",
             "value" : "Upišite tekst i odmah dobijte Morseov kod, bez dodatnih gumba."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Napište text a okamžitě získejte Morseův kód, bez dalších tlačítek."
+          }
         }
       }
     },
@@ -12499,6 +13291,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Slušajte Morseov kod dok se stvara, s pravim radiotelegrafskim tonovima. Zvuk možete utišati bilo kada na alatnoj traci."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poslouchejte Morseův kód během jeho vytváření se skutečnými radiotelegrafními tóny. Zvuk můžete kdykoli ztlumit na panelu nástrojů."
           }
         }
       }
@@ -12594,6 +13392,12 @@
             "state" : "translated",
             "value" : "Općenito"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obecné"
+          }
         }
       }
     },
@@ -12687,6 +13491,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hijeroglifi"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hieroglyfy"
           }
         }
       }
@@ -12782,6 +13592,12 @@
             "state" : "translated",
             "value" : "Unos hijeroglifa"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vstup hieroglyfů"
+          }
         }
       }
     },
@@ -12875,6 +13691,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Očisti"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vymazat"
           }
         }
       }
@@ -12970,6 +13792,12 @@
             "state" : "translated",
             "value" : "Gotovo"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hotovo"
+          }
         }
       }
     },
@@ -13060,6 +13888,12 @@
           }
         },
         "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maya"
+          }
+        },
+        "cs" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Maya"
@@ -13158,6 +13992,12 @@
             "state" : "translated",
             "value" : "Način"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Režim"
+          }
         }
       }
     },
@@ -13252,6 +14092,12 @@
             "state" : "translated",
             "value" : "Svijetli i tamni način"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Světlý a tmavý režim"
+          }
         }
       }
     },
@@ -13342,6 +14188,12 @@
           }
         },
         "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Morse"
+          }
+        },
+        "cs" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Morse"
@@ -13440,6 +14292,12 @@
             "state" : "translated",
             "value" : "Ponovno prikaži novosti"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Znovu zobrazit novinky"
+          }
         }
       }
     },
@@ -13530,6 +14388,12 @@
           }
         },
         "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NATO"
+          }
+        },
+        "cs" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "NATO"
@@ -13628,6 +14492,12 @@
             "state" : "translated",
             "value" : "NATO unos"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vstup NATO"
+          }
         }
       }
     },
@@ -13721,6 +14591,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Novosti u Signalistu"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Novinky v Signalistu"
           }
         }
       }
@@ -13816,6 +14692,12 @@
             "state" : "translated",
             "value" : "Nova kartica: ASCII"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nová karta: ASCII"
+          }
         }
       }
     },
@@ -13909,6 +14791,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nova kartica: Base64"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nová karta: Base64"
           }
         }
       }
@@ -14004,6 +14892,12 @@
             "state" : "translated",
             "value" : "Nova kartica: Binarni"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nová karta: Binární"
+          }
         }
       }
     },
@@ -14097,6 +14991,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nova kartica: Braille"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nová karta: Braille"
           }
         }
       }
@@ -14192,6 +15092,12 @@
             "state" : "translated",
             "value" : "Nova kartica: Cezar"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nová karta: Caesar"
+          }
         }
       }
     },
@@ -14285,6 +15191,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nova kartica: Klinopis"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nová karta: Klínové písmo"
           }
         }
       }
@@ -14380,6 +15292,12 @@
             "state" : "translated",
             "value" : "Nova kartica: Hijeroglifi"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nová karta: Hieroglyfy"
+          }
         }
       }
     },
@@ -14473,6 +15391,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nova kartica: Maya"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nová karta: Maya"
           }
         }
       }
@@ -14568,6 +15492,12 @@
             "state" : "translated",
             "value" : "Nova kartica: NATO"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nová karta: NATO"
+          }
         }
       }
     },
@@ -14661,6 +15591,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nova kartica: Ogham"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nová karta: Ogham"
           }
         }
       }
@@ -14756,6 +15692,12 @@
             "state" : "translated",
             "value" : "Nova kartica: ROT13"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nová karta: ROT13"
+          }
         }
       }
     },
@@ -14849,6 +15791,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nova kartica: ROT47"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nová karta: ROT47"
           }
         }
       }
@@ -14944,6 +15892,12 @@
             "state" : "translated",
             "value" : "Nova kartica: Rune"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nová karta: Runy"
+          }
         }
       }
     },
@@ -15037,6 +15991,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nova kartica: Semafor"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nová karta: Semafor"
           }
         }
       }
@@ -15132,6 +16092,12 @@
             "state" : "translated",
             "value" : "Nova kartica: Unicode"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nová karta: Unicode"
+          }
         }
       }
     },
@@ -15225,6 +16191,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Unos maya znamenki"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vstup číslic Mayů"
           }
         }
       }
@@ -15320,6 +16292,12 @@
             "state" : "translated",
             "value" : "Unos brojeva"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vstup čísel"
+          }
         }
       }
     },
@@ -15410,6 +16388,12 @@
           }
         },
         "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ogham"
+          }
+        },
+        "cs" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ogham"
@@ -15508,6 +16492,12 @@
             "state" : "translated",
             "value" : "Ogham unos"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vstup Ogham"
+          }
         }
       }
     },
@@ -15601,6 +16591,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Brza referenca — ASCII"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stručný přehled — ASCII"
           }
         }
       }
@@ -15696,6 +16692,12 @@
             "state" : "translated",
             "value" : "Brza referenca — Base64"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stručný přehled — Base64"
+          }
         }
       }
     },
@@ -15789,6 +16791,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Brza referenca — Binarni"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stručný přehled — Binární"
           }
         }
       }
@@ -15884,6 +16892,12 @@
             "state" : "translated",
             "value" : "Brza referenca — Braille"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stručný přehled — Braille"
+          }
         }
       }
     },
@@ -15977,6 +16991,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Brza referenca — Cezar"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stručný přehled — Caesar"
           }
         }
       }
@@ -16072,6 +17092,12 @@
             "state" : "translated",
             "value" : "Brza referenca — Klinopis"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stručný přehled — Klínové písmo"
+          }
         }
       }
     },
@@ -16165,6 +17191,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Brza referenca — Hijeroglifi"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stručný přehled — Hieroglyfy"
           }
         }
       }
@@ -16260,6 +17292,12 @@
             "state" : "translated",
             "value" : "Brza referenca — Maya"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stručný přehled — Maya"
+          }
         }
       }
     },
@@ -16353,6 +17391,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Brza referenca — Morse"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stručný přehled — Morse"
           }
         }
       }
@@ -16448,6 +17492,12 @@
             "state" : "translated",
             "value" : "Brza referenca — NATO"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stručný přehled — NATO"
+          }
         }
       }
     },
@@ -16541,6 +17591,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Brza referenca — Ogham"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stručný přehled — Ogham"
           }
         }
       }
@@ -16636,6 +17692,12 @@
             "state" : "translated",
             "value" : "Brza referenca — ROT13"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stručný přehled — ROT13"
+          }
         }
       }
     },
@@ -16729,6 +17791,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Brza referenca — ROT47"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stručný přehled — ROT47"
           }
         }
       }
@@ -16824,6 +17892,12 @@
             "state" : "translated",
             "value" : "Brza referenca — Rune"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stručný přehled — Runy"
+          }
         }
       }
     },
@@ -16917,6 +17991,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Brza referenca — Semafor"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stručný přehled — Semafor"
           }
         }
       }
@@ -17012,6 +18092,12 @@
             "state" : "translated",
             "value" : "Brza referenca — Unicode"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stručný přehled — Unicode"
+          }
         }
       }
     },
@@ -17105,6 +18191,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Reproduciraj zvuk"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přehrát zvuk"
           }
         }
       }
@@ -17200,6 +18292,12 @@
             "state" : "translated",
             "value" : "Rezultat"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Výsledek"
+          }
         }
       }
     },
@@ -17290,6 +18388,12 @@
           }
         },
         "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ROT13"
+          }
+        },
+        "cs" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "ROT13"
@@ -17388,6 +18492,12 @@
             "state" : "translated",
             "value" : "ROT13 unos"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vstup ROT13"
+          }
         }
       }
     },
@@ -17478,6 +18588,12 @@
           }
         },
         "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ROT47"
+          }
+        },
+        "cs" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "ROT47"
@@ -17576,6 +18692,12 @@
             "state" : "translated",
             "value" : "ROT47 unos"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vstup ROT47"
+          }
         }
       }
     },
@@ -17669,6 +18791,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Rune"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Runy"
           }
         }
       }
@@ -17764,6 +18892,12 @@
             "state" : "translated",
             "value" : "Unos runa"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vstup run"
+          }
         }
       }
     },
@@ -17858,6 +18992,12 @@
             "state" : "translated",
             "value" : "Zatvori Signalist"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ukončit Signalist"
+          }
         }
       }
     },
@@ -17948,6 +19088,12 @@
           }
         },
         "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Semafor"
+          }
+        },
+        "cs" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Semafor"
@@ -18046,6 +19192,12 @@
             "state" : "translated",
             "value" : "Unos semafora"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vstup semaforu"
+          }
         }
       }
     },
@@ -18136,6 +19288,12 @@
           }
         },
         "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Signalist"
+          }
+        },
+        "cs" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Signalist"
@@ -18234,6 +19392,12 @@
             "state" : "translated",
             "value" : "Signalist pomoć"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nápověda Signalist"
+          }
         }
       }
     },
@@ -18327,6 +19491,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Utišaj zvuk"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ztlumit zvuk"
           }
         }
       }
@@ -18422,6 +19592,12 @@
             "state" : "translated",
             "value" : "Morseov zvuk"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zvuk Morseovy abecedy"
+          }
         }
       }
     },
@@ -18515,6 +19691,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Unos teksta"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Textový vstup"
           }
         }
       }
@@ -18610,6 +19792,12 @@
             "state" : "translated",
             "value" : "Sve što trebate znati za korištenje aplikacije"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vše, co potřebujete vědět pro používání aplikace"
+          }
         }
       }
     },
@@ -18704,6 +19892,12 @@
             "state" : "translated",
             "value" : "Sve što možete raditi s novom verzijom"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vše, co můžete dělat v nové verzi"
+          }
         }
       }
     },
@@ -18794,6 +19988,12 @@
           }
         },
         "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unicode"
+          }
+        },
+        "cs" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Unicode"
@@ -18892,6 +20092,12 @@
             "state" : "translated",
             "value" : "Unicode unos"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vstup Unicode"
+          }
         }
       }
     },
@@ -18985,6 +20191,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Upotrijebite gumb \"Kopiraj rezultat\" da biste pretvoreni tekst stavili u međuspremnik i zalijepili ga gdje ga trebate."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tlačítkem \"Kopírovat výsledek\" zkopírujete převedený text do schránky a vložíte jej, kam potřebujete."
           }
         }
       }
@@ -19080,6 +20292,12 @@
             "state" : "translated",
             "value" : "Idite na karticu \"ASCII\", odaberite način \"Tekst → ASCII\" i upišite bilo koji tekst. Svaki se znak prevodi u svoj decimalni kod (npr. \"A\" = \"65\"), odvojeno razmacima."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přejděte na kartu \"ASCII\", vyberte režim \"Text → ASCII\" a zadejte libovolný text. Každý znak se převede na svůj desítkový kód (např. \"A\" = \"65\"); kódy jsou oddělené mezerami."
+          }
         }
       }
     },
@@ -19173,6 +20391,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Idite na karticu \"Base64\", odaberite način \"Tekst → Base64\" i upišite bilo koji tekst. Rezultat je Base64 niz spreman za e-poštu, URL-ove ili JSON."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přejděte na kartu \"Base64\", vyberte režim \"Text → Base64\" a zadejte libovolný text. Výsledkem je řetězec Base64 připravený pro e-maily, adresy URL nebo JSON."
           }
         }
       }
@@ -19268,6 +20492,12 @@
             "state" : "translated",
             "value" : "Idite na karticu \"Binarni\", odaberite način \"Tekst → Binarni\" i upišite bilo koji tekst. Svaki se znak prevodi u 8-bitni bajt (npr. \"A\" = \"01000001\"), odvojeno razmacima."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přejděte na kartu \"Binární\", vyberte režim \"Text → Binární\" a zadejte libovolný text. Každý znak se převede na 8bitový bajt (např. \"A\" = \"01000001\"); bajty jsou oddělené mezerami."
+          }
         }
       }
     },
@@ -19361,6 +20591,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Idite na karticu \"Braille\", odaberite način \"Tekst → Braille\" i upišite bilo koji tekst. Rezultat se prikazuje Unicode Braille ćelijama, uključujući velika slova i brojeve."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přejděte na kartu \"Braille\", vyberte režim \"Text → Braille\" a zadejte libovolný text. Výsledek se zobrazí v buňkách Unicode Braille, včetně velkých písmen a čísel."
           }
         }
       }
@@ -19456,6 +20692,12 @@
             "state" : "translated",
             "value" : "Idite na karticu \"Cezar\", odaberite način \"Tekst → Cezar\", podesite pomak klizačem (1–25) i upišite bilo koji tekst. Svako se slovo pomiče za toliko mjesta u abecedi."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přejděte na kartu \"Caesar\", vyberte režim \"Text → Caesar\", nastavte posun posuvníkem (1–25) a zadejte libovolný text. Každé písmeno se posune o tolik pozic v abecedě."
+          }
         }
       }
     },
@@ -19549,6 +20791,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Idite na karticu \"Klinopis\", odaberite način \"Tekst → Klinopis\" i upišite bilo koji tekst. Svako se slovo zamjenjuje pravim sumerskim klinopisnim znakom, odvojeno razmacima."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přejděte na kartu \"Klínové písmo\", vyberte režim \"Text → Klínové písmo\" a zadejte libovolný text. Každé písmeno je nahrazeno skutečným sumerským klínopisným znakem; znaky jsou oddělené mezerami."
           }
         }
       }
@@ -19644,6 +20892,12 @@
             "state" : "translated",
             "value" : "Idite na karticu \"Hijeroglifi\", odaberite način \"Tekst → Hijeroglifi\" i upišite bilo koji tekst. Svako se slovo zamjenjuje pravim egipatskim hijeroglifom, odvojeno razmacima."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přejděte na kartu \"Hieroglyfy\", vyberte režim \"Text → Hieroglyfy\" a zadejte libovolný text. Každé písmeno je nahrazeno skutečným egyptským hieroglyfem; znaky jsou oddělené mezerami."
+          }
         }
       }
     },
@@ -19737,6 +20991,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Idite na karticu \"Maya\", odaberite način \"Broj → Maya\" i upišite jedan ili više brojeva (npr. \"2026\"). Crtaju se kao okomito složene maya znamenke. Ova kartica pretvara samo brojeve, ne slova."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přejděte na kartu \"Maya\", vyberte režim \"Číslo → Maya\" a zadejte jedno nebo více čísel (např. \"2026\"). Vykreslí se jako svisle naskládané číslice Mayů. Tato karta převádí pouze čísla, ne písmena."
           }
         }
       }
@@ -19832,6 +21092,12 @@
             "state" : "translated",
             "value" : "Idite na karticu \"NATO\", odaberite način \"Tekst → NATO\" i upišite bilo koji tekst. Svako se slovo i znamenka prevodi u svoju riječ za slovkanje (npr. \"A\" = \"Alfa\"). Razmaci između riječi prikazuju se kao \"/\"."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přejděte na kartu \"NATO\", vyberte režim \"Text → NATO\" a zadejte libovolný text. Každé písmeno a číslice se převede na své hláskovací slovo (např. \"A\" = \"Alfa\"). Mezery mezi slovy se zobrazují jako \"/\"."
+          }
         }
       }
     },
@@ -19925,6 +21191,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Idite na karticu \"Ogham\", odaberite način \"Tekst → Ogham\" i upišite bilo koji tekst. Svako se slovo prevodi u svoj znak stare irske abecede, bez razmaka između slova."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přejděte na kartu \"Ogham\", vyberte režim \"Text → Ogham\" a zadejte libovolný text. Každé písmeno se převede na svůj znak staré irské abecedy, bez mezer mezi písmeny."
           }
         }
       }
@@ -20020,6 +21292,12 @@
             "state" : "translated",
             "value" : "Idite na karticu \"ROT13\", odaberite način \"Tekst → ROT13\" i upišite bilo koji tekst. Svako se slovo uvijek pomiče za 13 mjesta, bez ikakvog podešavanja."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přejděte na kartu \"ROT13\", vyberte režim \"Text → ROT13\" a zadejte libovolný text. Každé písmeno se vždy posune o 13 pozic, nic se nenastavuje."
+          }
         }
       }
     },
@@ -20113,6 +21391,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Idite na karticu \"ROT47\", odaberite način \"Tekst → ROT47\" i upišite bilo koji tekst. Za razliku od ROT13, pretvara i znamenke i interpunkciju, a ne samo slova."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přejděte na kartu \"ROT47\", vyberte režim \"Text → ROT47\" a zadejte libovolný text. Na rozdíl od ROT13 převádí i číslice a interpunkci, nejen písmena."
           }
         }
       }
@@ -20208,6 +21492,12 @@
             "state" : "translated",
             "value" : "Idite na karticu \"Rune\", odaberite način \"Tekst → Rune\" i upišite bilo koji tekst. Svako se slovo prevodi u svoju runu iz abecede Elder Futhark, bez razmaka između slova."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přejděte na kartu \"Runy\", vyberte režim \"Text → Runy\" a zadejte libovolný text. Každé písmeno se převede na svou runu z abecedy Elder Futhark, bez mezer mezi písmeny."
+          }
         }
       }
     },
@@ -20301,6 +21591,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Idite na karticu \"Semafor\", odaberite način \"Tekst → Semafor\" i upišite bilo koji tekst. Svako se slovo prikazuje kao par strelica koji predstavlja položaj desne i lijeve ruke."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přejděte na kartu \"Semafor\", vyberte režim \"Text → Semafor\" a zadejte libovolný text. Každé písmeno se zobrazí jako dvojice šipek znázorňující polohu pravé a levé paže."
           }
         }
       }
@@ -20396,6 +21692,12 @@
             "state" : "translated",
             "value" : "Idite na karticu \"Unicode\", odaberite način \"Tekst → Unicode\" i upišite bilo koji tekst, čak i emotikone. Svaki se znak prevodi u svoju kodnu točku (npr. \"A\" = \"U+0041\"), odvojeno razmacima."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Přejděte na kartu \"Unicode\", vyberte režim \"Text → Unicode\" a zadejte libovolný text, i emoji. Každý znak se převede na svůj kódový bod (např. \"A\" = \"U+0041\"); body jsou oddělené mezerami."
+          }
         }
       }
     },
@@ -20489,6 +21791,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prikaži novosti"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zobrazit novinky"
           }
         }
       }
@@ -20584,6 +21892,12 @@
             "state" : "translated",
             "value" : "Ponovno prikazuje prozor s novostima pri sljedećem otvaranju Signalista."
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Znovu zobrazí okno s novinkami při dalším otevření Signalistu."
+          }
         }
       }
     },
@@ -20677,6 +21991,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Način pretvorbe"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Režim převodu"
           }
         }
       }
@@ -20772,6 +22092,12 @@
             "state" : "translated",
             "value" : "Odaberite pretvarate li tekst u kod ili kod u tekst"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vyberte, zda převádíte text na kód, nebo kód na text"
+          }
         }
       }
     },
@@ -20865,6 +22191,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ovdje upišite ili zalijepite sadržaj za pretvorbu. Rezultat se odmah ažurira."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sem zadejte nebo vložte obsah k převodu. Výsledek se aktualizuje okamžitě."
           }
         }
       }
@@ -20960,6 +22292,12 @@
             "state" : "translated",
             "value" : "Kopira rezultat u međuspremnik"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zkopíruje výsledek do schránky"
+          }
         }
       }
     },
@@ -21053,6 +22391,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Briše uneseni tekst i rezultat"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vymaže zadaný text a výsledek"
           }
         }
       }
@@ -21148,6 +22492,12 @@
             "state" : "translated",
             "value" : "Položaja: %lld"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pozic: %lld"
+          }
         }
       }
     },
@@ -21241,6 +22591,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Maya znamenka: %lld"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Číslice Mayů: %lld"
           }
         }
       }
@@ -21336,6 +22692,12 @@
             "state" : "translated",
             "value" : "Sustav"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Systém"
+          }
         }
       }
     },
@@ -21430,6 +22792,12 @@
             "state" : "translated",
             "value" : "Svijetli"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Světlý"
+          }
         }
       }
     },
@@ -21523,6 +22891,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Tamni"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tmavý"
           }
         }
       }
@@ -21619,6 +22993,12 @@
             "state" : "translated",
             "value" : "Tekst → ASCII"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text → ASCII"
+          }
         }
       }
     },
@@ -21713,6 +23093,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ASCII → Tekst"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ASCII → Text"
           }
         }
       }
@@ -21809,6 +23195,12 @@
             "state" : "translated",
             "value" : "Tekst → Base64"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text → Base64"
+          }
         }
       }
     },
@@ -21903,6 +23295,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Base64 → Tekst"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Base64 → Text"
           }
         }
       }
@@ -21999,6 +23397,12 @@
             "state" : "translated",
             "value" : "Tekst → Binarni"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text → Binární"
+          }
         }
       }
     },
@@ -22093,6 +23497,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Binarni → Tekst"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Binární → Text"
           }
         }
       }
@@ -22189,6 +23599,12 @@
             "state" : "translated",
             "value" : "Tekst → Braille"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text → Braille"
+          }
         }
       }
     },
@@ -22283,6 +23699,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Braille → Tekst"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Braille → Text"
           }
         }
       }
@@ -22379,6 +23801,12 @@
             "state" : "translated",
             "value" : "Tekst → Cezar"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text → Caesar"
+          }
         }
       }
     },
@@ -22473,6 +23901,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Cezar → Tekst"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Caesar → Text"
           }
         }
       }
@@ -22569,6 +24003,12 @@
             "state" : "translated",
             "value" : "Tekst → Klinopis"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text → Klínové písmo"
+          }
         }
       }
     },
@@ -22663,6 +24103,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Klinopis → Tekst"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klínové písmo → Text"
           }
         }
       }
@@ -22759,6 +24205,12 @@
             "state" : "translated",
             "value" : "Tekst → Hijeroglifi"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text → Hieroglyfy"
+          }
         }
       }
     },
@@ -22853,6 +24305,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hijeroglifi → Tekst"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hieroglyfy → Text"
           }
         }
       }
@@ -22949,6 +24407,12 @@
             "state" : "translated",
             "value" : "Broj → Maya"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Číslo → Maya"
+          }
         }
       }
     },
@@ -23043,6 +24507,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Maya → Broj"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maya → Číslo"
           }
         }
       }
@@ -23139,6 +24609,12 @@
             "state" : "translated",
             "value" : "Tekst → Morse"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text → Morse"
+          }
         }
       }
     },
@@ -23233,6 +24709,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Morse → Tekst"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Morse → Text"
           }
         }
       }
@@ -23329,6 +24811,12 @@
             "state" : "translated",
             "value" : "Tekst → NATO"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text → NATO"
+          }
         }
       }
     },
@@ -23423,6 +24911,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "NATO → Tekst"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NATO → Text"
           }
         }
       }
@@ -23519,6 +25013,12 @@
             "state" : "translated",
             "value" : "Tekst → Ogham"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text → Ogham"
+          }
         }
       }
     },
@@ -23613,6 +25113,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ogham → Tekst"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ogham → Text"
           }
         }
       }
@@ -23709,6 +25215,12 @@
             "state" : "translated",
             "value" : "Tekst → ROT13"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text → ROT13"
+          }
         }
       }
     },
@@ -23803,6 +25315,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ROT13 → Tekst"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ROT13 → Text"
           }
         }
       }
@@ -23899,6 +25417,12 @@
             "state" : "translated",
             "value" : "Tekst → ROT47"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text → ROT47"
+          }
         }
       }
     },
@@ -23993,6 +25517,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ROT47 → Tekst"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ROT47 → Text"
           }
         }
       }
@@ -24089,6 +25619,12 @@
             "state" : "translated",
             "value" : "Tekst → Rune"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text → Runy"
+          }
         }
       }
     },
@@ -24183,6 +25719,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Rune → Tekst"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Runy → Text"
           }
         }
       }
@@ -24279,6 +25821,12 @@
             "state" : "translated",
             "value" : "Tekst → Semafor"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text → Semafor"
+          }
         }
       }
     },
@@ -24373,6 +25921,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Semafor → Tekst"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Semafor → Text"
           }
         }
       }
@@ -24469,6 +26023,12 @@
             "state" : "translated",
             "value" : "Tekst → Unicode"
           }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text → Unicode"
+          }
         }
       }
     },
@@ -24563,6 +26123,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Unicode → Tekst"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unicode → Text"
           }
         }
       }
