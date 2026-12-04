@@ -104,6 +104,12 @@
             "state" : "translated",
             "value" : "\"Hola\" → \"SG9sYQ==\"\nNa rozdiel od iných kódov Base64 neprevádza písmeno po písmene, ale celý text."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Hola\" → \"SG9sYQ==\"\nÎn locul altor coduri Base64, nu convertește literă cu literă, ci întregul text."
+          }
         }
       }
     },
@@ -209,6 +215,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "\"Hola\" → \"Ubyn\"\nJe to Caesarova šifra s pevným posunom 13; použitá dvakrát vráti pôvodný text."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Hola\" → \"Ubyn\"\nEste un cifru Caesar cu deplasare fixă de 13; aplicat de două ori, returnează textul original."
           }
         }
       }
@@ -316,6 +328,12 @@
             "state" : "translated",
             "value" : "\"Hola123!\" → \"w@=2`abP\"\nNa rozdiel od ROT13 otáča aj číslice a symboly, nielen písmená. Je tiež symetrický."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"Hola123!\" → \"w@=2`abP\"\nFață de ROT13, rotește și cifrele și simbolurile, nu doar literele. Este tot simetric."
+          }
         }
       }
     },
@@ -418,6 +436,12 @@
           }
         },
         "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        },
+        "ro" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld"
@@ -528,6 +552,12 @@
             "state" : "translated",
             "value" : "Znakov: %lld"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Caractere: %lld"
+          }
         }
       }
     },
@@ -630,6 +660,12 @@
           }
         },
         "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: •−   B: −•••   C: −•−•   D: −••   E: •\nS: •••   O: −−−   (SOS = ••• −−− •••)"
+          }
+        },
+        "ro" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "A: •−   B: −•••   C: −•−•   D: −••   E: •\nS: •••   O: −−−   (SOS = ••• −−− •••)"
@@ -740,6 +776,12 @@
             "state" : "translated",
             "value" : "A: →↘↓   B: →↓\nKaždé písmeno tvoria dve šípky: najprv pravá paža, potom ľavá. \"/\" oddeľuje slová."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: →↘↓   B: →↓\nFiecare literă este formată din două săgeți: întâi brațul drept, apoi cel stâng. \"/\" separă cuvintele."
+          }
         }
       }
     },
@@ -845,6 +887,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "A: ⠁   B: ⠃   C: ⠉   D: ⠙   E: ⠑\n⠠ pred písmenom = veľké písmeno\n⠼ pred číslom = číselný režim (napr. ⠼⠁ = \"1\")"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: ⠁   B: ⠃   C: ⠉   D: ⠙   E: ⠑\n⠠ înaintea unei litere = literă mare\n⠼ înaintea unui număr = mod numeric (ex. ⠼⠁ = \"1\")"
           }
         }
       }
@@ -952,6 +1000,12 @@
             "state" : "translated",
             "value" : "A: 65   B: 66   a: 97   0: 48   Medzera: 32\nKaždý znak je vyjadrený desiatkovým číslom; čísla sú oddelené medzerami."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: 65   B: 66   a: 97   0: 48   Spațiu: 32\nFiecare caracter este reprezentat printr-un număr zecimal; numerele sunt separate prin spații."
+          }
         }
       }
     },
@@ -1057,6 +1111,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "A: 01000001   B: 01000010   a: 01100001\nKaždý znak zaberá 8 bitov (1 bajt); bajty sú oddelené medzerami."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: 01000001   B: 01000010   a: 01100001\nFiecare caracter ocupă 8 biți (1 octet); octeții sunt separați prin spații."
           }
         }
       }
@@ -1164,6 +1224,12 @@
             "state" : "translated",
             "value" : "A: Alfa   B: Bravo   C: Charlie   D: Delta   E: Echo\nČíslice majú tiež vlastné slová (napr. \"1\" = \"One\")."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: Alfa   B: Bravo   C: Charlie   D: Delta   E: Echo\nȘi cifrele au cuvinte proprii (ex. \"1\" = \"One\")."
+          }
         }
       }
     },
@@ -1269,6 +1335,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "A: U+0041   a: U+0061   Medzera: U+0020\nPodporuje aj emoji a symboly mimo rozsahu ASCII (napr. 🎉 = U+1F389)."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: U+0041   a: U+0061   Spațiu: U+0020\nAcceptă și emoji și simboluri din afara ASCII (ex. 🎉 = U+1F389)."
           }
         }
       }
@@ -1376,6 +1448,12 @@
             "state" : "translated",
             "value" : "A: ᚐ   B: ᚁ   C: ᚉ   S: ᚄ\nPíše sa bez medzier medzi písmenami. K, V, W, J/Y, X/Z sa nahrádzajú najbližším zvukovo podobným písmenom, pretože pôvodný Ogham má len 20 písmen."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: ᚐ   B: ᚁ   C: ᚉ   S: ᚄ\nSe scrie fără spații între litere. K, V, W, J/Y, X/Z sunt înlocuite cu cea mai apropiată literă ca sunet, deoarece Ogham original are doar 20 de litere."
+          }
         }
       }
     },
@@ -1481,6 +1559,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "A: ᚨ   B: ᛒ   F: ᚠ   R: ᚱ\nPíše sa bez medzier medzi písmenami. C, Q, V, X, Y sa nahrádzajú najbližšou zvukovo podobnou runou, pretože pôvodný futhark má len 24 rún."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A: ᚨ   B: ᛒ   F: ᚠ   R: ᚱ\nSe scrie fără spații între litere. C, Q, V, X, Y sunt înlocuite cu cea mai apropiată rună ca sunet, deoarece futhark-ul original are doar 24 de rune."
           }
         }
       }
@@ -1588,6 +1672,12 @@
             "state" : "translated",
             "value" : "Otvoriť Signalist"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deschide Signalist"
+          }
         }
       }
     },
@@ -1693,6 +1783,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "O aplikácii"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Despre"
           }
         }
       }
@@ -1800,6 +1896,12 @@
             "state" : "translated",
             "value" : "Zapnúť zvuk"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activează sunetul"
+          }
         }
       }
     },
@@ -1905,6 +2007,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nastavenia…"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Setări…"
           }
         }
       }
@@ -2012,6 +2120,12 @@
             "state" : "translated",
             "value" : "Vzhľad"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aspect"
+          }
         }
       }
     },
@@ -2114,6 +2228,12 @@
           }
         },
         "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ASCII"
+          }
+        },
+        "ro" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "ASCII"
@@ -2224,6 +2344,12 @@
             "state" : "translated",
             "value" : "Vstup ASCII"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intrare ASCII"
+          }
         }
       }
     },
@@ -2330,6 +2456,12 @@
             "state" : "translated",
             "value" : "Pomocník Signalist"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajutor Signalist"
+          }
         }
       }
     },
@@ -2432,6 +2564,12 @@
           }
         },
         "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Base64"
+          }
+        },
+        "ro" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Base64"
@@ -2542,6 +2680,12 @@
             "state" : "translated",
             "value" : "Vstup Base64"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intrare Base64"
+          }
         }
       }
     },
@@ -2647,6 +2791,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Binárny"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Binar"
           }
         }
       }
@@ -2754,6 +2904,12 @@
             "state" : "translated",
             "value" : "Binárny vstup"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intrare binar"
+          }
         }
       }
     },
@@ -2856,6 +3012,12 @@
           }
         },
         "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Braille"
+          }
+        },
+        "ro" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Braille"
@@ -2966,6 +3128,12 @@
             "state" : "translated",
             "value" : "Vstup Braille"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intrare Braille"
+          }
         }
       }
     },
@@ -3071,6 +3239,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Každé písmeno sa nahradí skutočným znakom z bloku klinového písma v Unicode; znaky sú oddelené medzerami.\nJe to kreatívna šifra aplikácie Signalist, nie formálna transliterácia starej sumerčiny alebo akkadčiny."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiecare literă este înlocuită cu un caracter real din blocul de scriere cuneiformă din Unicode; caracterele sunt separate prin spații.\nEste un cifru creativ al aplicației Signalist, nu o transliterare formală a sumerianei sau akkadianei antice."
           }
         }
       }
@@ -3178,6 +3352,12 @@
             "state" : "translated",
             "value" : "Každé písmeno sa nahradí skutočným symbolom z bloku egyptských hieroglyfov v Unicode; symboly sú oddelené medzerami.\nJe to kreatívna šifra aplikácie Signalist, nie formálna transliterácia starej egyptčiny."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiecare literă este înlocuită cu un simbol real din blocul de hieroglife egiptene din Unicode; simbolurile sunt separate prin spații.\nEste un cifru creativ al aplicației Signalist, nu o transliterare formală a egiptenei antice."
+          }
         }
       }
     },
@@ -3283,6 +3463,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prepnite do režimu \"ASCII → Text\" na karte \"ASCII\" a zadajte desiatkové kódy oddelené medzerami (napr. \"72 111 108 97\"), aby ste získali zodpovedajúci text."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comutați pe modul \"ASCII → Text\" din fila \"ASCII\" și introduceți coduri zecimale separate prin spații (ex. \"72 111 108 97\"), pentru a obține textul corespunzător."
           }
         }
       }
@@ -3390,6 +3576,12 @@
             "state" : "translated",
             "value" : "Prepnite do režimu \"Base64 → Text\" na karte \"Base64\" a vložte platný reťazec Base64, aby ste získali pôvodný text."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comutați pe modul \"Base64 → Text\" din fila \"Base64\" și lipiți un șir Base64 valid pentru a obține textul original."
+          }
         }
       }
     },
@@ -3495,6 +3687,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prepnite do režimu \"Binárny → Text\" na karte \"Binárny\" a zadajte bajty oddelené medzerami (napr. \"01001000 01101111 01101100 01100001\"), aby ste získali zodpovedajúci text."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comutați pe modul \"Binar → Text\" din fila \"Binar\" și introduceți octeți separați prin spații (ex. \"01001000 01101111 01101100 01100001\"), pentru a obține textul corespunzător."
           }
         }
       }
@@ -3602,6 +3800,12 @@
             "state" : "translated",
             "value" : "Prepnite do režimu \"Braille → Text\" na karte \"Braille\" a zadajte alebo vložte symboly Braille, aby ste získali zodpovedajúci text."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comutați pe modul \"Braille → Text\" din fila \"Braille\" și introduceți sau lipiți simboluri Braille, pentru a obține textul corespunzător."
+          }
         }
       }
     },
@@ -3707,6 +3911,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prepnite do režimu \"Caesar → Text\", použite rovnaký posun, akým bola správa zašifrovaná, a zadajte zašifrovaný text, aby ste získali originál."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comutați pe modul \"Caesar → Text\", folosiți aceeași deplasare cu care a fost criptat mesajul și introduceți textul criptat pentru a obține originalul."
           }
         }
       }
@@ -3814,6 +4024,12 @@
             "state" : "translated",
             "value" : "Prepnite do režimu \"Klinové písmo → Text\" a zadajte alebo vložte znaky oddelené medzerami, aby ste získali pôvodný text."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comutați pe modul \"Cuneiform → Text\" și introduceți sau lipiți caractere separate prin spații pentru a obține textul original."
+          }
         }
       }
     },
@@ -3919,6 +4135,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prepnite do režimu \"Hieroglyfy → Text\" a zadajte alebo vložte symboly oddelené medzerami, aby ste získali pôvodný text."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comutați pe modul \"Hieroglife → Text\" și introduceți sau lipiți simboluri separate prin spații pentru a obține textul original."
           }
         }
       }
@@ -4026,6 +4248,12 @@
             "state" : "translated",
             "value" : "Prepnite do režimu \"Maya → Číslo\" a vložte číslice Mayov, pričom každé číslo je oddelené znakom \"/\", aby ste získali desiatkovú hodnotu."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comutați pe modul \"Maya → Număr\" și lipiți cifrele mayașe, fiecare număr fiind separat prin \"/\", pentru a obține valoarea zecimală."
+          }
         }
       }
     },
@@ -4131,6 +4359,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prepnite do režimu \"Morse → Text\". Zadajte kód tak, aby každé písmeno bolo oddelené medzerou a každé slovo znakom \" / \" (medzera, lomka, medzera)."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comutați pe modul \"Morse → Text\". Introduceți codul astfel încât fiecare literă să fie separată printr-un spațiu și fiecare cuvânt prin \" / \" (spațiu, bară, spațiu)."
           }
         }
       }
@@ -4238,6 +4472,12 @@
             "state" : "translated",
             "value" : "Prepnite do režimu \"NATO → Text\" na karte \"NATO\" a zadajte hláskovacie slová oddelené medzerami (napr. \"Hotel Oscar Lima Alfa\"), aby ste získali zodpovedajúci text."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comutați pe modul \"NATO → Text\" din fila \"NATO\" și introduceți cuvintele de epelare separate prin spații (ex. \"Hotel Oscar Lima Alfa\"), pentru a obține textul corespunzător."
+          }
         }
       }
     },
@@ -4343,6 +4583,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prepnite do režimu \"Ogham → Text\" a zadajte alebo vložte čiary, aby ste získali zodpovedajúci text."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comutați pe modul \"Ogham → Text\" și introduceți sau lipiți liniile, pentru a obține textul corespunzător."
           }
         }
       }
@@ -4450,6 +4696,12 @@
             "state" : "translated",
             "value" : "Prepnite do režimu \"ROT13 → Text\" a zadajte zašifrovaný text. Keďže je ROT13 symetrický, opätovné použitie vždy vráti pôvodnú správu."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comutați pe modul \"ROT13 → Text\" și introduceți textul criptat. Fiind simetric, ROT13 aplicat din nou returnează întotdeauna mesajul original."
+          }
         }
       }
     },
@@ -4555,6 +4807,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prepnite do režimu \"ROT47 → Text\" a zadajte zašifrovaný text. Keďže je ROT47 tiež symetrický, opätovné použitie vráti pôvodnú správu."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comutați pe modul \"ROT47 → Text\" și introduceți textul criptat. Fiind și el simetric, ROT47 aplicat din nou returnează mesajul original."
           }
         }
       }
@@ -4662,6 +4920,12 @@
             "state" : "translated",
             "value" : "Prepnite do režimu \"Runy → Text\" a zadajte alebo vložte runy, aby ste získali zodpovedajúci text."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comutați pe modul \"Rune → Text\" și introduceți sau lipiți runele, pentru a obține textul corespunzător."
+          }
         }
       }
     },
@@ -4767,6 +5031,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prepnite do režimu \"Semafor → Text\" a zadajte dvojice šípok oddelené medzerami (napr. \"→↘ ↑↗\"), aby ste získali zodpovedajúci text."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comutați pe modul \"Semafor → Text\" și introduceți perechi de săgeți separate prin spații (ex. \"→↘ ↑↗\"), pentru a obține textul corespunzător."
           }
         }
       }
@@ -4874,6 +5144,12 @@
             "state" : "translated",
             "value" : "Prepnite do režimu \"Unicode → Text\" na karte \"Unicode\" a zadajte kódové body oddelené medzerami (napr. \"U+0048 U+006F U+006C U+0061\"), aby ste získali zodpovedajúci text."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comutați pe modul \"Unicode → Text\" din fila \"Unicode\" și introduceți puncte de cod separate prin spații (ex. \"U+0048 U+006F U+006C U+0061\"), pentru a obține textul corespunzător."
+          }
         }
       }
     },
@@ -4980,6 +5256,12 @@
             "state" : "translated",
             "value" : "Zmeniť vzhľad"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schimbă aspectul"
+          }
         }
       }
     },
@@ -5082,6 +5364,12 @@
           }
         },
         "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Caesar"
+          }
+        },
+        "ro" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Caesar"
@@ -5192,6 +5480,12 @@
             "state" : "translated",
             "value" : "Vstup Caesar"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intrare Caesar"
+          }
         }
       }
     },
@@ -5297,6 +5591,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Šifruje písmená, číslice a symboly s rotáciou 47"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Criptează litere, cifre și simboluri cu rotație 47"
           }
         }
       }
@@ -5404,6 +5704,12 @@
             "state" : "translated",
             "value" : "Šifruje text sumerskými klinovými znakmi"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Criptează textul cu semne cuneiforme sumeriene"
+          }
         }
       }
     },
@@ -5509,6 +5815,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Šifrujte text skutočnými sumerskými klinovými znakmi a dešifrujte ho späť na karte \"Klinové písmo\"."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Criptați textul cu semne cuneiforme sumeriene reale și decriptați-l în fila \"Cuneiform\"."
           }
         }
       }
@@ -5616,6 +5928,12 @@
             "state" : "translated",
             "value" : "Šifruje text egyptskými hieroglyfmi"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Criptează textul cu hieroglife egiptene"
+          }
         }
       }
     },
@@ -5721,6 +6039,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Šifrujte text skutočnými egyptskými hieroglyfmi a dešifrujte ho späť na karte \"Hieroglyfy\"."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Criptați textul cu hieroglife egiptene reale și decriptați-l în fila \"Hieroglife\"."
           }
         }
       }
@@ -5828,6 +6152,12 @@
             "state" : "translated",
             "value" : "Šifruje text s pevným posunom 13"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Criptează textul cu deplasare fixă de 13"
+          }
         }
       }
     },
@@ -5933,6 +6263,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Šifruje text posúvaním písmen abecedy"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Criptează textul deplasând literele alfabetului"
           }
         }
       }
@@ -6040,6 +6376,12 @@
             "state" : "translated",
             "value" : "Šifrujte a dešifrujte text Caesarovou šifrou s nastaviteľným posunom od 1 do 25 na karte \"Caesar\"."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Criptați și decriptați text cu cifrul Caesar, cu deplasare reglabilă de la 1 la 25, în fila \"Caesar\"."
+          }
         }
       }
     },
@@ -6145,6 +6487,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Šifrujte a dešifrujte text pomocou ROT13, klasického pevného posunu o 13 pozícií, na karte \"ROT13\"."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Criptați și decriptați text cu ROT13, deplasarea fixă clasică de 13 poziții, în fila \"ROT13\"."
           }
         }
       }
@@ -6252,6 +6600,12 @@
             "state" : "translated",
             "value" : "Šifrujte a dešifrujte text pomocou ROT47, ktorý okrem písmen prevádza aj číslice a symboly, na karte \"ROT47\"."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Criptați și decriptați text cu ROT47, care convertește și cifrele și simbolurile, nu doar literele, în fila \"ROT47\"."
+          }
         }
       }
     },
@@ -6357,6 +6711,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zašifrovať text pomocou Caesara"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Criptează textul cu Caesar"
           }
         }
       }
@@ -6464,6 +6824,12 @@
             "state" : "translated",
             "value" : "Zašifrovať text klinovým písmom"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Criptează textul cu cuneiform"
+          }
         }
       }
     },
@@ -6569,6 +6935,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zašifrovať text hieroglyfmi"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Criptează textul cu hieroglife"
           }
         }
       }
@@ -6676,6 +7048,12 @@
             "state" : "translated",
             "value" : "Vstup Morseovej abecedy"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intrare cod Morse"
+          }
         }
       }
     },
@@ -6781,6 +7159,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "S posunom 3: \"Hola\" → \"Krod\"\nNa šifrovanie aj dešifrovanie použite rovnaké číslo; číslice a interpunkcia sa nemenia."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cu deplasare 3: \"Hola\" → \"Krod\"\nFolosiți același număr pentru criptare și decriptare; cifrele și punctuația rămân neschimbate."
           }
         }
       }
@@ -6888,6 +7272,12 @@
             "state" : "translated",
             "value" : "Mušľa = 0   Bodka (•) = 1   Čiara (▬) = 5\n6 = ▬ + •   19 = 3 čiary + 4 bodky\nPozičná sústava so základom 20: 2026 = 5·400 + 1·20 + 6, teda tri číslice (5, 1, 6) naskladané zhora nadol. Prevádza iba čísla, nie písmená."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scoică = 0   Punct (•) = 1   Bară (▬) = 5\n6 = ▬ + •   19 = 3 bare + 4 puncte\nSistem pozițional în baza 20: 2026 = 5·400 + 1·20 + 6, adică trei cifre (5, 1, 6) așezate de sus în jos. Convertește doar numere, nu litere."
+          }
         }
       }
     },
@@ -6993,6 +7383,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pokračovať"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continuă"
           }
         }
       }
@@ -7100,6 +7496,12 @@
             "state" : "translated",
             "value" : "Okamžitý prevod"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conversie instantanee"
+          }
         }
       }
     },
@@ -7205,6 +7607,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prevodník textu so 16 kódmi a abecedami.\nFunguje offline."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertor de text cu 16 coduri și alfabete.\nFuncționează offline."
           }
         }
       }
@@ -7312,6 +7720,12 @@
             "state" : "translated",
             "value" : "Previesť: ASCII → text"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește: ASCII → text"
+          }
         }
       }
     },
@@ -7417,6 +7831,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Previesť: Base64 → text"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește: Base64 → text"
           }
         }
       }
@@ -7524,6 +7944,12 @@
             "state" : "translated",
             "value" : "Previesť: binárny → text"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește: binar → text"
+          }
         }
       }
     },
@@ -7629,6 +8055,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Previesť: Braille → text"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește: Braille → text"
           }
         }
       }
@@ -7736,6 +8168,12 @@
             "state" : "translated",
             "value" : "Previesť: Maya → číslo"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește: Maya → număr"
+          }
         }
       }
     },
@@ -7841,6 +8279,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Previesť: Morse → text"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește: Morse → text"
           }
         }
       }
@@ -7948,6 +8392,12 @@
             "state" : "translated",
             "value" : "Previesť: NATO → text"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește: NATO → text"
+          }
         }
       }
     },
@@ -8053,6 +8503,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Previesť: číslo → Maya"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește: număr → Maya"
           }
         }
       }
@@ -8160,6 +8616,12 @@
             "state" : "translated",
             "value" : "Previesť: Ogham → text"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește: Ogham → text"
+          }
         }
       }
     },
@@ -8265,6 +8727,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Previesť: ROT13 → text"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește: ROT13 → text"
           }
         }
       }
@@ -8372,6 +8840,12 @@
             "state" : "translated",
             "value" : "Previesť: ROT47 → text"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește: ROT47 → text"
+          }
         }
       }
     },
@@ -8477,6 +8951,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Previesť: runy → text"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește: rune → text"
           }
         }
       }
@@ -8584,6 +9064,12 @@
             "state" : "translated",
             "value" : "Previesť: semafor → text"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește: semafor → text"
+          }
         }
       }
     },
@@ -8689,6 +9175,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Previesť: text → ASCII"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește: text → ASCII"
           }
         }
       }
@@ -8796,6 +9288,12 @@
             "state" : "translated",
             "value" : "Previesť: text → Base64"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește: text → Base64"
+          }
         }
       }
     },
@@ -8901,6 +9399,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Previesť: text → binárny"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește: text → binar"
           }
         }
       }
@@ -9008,6 +9512,12 @@
             "state" : "translated",
             "value" : "Previesť: text → Braille"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește: text → Braille"
+          }
         }
       }
     },
@@ -9113,6 +9623,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Previesť: text → Morse"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește: text → Morse"
           }
         }
       }
@@ -9220,6 +9736,12 @@
             "state" : "translated",
             "value" : "Previesť: text → NATO"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește: text → NATO"
+          }
         }
       }
     },
@@ -9325,6 +9847,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Previesť: text → Ogham"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește: text → Ogham"
           }
         }
       }
@@ -9432,6 +9960,12 @@
             "state" : "translated",
             "value" : "Previesť: text → ROT13"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește: text → ROT13"
+          }
         }
       }
     },
@@ -9537,6 +10071,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Previesť: text → ROT47"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește: text → ROT47"
           }
         }
       }
@@ -9644,6 +10184,12 @@
             "state" : "translated",
             "value" : "Previesť: text → runy"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește: text → rune"
+          }
         }
       }
     },
@@ -9749,6 +10295,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Previesť: text → semafor"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește: text → semafor"
           }
         }
       }
@@ -9856,6 +10408,12 @@
             "state" : "translated",
             "value" : "Previesť: text → Unicode"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește: text → Unicode"
+          }
         }
       }
     },
@@ -9961,6 +10519,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Previesť: Unicode → text"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește: Unicode → text"
           }
         }
       }
@@ -10068,6 +10632,12 @@
             "state" : "translated",
             "value" : "Prevádza text na Morseovu abecedu alebo Morseovu abecedu na text jedným ťuknutím."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește text în cod Morse sau cod Morse în text dintr-o singură atingere."
+          }
         }
       }
     },
@@ -10173,6 +10743,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prevádza čísla na číslice Mayov (základ 20)"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește numere în cifre mayașe (baza 20)"
           }
         }
       }
@@ -10280,6 +10856,12 @@
             "state" : "translated",
             "value" : "Prevádza čísla na číslice Mayov so základom 20, kreslené bodkami, čiarami a mušľami, a naopak, na karte \"Maya\"."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește numere în cifre mayașe în baza 20, desenate cu puncte, bare și scoici, și invers, în fila \"Maya\"."
+          }
         }
       }
     },
@@ -10385,6 +10967,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prevádza text na vlajky námorného semaforu"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește textul în steaguri de semafor naval"
           }
         }
       }
@@ -10492,6 +11080,12 @@
             "state" : "translated",
             "value" : "Prevádza text na vlajky námorného semaforu a naopak, šípkami zobrazuje polohu oboch paží, na karte \"Semafor\"."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește textul în steaguri de semafor naval și invers, cu săgeți care arată poziția ambelor brațe, în fila \"Semafor\"."
+          }
         }
       }
     },
@@ -10597,6 +11191,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Okamžite prevádza text na Base64"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește instantaneu textul în Base64"
           }
         }
       }
@@ -10704,6 +11304,12 @@
             "state" : "translated",
             "value" : "Prevádza text na Base64 a naopak, ideálne pre e-maily, adresy URL alebo JSON, na karte \"Base64\"."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește text în Base64 și invers, ideal pentru e-mailuri, URL-uri sau JSON, în fila \"Base64\"."
+          }
         }
       }
     },
@@ -10809,6 +11415,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Okamžite prevádza text na Unicode Braille"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește instantaneu textul în Braille Unicode"
           }
         }
       }
@@ -10916,6 +11528,12 @@
             "state" : "translated",
             "value" : "Prevádza text na Unicode Braille a naopak, vrátane veľkých písmen a čísel, na karte \"Braille\"."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește text în Braille Unicode și invers, inclusiv majuscule și numere, în fila \"Braille\"."
+          }
         }
       }
     },
@@ -11021,6 +11639,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Okamžite prevádza text na binárny kód"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește instantaneu textul în cod binar"
           }
         }
       }
@@ -11128,6 +11752,12 @@
             "state" : "translated",
             "value" : "Prevádza text na 8-bitový binárny kód a naopak na karte \"Binárny\"."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește text în cod binar pe 8 biți și invers, în fila \"Binar\"."
+          }
         }
       }
     },
@@ -11233,6 +11863,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Okamžite prevádza text na Morseovu abecedu"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește instantaneu textul în cod Morse"
           }
         }
       }
@@ -11340,6 +11976,12 @@
             "state" : "translated",
             "value" : "Okamžite prevádza text na kódy ASCII"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește instantaneu textul în coduri ASCII"
+          }
         }
       }
     },
@@ -11445,6 +12087,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prevádza text na desiatkové kódy ASCII a naopak na karte \"ASCII\"."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește text în coduri ASCII zecimale și invers, în fila \"ASCII\"."
           }
         }
       }
@@ -11552,6 +12200,12 @@
             "state" : "translated",
             "value" : "Prevádza text na kódové body Unicode (vrátane emoji) a naopak na karte \"Unicode\"."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește text în puncte de cod Unicode (inclusiv emoji) și invers, în fila \"Unicode\"."
+          }
         }
       }
     },
@@ -11657,6 +12311,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Okamžite prevádza text na kódové body Unicode"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește instantaneu textul în puncte de cod Unicode"
           }
         }
       }
@@ -11764,6 +12424,12 @@
             "state" : "translated",
             "value" : "Prevádza text na hláskovaciu abecedu NATO"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește textul în alfabetul de epelare NATO"
+          }
         }
       }
     },
@@ -11869,6 +12535,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prevádza text na hláskovaciu abecedu NATO (Alfa, Bravo, Charlie...) a naopak na karte \"NATO\"."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește text în alfabetul de epelare NATO (Alfa, Bravo, Charlie...) și invers, în fila \"NATO\"."
           }
         }
       }
@@ -11976,6 +12648,12 @@
             "state" : "translated",
             "value" : "Prevádza text na runovú abecedu Elder Futhark"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește textul în alfabetul runic Elder Futhark"
+          }
         }
       }
     },
@@ -12081,6 +12759,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prevádza text na runovú abecedu Elder Futhark, skutočnú starú germánsku abecedu, na karte \"Runy\"."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește textul în alfabetul runic Elder Futhark, adevăratul alfabet germanic antic, în fila \"Rune\"."
           }
         }
       }
@@ -12188,6 +12872,12 @@
             "state" : "translated",
             "value" : "Prevádza text na starú írsku abecedu Ogham"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește textul în alfabetul irlandez antic Ogham"
+          }
         }
       }
     },
@@ -12293,6 +12983,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prevádza text na starú írsku abecedu Ogham na karte \"Ogham\"."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Convertește textul în alfabetul irlandez antic Ogham, în fila \"Ogham\"."
           }
         }
       }
@@ -12400,6 +13096,12 @@
             "state" : "translated",
             "value" : "Skopírujte výsledok do schránky a vložte ho, kam potrebujete."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiați rezultatul în clipboard și lipiți-l unde aveți nevoie."
+          }
         }
       }
     },
@@ -12505,6 +13207,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kopírovať jedným kliknutím"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiere dintr-un clic"
           }
         }
       }
@@ -12612,6 +13320,12 @@
             "state" : "translated",
             "value" : "Kopírovať výsledok"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiază rezultatul"
+          }
         }
       }
     },
@@ -12717,6 +13431,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kopírovať výsledok"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiază rezultatul"
           }
         }
       }
@@ -12824,6 +13544,12 @@
             "state" : "translated",
             "value" : "Klinové písmo"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cuneiform"
+          }
         }
       }
     },
@@ -12929,6 +13655,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Vstup klinového písma"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intrare cuneiform"
           }
         }
       }
@@ -13036,6 +13768,12 @@
             "state" : "translated",
             "value" : "Dešifrovať Caesara na text"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Decriptează Caesar în text"
+          }
         }
       }
     },
@@ -13141,6 +13879,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dešifrovať klinové písmo na text"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Decriptează cuneiformul în text"
           }
         }
       }
@@ -13248,6 +13992,12 @@
             "state" : "translated",
             "value" : "Dešifrovať hieroglyfy na text"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Decriptează hieroglifele în text"
+          }
         }
       }
     },
@@ -13353,6 +14103,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ikonou slnka/mesiaca na paneli nástrojov môžete zvoliť systémový, svetlý alebo tmavý vzhľad."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Folosiți pictograma soare/lună din bara de instrumente pentru a alege aspectul sistemului, luminos sau întunecat."
           }
         }
       }
@@ -13460,6 +14216,12 @@
             "state" : "translated",
             "value" : "Posun"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deplasare"
+          }
         }
       }
     },
@@ -13565,6 +14327,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Oba smery"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ambele direcții"
           }
         }
       }
@@ -13672,6 +14440,12 @@
             "state" : "translated",
             "value" : "Ikona iskry (✨) na paneli nástrojov kedykoľvek zobrazí úplný zoznam funkcií Signalistu."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pictograma scânteie (✨) din bara de instrumente afișează oricând lista completă a funcțiilor Signalist."
+          }
         }
       }
     },
@@ -13777,6 +14551,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Vyberte režim \"Text → Morse\", zadajte ľubovoľný text do vstupného poľa a Morseov kód sa automaticky zobrazí pod \"Výsledok\". Medzery medzi slovami sa zobrazujú ako \"/\"."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alegeți modul \"Text → Morse\", scrieți orice text în câmpul de intrare și codul Morse apare automat sub \"Rezultat\". Spațiile dintre cuvinte apar ca \"/\"."
           }
         }
       }
@@ -13884,6 +14664,12 @@
             "state" : "translated",
             "value" : "Vyberte preferovaný vzhľad alebo nechajte Signalist nasledovať systém."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alegeți aspectul preferat sau lăsați Signalist să urmeze sistemul."
+          }
         }
       }
     },
@@ -13989,6 +14775,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Napíšte text a okamžite získajte Morseov kód, bez ďalších tlačidiel."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scrieți un text și obțineți instantaneu codul Morse, fără alte butoane."
           }
         }
       }
@@ -14096,6 +14888,12 @@
             "state" : "translated",
             "value" : "Počúvajte Morseov kód počas jeho vytvárania so skutočnými rádiotelegrafnými tónmi. Zvuk môžete kedykoľvek stlmiť na paneli nástrojov."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ascultați codul Morse pe măsură ce se generează, cu tonuri reale de radiotelegrafie. Puteți opri sunetul oricând din bara de instrumente."
+          }
         }
       }
     },
@@ -14201,6 +14999,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Všeobecné"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "General"
           }
         }
       }
@@ -14308,6 +15112,12 @@
             "state" : "translated",
             "value" : "Hieroglyfy"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hieroglife"
+          }
         }
       }
     },
@@ -14413,6 +15223,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Vstup hieroglyfov"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intrare hieroglife"
           }
         }
       }
@@ -14520,6 +15336,12 @@
             "state" : "translated",
             "value" : "Vymazať"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Șterge"
+          }
         }
       }
     },
@@ -14626,6 +15448,12 @@
             "state" : "translated",
             "value" : "Hotovo"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gata"
+          }
         }
       }
     },
@@ -14728,6 +15556,12 @@
           }
         },
         "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maya"
+          }
+        },
+        "ro" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Maya"
@@ -14838,6 +15672,12 @@
             "state" : "translated",
             "value" : "Režim"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mod"
+          }
         }
       }
     },
@@ -14944,6 +15784,12 @@
             "state" : "translated",
             "value" : "Svetlý a tmavý režim"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mod luminos și întunecat"
+          }
         }
       }
     },
@@ -15046,6 +15892,12 @@
           }
         },
         "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Morse"
+          }
+        },
+        "ro" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Morse"
@@ -15156,6 +16008,12 @@
             "state" : "translated",
             "value" : "Znova zobraziť novinky"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afișează din nou noutățile"
+          }
         }
       }
     },
@@ -15258,6 +16116,12 @@
           }
         },
         "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NATO"
+          }
+        },
+        "ro" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "NATO"
@@ -15368,6 +16232,12 @@
             "state" : "translated",
             "value" : "Vstup NATO"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intrare NATO"
+          }
         }
       }
     },
@@ -15473,6 +16343,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Novinky v Signaliste"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noutăți în Signalist"
           }
         }
       }
@@ -15580,6 +16456,12 @@
             "state" : "translated",
             "value" : "Nová karta: ASCII"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filă nouă: ASCII"
+          }
         }
       }
     },
@@ -15685,6 +16567,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nová karta: Base64"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filă nouă: Base64"
           }
         }
       }
@@ -15792,6 +16680,12 @@
             "state" : "translated",
             "value" : "Nová karta: Binárny"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filă nouă: Binar"
+          }
         }
       }
     },
@@ -15897,6 +16791,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nová karta: Braille"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filă nouă: Braille"
           }
         }
       }
@@ -16004,6 +16904,12 @@
             "state" : "translated",
             "value" : "Nová karta: Caesar"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filă nouă: Caesar"
+          }
         }
       }
     },
@@ -16109,6 +17015,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nová karta: Klinové písmo"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filă nouă: Cuneiform"
           }
         }
       }
@@ -16216,6 +17128,12 @@
             "state" : "translated",
             "value" : "Nová karta: Hieroglyfy"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filă nouă: Hieroglife"
+          }
         }
       }
     },
@@ -16321,6 +17239,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nová karta: Maya"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filă nouă: Maya"
           }
         }
       }
@@ -16428,6 +17352,12 @@
             "state" : "translated",
             "value" : "Nová karta: NATO"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filă nouă: NATO"
+          }
         }
       }
     },
@@ -16533,6 +17463,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nová karta: Ogham"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filă nouă: Ogham"
           }
         }
       }
@@ -16640,6 +17576,12 @@
             "state" : "translated",
             "value" : "Nová karta: ROT13"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filă nouă: ROT13"
+          }
         }
       }
     },
@@ -16745,6 +17687,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nová karta: ROT47"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filă nouă: ROT47"
           }
         }
       }
@@ -16852,6 +17800,12 @@
             "state" : "translated",
             "value" : "Nová karta: Runy"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filă nouă: Rune"
+          }
         }
       }
     },
@@ -16957,6 +17911,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nová karta: Semafor"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filă nouă: Semafor"
           }
         }
       }
@@ -17064,6 +18024,12 @@
             "state" : "translated",
             "value" : "Nová karta: Unicode"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filă nouă: Unicode"
+          }
         }
       }
     },
@@ -17169,6 +18135,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Vstup číslic Mayov"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intrare cifre mayașe"
           }
         }
       }
@@ -17276,6 +18248,12 @@
             "state" : "translated",
             "value" : "Vstup čísel"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intrare numere"
+          }
         }
       }
     },
@@ -17378,6 +18356,12 @@
           }
         },
         "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ogham"
+          }
+        },
+        "ro" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ogham"
@@ -17488,6 +18472,12 @@
             "state" : "translated",
             "value" : "Vstup Ogham"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intrare Ogham"
+          }
         }
       }
     },
@@ -17593,6 +18583,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Stručný prehľad — ASCII"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Referință rapidă — ASCII"
           }
         }
       }
@@ -17700,6 +18696,12 @@
             "state" : "translated",
             "value" : "Stručný prehľad — Base64"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Referință rapidă — Base64"
+          }
         }
       }
     },
@@ -17805,6 +18807,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Stručný prehľad — Binárny"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Referință rapidă — Binar"
           }
         }
       }
@@ -17912,6 +18920,12 @@
             "state" : "translated",
             "value" : "Stručný prehľad — Braille"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Referință rapidă — Braille"
+          }
         }
       }
     },
@@ -18017,6 +19031,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Stručný prehľad — Caesar"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Referință rapidă — Caesar"
           }
         }
       }
@@ -18124,6 +19144,12 @@
             "state" : "translated",
             "value" : "Stručný prehľad — Klinové písmo"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Referință rapidă — Cuneiform"
+          }
         }
       }
     },
@@ -18229,6 +19255,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Stručný prehľad — Hieroglyfy"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Referință rapidă — Hieroglife"
           }
         }
       }
@@ -18336,6 +19368,12 @@
             "state" : "translated",
             "value" : "Stručný prehľad — Maya"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Referință rapidă — Maya"
+          }
         }
       }
     },
@@ -18441,6 +19479,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Stručný prehľad — Morse"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Referință rapidă — Morse"
           }
         }
       }
@@ -18548,6 +19592,12 @@
             "state" : "translated",
             "value" : "Stručný prehľad — NATO"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Referință rapidă — NATO"
+          }
         }
       }
     },
@@ -18653,6 +19703,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Stručný prehľad — Ogham"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Referință rapidă — Ogham"
           }
         }
       }
@@ -18760,6 +19816,12 @@
             "state" : "translated",
             "value" : "Stručný prehľad — ROT13"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Referință rapidă — ROT13"
+          }
         }
       }
     },
@@ -18865,6 +19927,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Stručný prehľad — ROT47"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Referință rapidă — ROT47"
           }
         }
       }
@@ -18972,6 +20040,12 @@
             "state" : "translated",
             "value" : "Stručný prehľad — Runy"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Referință rapidă — Rune"
+          }
         }
       }
     },
@@ -19077,6 +20151,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Stručný prehľad — Semafor"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Referință rapidă — Semafor"
           }
         }
       }
@@ -19184,6 +20264,12 @@
             "state" : "translated",
             "value" : "Stručný prehľad — Unicode"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Referință rapidă — Unicode"
+          }
         }
       }
     },
@@ -19289,6 +20375,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prehrať zvuk"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Redă sunetul"
           }
         }
       }
@@ -19396,6 +20488,12 @@
             "state" : "translated",
             "value" : "Výsledok"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rezultat"
+          }
         }
       }
     },
@@ -19498,6 +20596,12 @@
           }
         },
         "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ROT13"
+          }
+        },
+        "ro" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "ROT13"
@@ -19608,6 +20712,12 @@
             "state" : "translated",
             "value" : "Vstup ROT13"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intrare ROT13"
+          }
         }
       }
     },
@@ -19710,6 +20820,12 @@
           }
         },
         "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ROT47"
+          }
+        },
+        "ro" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "ROT47"
@@ -19820,6 +20936,12 @@
             "state" : "translated",
             "value" : "Vstup ROT47"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intrare ROT47"
+          }
         }
       }
     },
@@ -19925,6 +21047,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Runy"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rune"
           }
         }
       }
@@ -20032,6 +21160,12 @@
             "state" : "translated",
             "value" : "Vstup rún"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intrare rune"
+          }
         }
       }
     },
@@ -20138,6 +21272,12 @@
             "state" : "translated",
             "value" : "Ukončiť Signalist"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ieși din Signalist"
+          }
         }
       }
     },
@@ -20240,6 +21380,12 @@
           }
         },
         "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Semafor"
+          }
+        },
+        "ro" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Semafor"
@@ -20350,6 +21496,12 @@
             "state" : "translated",
             "value" : "Vstup semaforu"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intrare semafor"
+          }
         }
       }
     },
@@ -20452,6 +21604,12 @@
           }
         },
         "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Signalist"
+          }
+        },
+        "ro" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Signalist"
@@ -20562,6 +21720,12 @@
             "state" : "translated",
             "value" : "Pomocník Signalist"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajutor Signalist"
+          }
         }
       }
     },
@@ -20667,6 +21831,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Stlmiť zvuk"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dezactivează sunetul"
           }
         }
       }
@@ -20774,6 +21944,12 @@
             "state" : "translated",
             "value" : "Zvuk Morseovej abecedy"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sunet Morse"
+          }
         }
       }
     },
@@ -20879,6 +22055,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Textový vstup"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intrare text"
           }
         }
       }
@@ -20986,6 +22168,12 @@
             "state" : "translated",
             "value" : "Všetko, čo potrebujete vedieť na používanie aplikácie"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tot ce trebuie să știți pentru a folosi aplicația"
+          }
         }
       }
     },
@@ -21092,6 +22280,12 @@
             "state" : "translated",
             "value" : "Všetko, čo môžete robiť v novej verzii"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tot ce puteți face în noua versiune"
+          }
         }
       }
     },
@@ -21194,6 +22388,12 @@
           }
         },
         "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unicode"
+          }
+        },
+        "ro" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Unicode"
@@ -21304,6 +22504,12 @@
             "state" : "translated",
             "value" : "Vstup Unicode"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intrare Unicode"
+          }
         }
       }
     },
@@ -21409,6 +22615,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Tlačidlom \"Kopírovať výsledok\" skopírujete prevedený text do schránky a vložíte ho, kam potrebujete."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Folosiți butonul \"Copiază rezultatul\" pentru a copia textul convertit în clipboard și a-l lipi unde aveți nevoie."
           }
         }
       }
@@ -21516,6 +22728,12 @@
             "state" : "translated",
             "value" : "Prejdite na kartu \"ASCII\", vyberte režim \"Text → ASCII\" a zadajte ľubovoľný text. Každý znak sa prevedie na svoj desiatkový kód (napr. \"A\" = \"65\"); kódy sú oddelené medzerami."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mergeți la fila \"ASCII\", alegeți modul \"Text → ASCII\" și scrieți orice text. Fiecare caracter este convertit în codul său zecimal (ex. \"A\" = \"65\"); codurile sunt separate prin spații."
+          }
         }
       }
     },
@@ -21621,6 +22839,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prejdite na kartu \"Base64\", vyberte režim \"Text → Base64\" a zadajte ľubovoľný text. Výsledkom je reťazec Base64 pripravený pre e-maily, adresy URL alebo JSON."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mergeți la fila \"Base64\", alegeți modul \"Text → Base64\" și scrieți orice text. Rezultatul este un șir Base64 gata pentru e-mailuri, URL-uri sau JSON."
           }
         }
       }
@@ -21728,6 +22952,12 @@
             "state" : "translated",
             "value" : "Prejdite na kartu \"Binárny\", vyberte režim \"Text → Binárny\" a zadajte ľubovoľný text. Každý znak sa prevedie na 8-bitový bajt (napr. \"A\" = \"01000001\"); bajty sú oddelené medzerami."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mergeți la fila \"Binar\", alegeți modul \"Text → Binar\" și scrieți orice text. Fiecare caracter este convertit într-un octet de 8 biți (ex. \"A\" = \"01000001\"); octeții sunt separați prin spații."
+          }
         }
       }
     },
@@ -21833,6 +23063,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prejdite na kartu \"Braille\", vyberte režim \"Text → Braille\" a zadajte ľubovoľný text. Výsledok sa zobrazí v bunkách Unicode Braille, vrátane veľkých písmen a čísel."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mergeți la fila \"Braille\", alegeți modul \"Text → Braille\" și scrieți orice text. Rezultatul apare în celule Braille Unicode, inclusiv majuscule și numere."
           }
         }
       }
@@ -21940,6 +23176,12 @@
             "state" : "translated",
             "value" : "Prejdite na kartu \"Caesar\", vyberte režim \"Text → Caesar\", nastavte posun posuvníkom (1–25) a zadajte ľubovoľný text. Každé písmeno sa posunie o toľko pozícií v abecede."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mergeți la fila \"Caesar\", alegeți modul \"Text → Caesar\", setați deplasarea cu glisorul (1–25) și scrieți orice text. Fiecare literă este deplasată cu atâtea poziții în alfabet."
+          }
         }
       }
     },
@@ -22045,6 +23287,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prejdite na kartu \"Klinové písmo\", vyberte režim \"Text → Klinové písmo\" a zadajte ľubovoľný text. Každé písmeno sa nahradí skutočným sumerským klinovým znakom; znaky sú oddelené medzerami."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mergeți la fila \"Cuneiform\", alegeți modul \"Text → Cuneiform\" și scrieți orice text. Fiecare literă este înlocuită cu un semn cuneiform sumerian real; caracterele sunt separate prin spații."
           }
         }
       }
@@ -22152,6 +23400,12 @@
             "state" : "translated",
             "value" : "Prejdite na kartu \"Hieroglyfy\", vyberte režim \"Text → Hieroglyfy\" a zadajte ľubovoľný text. Každé písmeno sa nahradí skutočným egyptským hieroglyfom; znaky sú oddelené medzerami."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mergeți la fila \"Hieroglife\", alegeți modul \"Text → Hieroglife\" și scrieți orice text. Fiecare literă este înlocuită cu o hieroglifă egipteană reală; caracterele sunt separate prin spații."
+          }
         }
       }
     },
@@ -22257,6 +23511,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prejdite na kartu \"Maya\", vyberte režim \"Číslo → Maya\" a zadajte jedno alebo viac čísel (napr. \"2026\"). Vykreslia sa ako zvisle naskladané číslice Mayov. Táto karta prevádza iba čísla, nie písmená."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mergeți la fila \"Maya\", alegeți modul \"Număr → Maya\" și introduceți unul sau mai multe numere (ex. \"2026\"). Sunt desenate ca cifre mayașe așezate vertical. Această filă convertește doar numere, nu litere."
           }
         }
       }
@@ -22364,6 +23624,12 @@
             "state" : "translated",
             "value" : "Prejdite na kartu \"NATO\", vyberte režim \"Text → NATO\" a zadajte ľubovoľný text. Každé písmeno a číslica sa prevedie na svoje hláskovacie slovo (napr. \"A\" = \"Alfa\"). Medzery medzi slovami sa zobrazujú ako \"/\"."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mergeți la fila \"NATO\", alegeți modul \"Text → NATO\" și scrieți orice text. Fiecare literă și cifră este convertită în cuvântul său de epelare (ex. \"A\" = \"Alfa\"). Spațiile dintre cuvinte apar ca \"/\"."
+          }
         }
       }
     },
@@ -22469,6 +23735,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prejdite na kartu \"Ogham\", vyberte režim \"Text → Ogham\" a zadajte ľubovoľný text. Každé písmeno sa prevedie na svoj znak starej írskej abecedy, bez medzier medzi písmenami."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mergeți la fila \"Ogham\", alegeți modul \"Text → Ogham\" și scrieți orice text. Fiecare literă este convertită în semnul său din alfabetul irlandez antic, fără spații între litere."
           }
         }
       }
@@ -22576,6 +23848,12 @@
             "state" : "translated",
             "value" : "Prejdite na kartu \"ROT13\", vyberte režim \"Text → ROT13\" a zadajte ľubovoľný text. Každé písmeno sa vždy posunie o 13 pozícií, nič sa nenastavuje."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mergeți la fila \"ROT13\", alegeți modul \"Text → ROT13\" și scrieți orice text. Fiecare literă este deplasată mereu cu 13 poziții, nu se configurează nimic."
+          }
         }
       }
     },
@@ -22681,6 +23959,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prejdite na kartu \"ROT47\", vyberte režim \"Text → ROT47\" a zadajte ľubovoľný text. Na rozdiel od ROT13 prevádza aj číslice a interpunkciu, nielen písmená."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mergeți la fila \"ROT47\", alegeți modul \"Text → ROT47\" și scrieți orice text. Spre deosebire de ROT13, convertește și cifrele și punctuația, nu doar literele."
           }
         }
       }
@@ -22788,6 +24072,12 @@
             "state" : "translated",
             "value" : "Prejdite na kartu \"Runy\", vyberte režim \"Text → Runy\" a zadajte ľubovoľný text. Každé písmeno sa prevedie na svoju runu z abecedy Elder Futhark, bez medzier medzi písmenami."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mergeți la fila \"Rune\", alegeți modul \"Text → Rune\" și scrieți orice text. Fiecare literă este convertită în runa sa din alfabetul Elder Futhark, fără spații între litere."
+          }
         }
       }
     },
@@ -22893,6 +24183,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Prejdite na kartu \"Semafor\", vyberte režim \"Text → Semafor\" a zadajte ľubovoľný text. Každé písmeno sa zobrazí ako dvojica šípok znázorňujúca polohu pravej a ľavej paže."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mergeți la fila \"Semafor\", alegeți modul \"Text → Semafor\" și scrieți orice text. Fiecare literă apare ca o pereche de săgeți ce arată poziția brațului drept și a celui stâng."
           }
         }
       }
@@ -23000,6 +24296,12 @@
             "state" : "translated",
             "value" : "Prejdite na kartu \"Unicode\", vyberte režim \"Text → Unicode\" a zadajte ľubovoľný text, aj emoji. Každý znak sa prevedie na svoj kódový bod (napr. \"A\" = \"U+0041\"); body sú oddelené medzerami."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mergeți la fila \"Unicode\", alegeți modul \"Text → Unicode\" și scrieți orice text, chiar și emoji. Fiecare caracter este convertit în punctul său de cod (ex. \"A\" = \"U+0041\"); punctele sunt separate prin spații."
+          }
         }
       }
     },
@@ -23105,6 +24407,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zobraziť novinky"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afișează noutățile"
           }
         }
       }
@@ -23212,6 +24520,12 @@
             "state" : "translated",
             "value" : "Znova zobrazí okno s novinkami pri ďalšom otvorení Signalistu."
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afișează din nou fereastra de noutăți la următoarea deschidere a Signalist."
+          }
         }
       }
     },
@@ -23317,6 +24631,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Režim prevodu"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mod de conversie"
           }
         }
       }
@@ -23424,6 +24744,12 @@
             "state" : "translated",
             "value" : "Vyberte, či prevádzate text na kód, alebo kód na text"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alegeți dacă convertiți text în cod sau cod în text"
+          }
         }
       }
     },
@@ -23529,6 +24855,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sem zadajte alebo vložte obsah na prevod. Výsledok sa aktualizuje okamžite."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Introduceți sau lipiți aici conținutul de convertit. Rezultatul se actualizează instantaneu."
           }
         }
       }
@@ -23636,6 +24968,12 @@
             "state" : "translated",
             "value" : "Skopíruje výsledok do schránky"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiază rezultatul în clipboard"
+          }
         }
       }
     },
@@ -23741,6 +25079,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Vymaže zadaný text a výsledok"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Șterge textul introdus și rezultatul"
           }
         }
       }
@@ -23848,6 +25192,12 @@
             "state" : "translated",
             "value" : "Pozícií: %lld"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poziții: %lld"
+          }
         }
       }
     },
@@ -23953,6 +25303,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Číslica Mayov: %lld"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cifră mayașă: %lld"
           }
         }
       }
@@ -24060,6 +25416,12 @@
             "state" : "translated",
             "value" : "Systém"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sistem"
+          }
         }
       }
     },
@@ -24165,6 +25527,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Svetlý"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Luminos"
           }
         }
       }
@@ -24272,6 +25640,12 @@
             "state" : "translated",
             "value" : "Tmavý"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Întunecat"
+          }
         }
       }
     },
@@ -24375,6 +25749,12 @@
           }
         },
         "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text → ASCII"
+          }
+        },
+        "ro" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Text → ASCII"
@@ -24486,6 +25866,12 @@
             "state" : "translated",
             "value" : "ASCII → Text"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ASCII → Text"
+          }
         }
       }
     },
@@ -24589,6 +25975,12 @@
           }
         },
         "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text → Base64"
+          }
+        },
+        "ro" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Text → Base64"
@@ -24700,6 +26092,12 @@
             "state" : "translated",
             "value" : "Base64 → Text"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Base64 → Text"
+          }
         }
       }
     },
@@ -24806,6 +26204,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Text → Binárny"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text → Binar"
           }
         }
       }
@@ -24914,6 +26318,12 @@
             "state" : "translated",
             "value" : "Binárny → Text"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Binar → Text"
+          }
         }
       }
     },
@@ -25017,6 +26427,12 @@
           }
         },
         "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text → Braille"
+          }
+        },
+        "ro" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Text → Braille"
@@ -25128,6 +26544,12 @@
             "state" : "translated",
             "value" : "Braille → Text"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Braille → Text"
+          }
         }
       }
     },
@@ -25231,6 +26653,12 @@
           }
         },
         "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text → Caesar"
+          }
+        },
+        "ro" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Text → Caesar"
@@ -25342,6 +26770,12 @@
             "state" : "translated",
             "value" : "Caesar → Text"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Caesar → Text"
+          }
         }
       }
     },
@@ -25448,6 +26882,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Text → Klinové písmo"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text → Cuneiform"
           }
         }
       }
@@ -25556,6 +26996,12 @@
             "state" : "translated",
             "value" : "Klinové písmo → Text"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cuneiform → Text"
+          }
         }
       }
     },
@@ -25662,6 +27108,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Text → Hieroglyfy"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text → Hieroglife"
           }
         }
       }
@@ -25770,6 +27222,12 @@
             "state" : "translated",
             "value" : "Hieroglyfy → Text"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hieroglife → Text"
+          }
         }
       }
     },
@@ -25876,6 +27334,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Číslo → Maya"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Număr → Maya"
           }
         }
       }
@@ -25984,6 +27448,12 @@
             "state" : "translated",
             "value" : "Maya → Číslo"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maya → Număr"
+          }
         }
       }
     },
@@ -26087,6 +27557,12 @@
           }
         },
         "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text → Morse"
+          }
+        },
+        "ro" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Text → Morse"
@@ -26198,6 +27674,12 @@
             "state" : "translated",
             "value" : "Morse → Text"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Morse → Text"
+          }
         }
       }
     },
@@ -26301,6 +27783,12 @@
           }
         },
         "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text → NATO"
+          }
+        },
+        "ro" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Text → NATO"
@@ -26412,6 +27900,12 @@
             "state" : "translated",
             "value" : "NATO → Text"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NATO → Text"
+          }
         }
       }
     },
@@ -26515,6 +28009,12 @@
           }
         },
         "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text → Ogham"
+          }
+        },
+        "ro" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Text → Ogham"
@@ -26626,6 +28126,12 @@
             "state" : "translated",
             "value" : "Ogham → Text"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ogham → Text"
+          }
         }
       }
     },
@@ -26729,6 +28235,12 @@
           }
         },
         "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text → ROT13"
+          }
+        },
+        "ro" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Text → ROT13"
@@ -26840,6 +28352,12 @@
             "state" : "translated",
             "value" : "ROT13 → Text"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ROT13 → Text"
+          }
         }
       }
     },
@@ -26943,6 +28461,12 @@
           }
         },
         "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text → ROT47"
+          }
+        },
+        "ro" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Text → ROT47"
@@ -27054,6 +28578,12 @@
             "state" : "translated",
             "value" : "ROT47 → Text"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ROT47 → Text"
+          }
         }
       }
     },
@@ -27160,6 +28690,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Text → Runy"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text → Rune"
           }
         }
       }
@@ -27268,6 +28804,12 @@
             "state" : "translated",
             "value" : "Runy → Text"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rune → Text"
+          }
         }
       }
     },
@@ -27371,6 +28913,12 @@
           }
         },
         "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text → Semafor"
+          }
+        },
+        "ro" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Text → Semafor"
@@ -27482,6 +29030,12 @@
             "state" : "translated",
             "value" : "Semafor → Text"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Semafor → Text"
+          }
         }
       }
     },
@@ -27589,6 +29143,12 @@
             "state" : "translated",
             "value" : "Text → Unicode"
           }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text → Unicode"
+          }
         }
       }
     },
@@ -27692,6 +29252,12 @@
           }
         },
         "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unicode → Text"
+          }
+        },
+        "ro" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Unicode → Text"
